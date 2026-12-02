@@ -299,3 +299,4 @@ timestamp,module,tool,query,result_count,notes
 2026-12-02,M2-upgrade,tavily_extract,Ülker demerger report (fintables KAP attachment mirror),1,UMV GFI (JERSEY) chain [phase2/yildiz]
 2026-12-02,M2-upgrade,tavily_search,Ülker bölünme raporu UMV Jersey KAP,6,Ülker IR duyuru metni 2024; 2023 RNS [phase2/yildiz]
 2026-12-02,M2-upgrade,tavily_extract,Ülker IR taslak duyuru metni 2024,1,chain confirmed on company site [phase2/yildiz]
+2026-12-02T15:30:00-05:00,M5_fix,tavily_search,"Cultiba fact sheet Grupo Gepp",5,"recover URL damaged by ID guard false positive (S010)"

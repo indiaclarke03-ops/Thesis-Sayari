@@ -70,7 +70,10 @@ def redact(check=False):
     bad = []
     for p in set(text_files()):
         s = p.read_text(encoding="utf-8")
-        hits = [m for m in ID_RE.findall(s) if looks_like_id(m)]
+        # never touch tokens inside URLs (e.g. hashed PDF filenames on company sites)
+        url_spans = [m.span() for m in re.finditer(r"https?://\S+", s)]
+        hits = [m.group(0) for m in ID_RE.finditer(s) if looks_like_id(m.group(0))
+                and not any(a <= m.start() < b for a, b in url_spans)]
         if not hits:
             continue
         if check:

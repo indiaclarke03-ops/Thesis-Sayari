@@ -39,3 +39,6 @@ Only C1 counts in the headline. The denominator is lawsuits with a named company
 
 ## S009 — Firm × channel matrix overrides (2026-12-02)
 `pipeline/channel_matrix.py` derives channels from `all_channel_records.csv`, `all_state_links.csv` and the M5 C1 links. Seven cells are hand-corrected where free-text rows misclassify; the reason for each is in the script's `OVERRIDES` table. The matrix shows channel counts only, never a dollar sum.
+
+## S010 — ID-guard false positive repaired (2026-12-02)
+`strip_ids.py` redacted the 22-character filename of the Cultiba FY21 fact sheet inside a source URL, which looks like a Sayari ID. The URL was recovered through Tavily and restored. The guard now skips any token inside an `http(s)://` URL.
