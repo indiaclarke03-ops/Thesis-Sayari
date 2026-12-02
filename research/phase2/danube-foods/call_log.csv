@@ -1,0 +1,30 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Danube Foods,72,SRB 3; NLD; adverse media 1
+2026-12-02,M1,search_entities,"""Danube Foods""",7,DANUBE_FOODS_BV (NLD KvK 34180508); Acuris node SRB with reputational_risk_other
+2026-12-02,M1,get_entity_profile,DANUBE_FOODS_BV,1,NLD holding (reg 2002-10-14); has_shareholder ADRIATIC_LUXCO2 100%; NL UBO register: MEP_IMPULSE_TOPCO; director TMF Management; 14 directors
+2026-12-02,M1,find_beneficial_owners,DANUBE_FOODS_BV,1,MEP_IMPULSE_TOPCO (LUX) only
+2026-12-02,M2,find_downstream_entities,DANUBE_FOODS_BV,0,no subsidiaries recorded in Sayari
+2026-12-02,M1,get_entity_profile,ADRIATIC_LUXCO2,1,LUX Soparfi reg 2015-02-05; shareholder Adriatic Lux MidCo; 100% of DFG BV and (former) 100% Clates Holding BV; legal successor of Adriatic Bidco BV; BO MEP_IMPULSE_TOPCO
+2026-12-02,M1,get_entity_profile,MEP_IMPULSE_TOPCO,1,"LUX reg 2022-09-19 (fka MEP Shelfco XII); BO of Adriatic Luxco, Adriatic Lux MidCo, Adriatic Luxco 2, MEP Impulse Midco, DFG BV, Clates (former)"
+2026-12-02,M1,search_entities,Imlek Padinska Skela,2,IMLEK_AD matched SRB MB+PIB+ISIN
+2026-12-02,M1,find_beneficial_owners,IMLEK_AD,3,shareholders ADRIATIC_LUXCO2 (SRB node) and VELATTE_BIDCO; BO 1 private person (SRB UBO register)
+2026-12-02,M1,traverse_network,IMLEK_AD shareholder rels,3,same 3; no %
+2026-12-02,M1,get_entity_profile,VELATTE_BIDCO,1,Serbia Central Depository: Velatte Bidco holds 100% of Imlek AD (current)
+2026-12-02,M2,search_entities,Bambi Požarevac,9,BAMBI_AD matched MB/PIB/ISIN
+2026-12-02,M2,search_entities,Knjaz Miloš Aranđelovac,6,KNJAZ_MILOS_AD matched MB/LEI/ISIN
+2026-12-02,M2,find_beneficial_owners,BAMBI_AD,8,"shareholder Coca-Cola HBC Srbija doo -> CC Beverages Holdings II BV (NLD) -> Kar-Tess Holding (LUX) / TCCC (partial path, possibly_same_as hop); 3 private BO persons"
+2026-12-02,M2,find_beneficial_owners,KNJAZ_MILOS_AD,3,shareholder Knjaz Milos Holdings BV; 2 private BO persons (SRB UBO register)
+2026-12-02,M8,get_entity_summary,DANUBE_FOODS_ACURIS,1,Acuris node 'Danube Foods Group' SRB: reputational_risk_other + _historic; underlying article not exposed
+2026-12-02,M8,check_watchlist,IMLEK_AD depth2,0,no sanctions/PEP/regulatory paths
+2026-12-02,M7,traverse_network,IMLEK_AD ships_to/receives_from,0,no trade on registry node
+2026-12-02,M6,get_upstream_supply_chain,BAMBI_AD,0,no trade on registry node
+2026-12-02,M7,traverse_network,BAMBI trade-name node ships_to,0,none
+2026-12-02,M7,traverse_network,KNJAZ_MILOS_AD ships_to/receives_from,10,"ships_to 2 RUS distributors (Omsk; Moscow), 5 USA importers, 1 CAN; receives_from RUS refrigeration-equipment co and TUR metal fabricator; no dates/HS returned"
+2026-12-02,web,tavily_search,EBRD Balkan Debt/Equity Danube Foods Mid Europa,8,IATI 46925; MidEuropa press; EBRD presentation EUR20m equity + EUR60m mezz
+2026-12-02,web,tavily_search,EBRD Danube Foods 2011 Salford Imlek,6,2011 deal terms not found; Kroll: seller = liquidator of Value Discovery Partners
+2026-12-02,web,tavily_search,MidEuropa exits Bambi/Knjaz/Imlek,8,Bambi->CCHBC 2019; Knjaz Milos->KMV/PepsiCo JV 2019; Imlek->AJFH-led buyer
+2026-12-02,web,tavily_search,CCHBC Bambi acquisition press release,5,CCHBC release 18 Feb 2019 EV EUR260m; 2019 IAR: acquired 100% on 18 Jun 2019
+2026-12-02,web,tavily_search,EBRD Danube 2011 (ebrd.com),6,nothing relevant
+2026-12-02,web,tavily_extract,IATI EBRD activity CSV (sector 32161),1,46925 Balkan Equity text; Uludag 56089/57022 rows
+2026-12-02,web,tavily_search,EBRD LP in Mid Europa Fund IV,6,not found (Form D: 33 beneficial owners unnamed); PitchBook result not used (licence rule)
+2026-12-02,web,tavily_search,EBRD Danube Foods Salford 2011 (repeat),6,no 2011 PSD found

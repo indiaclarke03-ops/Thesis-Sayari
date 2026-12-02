@@ -1,0 +1,2 @@
+link_id,entity_key,pep_name_if_public_office,office,office_dates,role_at_firm,role_dates,food_policy_relevant(Y/N),revolving_door(Y/N),which_first,record_id,evidence_grade,match_confidence,private_individuals_count_note,source_url,retrieved_date
+L1,GSC_SL,,,,,,N,N,,,B,high,"check_watchlist depth2: 0 PEP paths. Private individuals counted: 5 board members/secretary, ~10 apoderados/legal representatives (incl. 1 founder family member). None flagged PEP",Sayari (private ref),2026-12-02

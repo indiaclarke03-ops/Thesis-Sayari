@@ -1,0 +1,9 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+danube-foods,DANUBE_FOODS_BV,ADRIATIC_LUXCO2,owns,100,current,B,,,NL register via Sayari
+danube-foods,CLATES_HOLDING_BV,ADRIATIC_LUXCO2,owned (former),100,,B,,,
+danube-foods,ADRIATIC_LUXCO2,ADRIATIC_LUX_MIDCO,owns,,current,B,,,
+danube-foods,ADRIATIC_LUXCO2,MEP_IMPULSE_TOPCO,beneficial_owner,,current,B,,,LU/NL UBO registers
+danube-foods,IMLEK_AD,ADRIATIC_LUXCO2,shareholder (SRB depository; current/former status not given),,,B,,,
+danube-foods,BAMBI_AD,CCHBC_SRBIJA,"owns (post-2019, outside group)",100,2019-06-18,A,https://www.coca-colahellenic.com/content/dam/cch/us/documents/oar/Coca-Cola%20HBC%202019_IAR_Financial_Statements_19Mar2020.pdf,2026-12-02,
+danube-foods,IMLEK_AD,VELATTE_BIDCO,"owns (post-sale, outside group)",100,current,B,,,
+danube-foods,KNJAZ_MILOS_AD,KNJAZ_MILOS_HOLDINGS_BV,"owns (post-2019, outside group)",,current,B,https://mideuropa.com/news/media-news-2019-mid-europa-completes-exit-from-knjaz-milos,2026-12-02,

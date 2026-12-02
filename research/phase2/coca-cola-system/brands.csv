@@ -1,0 +1,5 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+coca-cola-system,Coca-Cola / Fanta / Sprite (bottled by CCI),not checked in registry (franchise brands of TCCC),USA,n/a,,N,low,C,,2026-12-02,"Both CCI nodes have 0 trademark edges in Sayari; CCI bottles TCCC brands under franchise, so brand owner is outside the funded group. Not verified against a registry in this run"
+coca-cola-system,Damla (CCI water),not found,,Sayari IP data,,unclear,low,C,,2026-12-02,search 'DAMLA' returned no IP entity in first 60 results
+coca-cola-system,Cappy,not found,,Sayari IP data,,unclear,low,C,,2026-12-02,search 'CAPPY' returned no IP entity in first 40 results
+coca-cola-system,"Toni (Tonicorp, Ecuador)",not found,,Sayari IP data,,unclear,low,C,,2026-12-02,Holding Tonicorp node has 0 trademark edges; Ecuador IP registry (SENADI) not in Sayari

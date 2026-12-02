@@ -1,0 +1,11 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M2,find_downstream_entities,PAL,0,no registry data for BGD
+2026-12-02,M2-brands,search_entities,Frooto,12,4 IP entities
+2026-12-02,M2-brands,get_entity_profile,TM_FROOTO_US,1,owner Sunrise Distributors Inc. (former=true)
+2026-12-02,M2,search_entities,"""PRAN FOODS""",32,"foreign name-alikes (UAE, USA, UK, MUS, MYS)"
+2026-12-02,M2,get_entity_profile,BPF_MUS,1,Mauritius registry: 5 private shareholders; closed 2023
+2026-12-02,M2,get_entity_profile,PF_UK,1,UK registry: 1 private shareholder 100%; closed
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),PFL,0,
+2026-12-02,M2-upgrade,tavily_search,IFC 40929 no formal holding company,5,IFC ESRS 40929; IFC SPI 27005
+2026-12-02,M2-upgrade,tavily_extract,IFC SII 47376,1,borrowers/guarantors; 145 countries
+2026-12-02,M2-upgrade,tavily_extract,IFC ESRS 47376,1,use of proceeds; 'increase exports' not in retrieved text

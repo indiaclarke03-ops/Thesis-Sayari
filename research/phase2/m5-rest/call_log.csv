@@ -1,0 +1,90 @@
+timestamp,module,tool,query_or_entity,result_count,notes,source_url,retrieved_date
+2026-12-02,M5,search_entities,"""Sigma Alimentos""",614,"heavily fragmented, no country on rows; chose SIGMA_SA, SIGMA_CENTRO",,2026-12-02
+2026-12-02,M5,find_beneficial_owners,SIGMA_CENTRO,5,"5 private persons (has_shareholder, 1 hop); no corporate parent shown",,2026-12-02
+2026-12-02,M5,find_shortest_path,SIGMA_CENTRO -> SIGMA_SA,1,"len 4 via private person + ALIMPREP; not equity",,2026-12-02
+2026-12-02,M5,find_downstream_entities,SIGMA_SA,5,"Sigma Finance NL, Alimprep, Sigma Alimentos Comercial; Sigma Centro/IAS not shown",,2026-12-02
+2026-12-02,M5,tavily_search,Qualtia / Sigma Alimentos Centro subsidiaries,8,"Sigma 2022 FS lists IAS and Sigma Centro 100%",,2026-12-02
+2026-12-02,M5,tavily_extract,sigma-alimentos.com EFES22 FS,1,"confirmed 100% subsidiaries; Sigma subsidiary of Alfa",,2026-12-02
+2026-12-02,M5,search_entities,"""Qualtia Alimentos Operaciones""",147,compact; QUALTIA matched by RFC/LEI,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,QUALTIA,1,XIGNUX subsidiary_of,,2026-12-02
+2026-12-02,M5,tavily_search,Qualtia Xignux,6,Qualtia = Xignux subsidiary,,2026-12-02
+2026-12-02,M5,search_entities,"""Comercializadora PepsiCo""",659,compact; COM_PEPSICO_MX by RFC,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,COM_PEPSICO_MX,1,1 private person shareholder; no corporate parent,,2026-12-02
+2026-12-02,M5,tavily_search,PepsiCo Exhibit 21 Sabritas Comercializadora,6,SEC Ex.21 lists both,,2026-12-02
+2026-12-02,M5,tavily_extract,PepsiCo Ex.21 FY2013,1,Pepsi-Cola Mexicana; Fabrica PepsiCo Mexicali listed,,2026-12-02
+2026-12-02,M5,tavily_search,Grupo Gepp accionistas,6,Cultiba 40 Polmex 40 PepsiCo 20,,2026-12-02
+2026-12-02,M5,search_entities,"""Sabritas S de RL de CV""",36,compact; SABRITAS by RFC/LEI,,2026-12-02
+2026-12-02,M5,find_shortest_path,SABRITAS -> COM_PEPSICO_MX,1,len 3 trade-only via Dutch equipment supplier,,2026-12-02
+2026-12-02,M5,tavily_search,Herdez subsidiarias McCormick de Mexico,6,BMV filing: McCormick de Mexico 50/50 Herdez/McCormick USA; Barilla Mexico 50%,,2026-12-02
+2026-12-02,M5,tavily_extract,Herdez FS 2025,1,subsidiary table confirmed,,2026-12-02
+2026-12-02,M5,tavily_search,Nacional de Alimentos y Helados Herdez Nestle,6,Herdez ice cream = Nestle licence 2015; Froneri JV 2026,,2026-12-02
+2026-12-02,M5,search_entities,"""Nacional de Alimentos y Helados""",125,compact; RFC NAH850320159,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,NAC_ALIM_HELADOS,0,none,,2026-12-02
+2026-12-02,M5,tavily_search,Nacional de Alimentos y Helados marcas,6,= Bokados (private Monterrey snacks),,2026-12-02
+2026-12-02,M5,tavily_search,Companies of the Nestle Group Nestle Mexico,5,Nestle FS 2014: Nestle Mexico / Egypt / Volynholding 100%,,2026-12-02
+2026-12-02,M5,tavily_search,Coca-Cola FEMSA 20-F Jugos del Valle,6,JDV: TCCC 50 / KOF 25.61 (now 28.2) / Arca 16.45; owns Santa Clara,,2026-12-02
+2026-12-02,M5,tavily_search,Mondelez Chipita Turkey acquisition,6,closed Jan 2022; Turkey plant among Chipita's,,2026-12-02
+2026-12-02,M5,search_entities,"""Chipita Gida""",15,compact; Turkish nodes by tax id / CoC no,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,CHIPITA_TR_B,0,no owner shown,,2026-12-02
+2026-12-02,M5,tavily_search,Chipita Gida Uretim Mondelez,6,no entity-level confirmation,,2026-12-02
+2026-12-02,M5,search_entities,"""Gaseosas Colombianas""",6,compact; NIT 860005265,,2026-12-02
+2026-12-02,M5,search_entities,"""PNS de Colombia""",1,compact; NIT 901095420,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,GASEOSAS_COL,0,none,,2026-12-02
+2026-12-02,M5,find_shortest_path,GASEOSAS_COL -> PNS_COL,0,HTTP 408 timeout,,2026-12-02
+2026-12-02,M5,tavily_search,Postobon Alqueria PNS accionistas,6,no link,,2026-12-02
+2026-12-02,M5,tavily_search,Ardila Lulle vendio Postobon,6,sold to CBC/Grupo Mariposa 2025,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,PNS_COL,0,none,,2026-12-02
+2026-12-02,M5,find_shortest_path,PNS_COL -> GASEOSAS_COL,0,unexpected error,,2026-12-02
+2026-12-02,M5,tavily_search,Alqueria Postobon Gaseosas Colombianas,6,Gaseosas Colombianas = Postobon opco,,2026-12-02
+2026-12-02,M5,search_entities,"""BFFC do Brasil""",4,compact; CNPJ 07.720.382/0001-77,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,BFFC,11,Brazil Fast Food Corp + private persons (counted),,2026-12-02
+2026-12-02,M5,search_entities,"""Pandurata Alimentos""",116,compact; CNPJ 70.940.994/0001-01,,2026-12-02
+2026-12-02,M5,search_entities,"""Wow Nutrition Industria e Comercio""",14,compact; CNPJ 02.338.823/0001-57 (em recuperacao judicial),,2026-12-02
+2026-12-02,M5,find_shortest_path,BFFC -> WOW,0,HTTP 408,,2026-12-02
+2026-12-02,M5,find_shortest_path,BFFC -> PANDURATA,0,HTTP 408,,2026-12-02
+2026-12-02,M5,find_shortest_path,BFFC -> PANDURATA (company only),0,unexpected error,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,WOW,0,none,,2026-12-02
+2026-12-02,M5,search_entities,"""Zydus Wellness Products""",8,compact; CIN match,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,ZYDUS_WP,8,subsidiary_of Zydus Wellness Ltd -> 7 private persons + 1 LLP,,2026-12-02
+2026-12-02,M5,search_entities,"""Parag Milk Foods Limited""",8,compact; LEI/ISIN match,,2026-12-02
+2026-12-02,M5,find_shortest_path,ZYDUS_WP -> PARAG,1,len 3 trade-only (common Gulf buyer),,2026-12-02
+2026-12-02,M5,search_entities,"""Dabur India Limited""",259,compact; LEI match,,2026-12-02
+2026-12-02,M5,search_entities,"""Triguni Food""",2,compact; CIN match,,2026-12-02
+2026-12-02,M5,search_entities,"""Mondelez India Foods""",27,compact; CIN match,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,MONDELEZ_IN,6,subsidiary_of Kraft Foods Inc (Mondelez legacy),,2026-12-02
+2026-12-02,M5,find_shortest_path,MONDELEZ_IN -> CHIPITA_TR_B,0,HTTP 408,,2026-12-02
+2026-12-02,M5,find_shortest_path,DABUR -> PARAG,1,len 3 trade-only (common Bhutan buyer),,2026-12-02
+2026-12-02,M5,find_shortest_path,TRIGUNI -> PARAG,0,no path found,,2026-12-02
+2026-12-02,M5,search_entities,"""Naturasol S.A. de C.V.""",1,"1 node, no identifiers",,2026-12-02
+2026-12-02,M5,traverse_network,NATURASOL_PETNODE,4,only pet-food trademarks; low match to funded Naturasol,,2026-12-02
+2026-12-02,M5,search_entities,"""Ingenio Plan de Ayala""",71,compact; SIGER + RFC nodes,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,ING_PLAN_AYALA,1,1 private person,,2026-12-02
+2026-12-02,M5,tavily_search,Ingenio Plan de Ayala Alianza Popular grupo,5,Grupo Santos,,2026-12-02
+2026-12-02,M5,search_entities,"""Gollek Interamericanas""",0,no results,,2026-12-02
+2026-12-02,M5,search_entities,"""Leche Bell""",18,compact,,2026-12-02
+2026-12-02,M5,search_entities,"""Productos Industrializados de Saltillo""",12,compact; RFC PIS840611GL9,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,PIS,5,private persons via PSA,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,LECHE_BELL,2,Grupo Industrial Lala + Lala Administracion y Control (SIGER),,2026-12-02
+2026-12-02,M5,search_entities,"""Grupo Gepp""",12,compact; RFC/LEI + RNIE node,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,GEPP_RNIE,0,none,,2026-12-02
+2026-12-02,M5,search_entities,"""Kellogg Marketing and Sales Company (UK) Limited""",12,compact; UK 03237431,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,KELLOGG_UK_MS,6,Kellogg UK Holding -> Kellogg Group Sarl -> Kellogg Company,,2026-12-02
+2026-12-02,M5,search_entities,"""Barilla Mexico""",3,compact; RFC + RNIE,,2026-12-02
+2026-12-02,M5,search_entities,"""McCormick de Mexico""",4,compact; RFC/LEI,,2026-12-02
+2026-12-02,M5,search_entities,"""Jugos del Valle""",106,compact; RFC/LEI,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,MCCORMICK_MX,1,subsidiary_of Grupo Herdez,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,BARILLA_MX,0,none,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,JDV,0,none,,2026-12-02
+2026-12-02,M5,tavily_extract,IFC disclosure 30372,0,404 page,,2026-12-02
+2026-12-02,M5,search_entities,"""Productos Ricolino""",13,compact; RFC/LEI,,2026-12-02
+2026-12-02,M5,search_entities,"""Danone de Mexico""",105,compact; RFC,,2026-12-02
+2026-12-02,M5,search_entities,"""Ferrero de Mexico""",72,compact; RFC/LEI,,2026-12-02
+2026-12-02,M5,search_entities,"""Unilever de Mexico""",194,compact; RFC,,2026-12-02
+2026-12-02,M5,search_entities,"""Jugomex""",23,compact; RFC + SIGER,,2026-12-02
+2026-12-02,M5,find_beneficial_owners,RICOLINO,1,subsidiary_of Grupo Bimbo (historic),,2026-12-02
+2026-12-02,M5,find_beneficial_owners,JUGOMEX,0,none,,2026-12-02
+2026-12-02,M5,tavily_search,Mondelez Ricolino acquisition,4,closed Nov 2022,,2026-12-02
+2026-12-02,M5,tavily_search,ABIMAPI associadas Bauducco,5,current member list incl. Bauducco/Barilla/Mondelez,,2026-12-02
+2026-12-02,M5,tavily_search,ConMexico empresas asociadas,5,member list incl. Nestle/PepsiCo/Sigma/JDV/Gepp,,2026-12-02
+2026-12-02,M5,tavily_search,Arca Continental Bokados Nacional de Alimentos y Helados,6,Arca AR2016: NAYHSA 99.99% subsidiary,,2026-12-02
+2026-12-02,M5,tavily_extract,Arca Continental AR2016,1,JDV associate; NAYHSA 99.99%,,2026-12-02

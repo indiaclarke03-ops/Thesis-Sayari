@@ -1,0 +1,86 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M5,search_entities,"""Comercializadora PepsiCo""",659,"fragmented; mostly DENUE establishment nodes; limit ignored"
+2026-12-02,M5,search_entity_facets,"""Comercializadora PepsiCo Mexico""",617,"MEX 611; company 610; 597 from one establishment source"
+2026-12-02,M5,tavily_extract,disclosures.ifc.org SII 48820,1,"404 (bare URL)"
+2026-12-02,M5,tavily_search,IFC 48820 PepsiCo Mexico,6,"EWS mirror + IFC page; trade-site gives company RFC"
+2026-12-02,M5,tavily_extract,IFC SII 48820 gtsf-pepsico-mexico + EWS,2,"IFC page: sponsor Comercializadora PepsiCo Mexico S. de RL de CV and other Mexican subsidiaries of PepsiCo; signed 2024-08-08"
+2026-12-02,M5,search_entities,COMERCIALIZADORA_PEPSICO_MX (by company RFC),1,"single registry-linked node; RFC+RNIE"
+2026-12-02,M5,find_beneficial_owners,COMERCIALIZADORA_PEPSICO_MX,1,"only 1 private person shareholder (counted); no corporate parent"
+2026-12-02,M5,get_entity_profile,COMERCIALIZADORA_PEPSICO_MX,50,"no corporate owner edge; ships_to PepsiCo entities; 67 branches"
+2026-12-02,M5,search_entities,CORPORATIVO_INTL_MEXICANO + Gamesa,0,no hit with brand word
+2026-12-02,M5,search_entities,"""Corporativo Internacional Mexicano""",15,RNIE node at PepsiCo Mexico HQ address; CorpWatch (SEC Ex21-derived) node; RFC node
+2026-12-02,M5,find_beneficial_owners,CORP_INTL_MEXICANO (CorpWatch node),2,subsidiary_of PepsiCo Inc. (1 hop)
+2026-12-02,M5,find_shortest_path,COMERCIALIZADORA_PEPSICO_MX -> PEPSICO_INC,1,"length 3 via ships_to Quaker Oats + linked_to; trade, not equity"
+2026-12-02,M5,tavily_search,PepsiCo 10-K Exhibit 21 Mexican subsidiaries (sec.gov),6,FY2025 Ex21 found
+2026-12-02,M5,tavily_extract,sec.gov PepsiCo FY2025 10-K Exhibit 21,1,"lists Comercializadora PepsiCo Mexico, Confiteria Alegro, Corporativo Internacional Mexicano"
+2026-12-02,M5,search_entities,"""Embotelladora y Distribuidora GEPP""",31,mostly DENUE establishments; one RNIE node
+2026-12-02,M5,find_beneficial_owners,EMB_DIST_GEPP,0,no owners in Sayari
+2026-12-02,M5,tavily_search,Cultiba annual report GEPP PepsiCo 20%,6,Cultiba BMV annual reports 2012/2021/2022/2025 + 1T17 release
+2026-12-02,M5,search_entities,"""Naturasol S.A. de C.V.""",1,funded borrower node for path tests
+2026-12-02,M5,search_entities,"""Grupo Bimbo, S.A.B. de C.V.""",2,listed parent node (LEI)
+2026-12-02,M5,find_downstream_entities,"GRUPO_BIMBO (MEX, depth 2)",40,"Bimbo SA, Barcel, Corporativo Bimbo, Productos Ricolino SAPI, Ricolino SA de CV at 1 hop"
+2026-12-02,M5,find_shortest_path,GRUPO_BIMBO -> NATURASOL,0,HTTP 408 timeout
+2026-12-02,M5,search_entities,"""Danone de Mexico, S.A. de C.V.""",5,RNIE node (FRA/MEX) and SIGER node
+2026-12-02,M5,find_beneficial_owners,DANONE_MEXICO (RNIE node),0,no owners in Sayari
+2026-12-02,M5,find_beneficial_owners,DANONE_MEXICO (SIGER node),0,no owners in Sayari
+2026-12-02,M5,tavily_search,Danone list of subsidiaries Danone de Mexico,5,danone.com list of subsidiaries 2023
+2026-12-02,M5,tavily_extract,danone.com listofsubsidiaries2023.pdf,1,Danone de Mexico 100%; Envasadora La Suprema (in liquidation) 100%; Danonebel; Danone Kazakhstan
+2026-12-02,M5,search_entities,"""Desde el Corazon del Fruto""",11,SIGER+RFC+LEI node; DENUE nodes in Puebla
+2026-12-02,M5,search_entities,"""Envasadora La Suprema""",4,SIGER node and RNIE node (FRA/MEX) - possible two entities
+2026-12-02,M5,search_entities,"""Confiteria Alegro""",4,RFC/RNIE node (RFC date and RNIE number adjacent to Comercializadora PepsiCo); CorpWatch node
+2026-12-02,M5,find_beneficial_owners,DESDE_CORAZON_FRUTO,0,no owners
+2026-12-02,M5,find_beneficial_owners,ENVASADORA_LA_SUPREMA (SIGER node),8,"8 private persons (counted, not named)"
+2026-12-02,M5,search_entities,"""Effem Mexico""",182,RFC/acuris node and SIGER node
+2026-12-02,M5,search_entities,"""Comercializadora Eloro""",126,RFC/SIGER/LEI node
+2026-12-02,M5,search_entities,"""Ajemex""",67,RFC node and SIGER node
+2026-12-02,M5,find_beneficial_owners,EFFEM_MEXICO,1,1 private person shareholder
+2026-12-02,M5,find_beneficial_owners,COM_ELORO,2,has_shareholder Grupo Jumex SA de CV + 1 private person
+2026-12-02,M5,find_beneficial_owners,AJEMEX,0,no owners
+2026-12-02,M5,search_entities,"""Comercializadora de Lacteos y Derivados""",279,RFC/LEI node
+2026-12-02,M5,search_entities,"""Compania Industrial Azucarera"" (CIASA)",0,no hit
+2026-12-02,M5,search_entities,"""Casa Cuervo, S.A. de C.V.""",22,SIGER node
+2026-12-02,M5,find_beneficial_owners,COM_LACTEOS_DERIVADOS,2,subsidiary_of Grupo Lala SAB de CV + 1 private person
+2026-12-02,M5,find_beneficial_owners,CASA_CUERVO,2,2 private persons
+2026-12-02,M5,search_entities,"""Industrial Azucarera"" CIASA",2,Bolivian entities only - not the plaintiff
+2026-12-02,M5,search_entities,"""Elias Pando""",30,"company node, sparse"
+2026-12-02,M5,search_entities,"""Embotelladora Las Margaritas""",93,SIGER node and RFC node
+2026-12-02,M5,search_entities,"""Bebidas Refrescantes de Nogales""",28,SIGER SAPI node and RFC node
+2026-12-02,M5,find_beneficial_owners,EMB_LAS_MARGARITAS,3,has_shareholder Organizacion Rica SA de CV (2 nodes) + 1 private person
+2026-12-02,M5,find_beneficial_owners,BEB_REFRESCANTES_NOGALES,7,"private persons only (about 5 distinct, counted)"
+2026-12-02,M5,find_beneficial_owners,ELIAS_PANDO,0,no owners
+2026-12-02,M5,search_entities,"""Botanas y Derivados""",119,RFC/LEI node
+2026-12-02,M5,search_entities,"""Productos Pesqueros de Matancitas""",6,"RFC node, SIGER nodes"
+2026-12-02,M5,search_entities,"""Embotelladora Garci Crespo""",10,CorpWatch (SEC Ex21-derived) node
+2026-12-02,M5,find_beneficial_owners,EMB_GARCI_CRESPO (CorpWatch node),25,subsidiary_of The Pepsi Bottling Group Inc.; Bottling Group LLC -> PepsiCo Inc.; rest institutional holders
+2026-12-02,M5,find_beneficial_owners,BOTANAS_DERIVADOS,1,subsidiary_of Xignux SA de CV
+2026-12-02,M5,find_beneficial_owners,PP_MATANCITAS,0,no owners
+2026-12-02,M5,search_entities,"""Distribuidora de la Costa de Nayarit""",31,"SIGER node, RFC node"
+2026-12-02,M5,search_entities,"""Bebiendo, S.A. de C.V.""",0,no hit
+2026-12-02,M5,search_entities,"""Alimentos Benefits""",9,RFC/SIGER/LEI node
+2026-12-02,M5,find_beneficial_owners,ALIMENTOS_BENEFITS,4,subsidiary_of Grupo Herdez SAB; has_shareholder Grupo Nutrisa SAB; 2 private persons
+2026-12-02,M5,find_beneficial_owners,DIST_COSTA_NAYARIT,7,"private persons only (5 distinct, counted)"
+2026-12-02,M5,search_entities,"""Comercializadora Isabel""",35,RFC node
+2026-12-02,M5,search_entities,"""Empacadora la Merced""",14,RFC+RNIE node
+2026-12-02,M5,search_entities,"""CCP Productos""",7,RFC+LEI+RNIE node (CYP country tag)
+2026-12-02,M5,search_entities,"""Distribuidora Bondy Fiesta""",9,RFC node
+2026-12-02,M5,find_beneficial_owners,EMPACADORA_LA_MERCED,0,no owners
+2026-12-02,M5,find_beneficial_owners,CCP_PRODUCTOS,0,no owners
+2026-12-02,M5,search_entities,"""Combo, Mercado de Congelados""",0,no hit
+2026-12-02,M5,search_entities,"""Empacond""",4,"RFC node, SIGER node"
+2026-12-02,M5,search_entities,"""Comercial Dos Costas""",13,RFC node (carries a chinese_soe_adjacent flag - not interpreted)
+2026-12-02,M5,search_entities,"""Productos Pesqueros de Guaymas""",9,"SIGER node, RFC node"
+2026-12-02,M5,search_entities,"""Empacados, S.A. de C.V.""",13,SIGER node; generic name
+2026-12-02,M5,search_entities,"""Desarrollo Comercial Abarrotero""",17,SIGER node (registry office shared with Decasa and Basicos)
+2026-12-02,M5,search_entities,"""Botanas y Frituras del Sureste""",37,SIGER node
+2026-12-02,M5,search_entities,"""Abarrotera del Duero""",555,RFC/LEI node
+2026-12-02,M5,search_entities,"""Decasa del Centro""",3,SIGER nodes
+2026-12-02,M5,search_entities,"""Basicos en Alimentos""",21,SIGER+RFC node
+2026-12-02,M5,search_entities,"""Cocentro, S.A. de C.V.""",3,"SIGER node, RFC node"
+2026-12-02,M5,search_entities,"""Tradicion en Pastelerias""",312,"SIGER node, RFC node"
+2026-12-02,M5,find_shortest_path,CONFITERIA_ALEGRO (RFC node) -> COMERCIALIZADORA_PEPSICO_MX,0,HTTP 408 timeout
+2026-12-02,M5,find_shortest_path,ENVASADORA_LA_SUPREMA (RNIE node) -> DANONE_MEXICO,0,no path found
+2026-12-02,M5,find_shortest_path,DESDE_CORAZON_FRUTO -> NATURASOL,0,HTTP 408 timeout
+2026-12-02,M5,find_shortest_path,CONFITERIA_ALEGRO (CorpWatch node) -> PEPSICO_INC,1,1 hop subsidiary_of
+2026-12-02,M5,find_shortest_path,EMB_DIST_GEPP -> PEPSICO_INC,0,no path found
+2026-12-02,M5,tavily_search,Garci Crespo GEPP brand,5,gepp.com.mx brand page: Garci Crespo is a GEPP brand
+2026-12-02,M5,tavily_search,Bimbo sale of Ricolino to Mondelez,3,Mondelez IR release 2022-04-25

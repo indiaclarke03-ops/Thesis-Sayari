@@ -1,0 +1,15 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,Naturasol,61,registry node (SIGER FME 5934) + trade node (RFC) + ~26 MX trademark nodes; many unrelated same-name firms
+2026-12-02,M1,get_entity_profile,NATURASOL_REG,1,"2 private shareholders (no %), 1 manager; former apoderados; reg 2001-04-25"
+2026-12-02,M1,search_entities,Mielmex,5,"only DENUE establishment nodes (Tepotzotlan, Tekax) + CN trademark; no registry node"
+2026-12-02,M2,get_entity_profile,TM NATURASOL DESDE 1977,1,"owner = PRIVATE_PERSON_2 (natural person), IMPI MARCIA"
+2026-12-02,M2,traverse_network,PRIVATE_PERSON_2 (TM owner node),21,"owner_of 19 trademark nodes (Naturasol, Selma Farms, Kekis, Flautis, Nat-Chitos, USPTO)"
+2026-12-02,M4/M8,check_watchlist,NATURASOL_REG,50,all 4-hop paths via notaries public; discarded
+2026-12-02,M4/M8,search_entity_facets,"""NATURASOL""",61,political_exposure 0; regulatory_action 0; sanctions 0; no PEP/declaration source type
+2026-12-02,M8,search_entities,RFC NAT0104253X3,1,only trade node; no SAT 69/69-B taxpayer node found
+2026-12-02,M6,get_upstream_supply_chain,NATURASOL_TRADE,100,"peanuts US/BRA, cashews VNM (suppliers ILAB-flagged), nuts US, potatoes US, machinery; 1 Xinjiang supplier"
+2026-12-02,M6,search_shipments,shipper XinJiang Tianjiao Hong An,0,name filter failed (S005)
+2026-12-02,M7,traverse_network,NATURASOL_TRADE ships_to,27,honey buyers DEU/DNK/USA; Costco; Nestle de Colombia; Naturasol USA LLC
+2026-12-02,M7,search_shipments,NATURASOL -> NESTLE DE COLOMBIA (COL),11,8 honey shipments 2014-2015 entity-ID matched both ends; +1 to Industrias La Coruna
+2026-12-02,M2,get_entity_profile,NATURASOL_USA,1,"TX LLC reg 2025-03-06; 2 managers (private, ex-apoderados of Naturasol); receives from Naturasol"
+2026-12-02,M1,tavily_extract,"IDB Invest 14926-01, 13117-01; IFC 48923",3,IDB pages read; IFC SII page 404

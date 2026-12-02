@@ -1,0 +1,6 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Muller Group,"Müller (Müllermilch, Müller Corner)",not retrieved,,none in Sayari for DEU/EU,,unclear,low,C,,2026-12-02,Sayari has no IP data source for DEU/LUX/CHE (lookup_data_sources). Trademark owner not checked in DPMA/EUIPO
+Muller Group,Weihenstephan,not retrieved,,none in Sayari,,unclear,low,C,,2026-12-02,Operating company Molkerei Weihenstephan GmbH & Co. KG is in the group tree (B)
+Muller Group,Landliebe,not retrieved,,none in Sayari,,unclear,low,C,,2026-12-02,Landliebe GmbH in group tree (B)
+Muller Group,Homann / Nadler,not retrieved,,none in Sayari,,unclear,low,C,,2026-12-02,"Homann Feinkost GmbH, Nadler Feinkost GmbH in group tree (B)"
+Muller Group,Nordsee,not retrieved,,none in Sayari,,unclear,low,C,,2026-12-02,NORDSEE Holding GmbH in group tree (B)

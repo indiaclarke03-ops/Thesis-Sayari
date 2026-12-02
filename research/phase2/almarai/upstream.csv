@@ -1,0 +1,5 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,BEYTI_TRADE,HAVERO,NLD,,dairy ingredients (trader),,,0,soe_adjacent,receives_from edge; shipment rows not pulled,B,Count/HS not retrieved,,2026-12-02
+U2,BEYTI_TRADE,ARSHINE,CHN,,food additives,,,0,exports_ilab_forced_labor; exports_eudr_shipment_wood,receives_from edge,B,Supplier-level flags only,,2026-12-02
+U3,BEYTI_TRADE,DEWANG,CHN,,aluminium (packaging),,,0,none shown,receives_from edge,B,,,2026-12-02
+U4,BEYTI,sugar/milk powder/juice concentrate suppliers,,0402;1701;2009,,,,0,,Egyptian import data not seen for Beyti registry node,B,"Searched, not found in the sources searched",,2026-12-02

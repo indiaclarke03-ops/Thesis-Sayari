@@ -1,0 +1,5 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+dogus,Doğuş (tea),DOĞUŞ ÇAY ... A.Ş. (presumed),TUR,not searched (TÜRKPATENT not in Sayari; no owner_of links on group nodes),,unclear,medium,C,https://finance.yahoo.com/news/turkish-tea-company-dogus-talks-131959803.html,2026-12-02,Brand ownership by corporate records/press only
+dogus,Patos (chips),group company (unconfirmed),TUR,not searched,,unclear,medium,C,https://finance.yahoo.com/news/turkish-tea-company-dogus-talks-131959803.html,2026-12-02,Reuters 2019: Doğuş Çay owns potato chips companies Patos and Çipso
+dogus,Çipso (chips),group company (unconfirmed),TUR,not searched,,unclear,medium,C,https://finance.yahoo.com/news/turkish-tea-company-dogus-talks-131959803.html,2026-12-02,
+dogus,Doğuş Şeker (sugar),DOĞUŞ YİYECEK VE İÇECEK (unconfirmed),TUR,not searched,,unclear,medium,C,https://finance.yahoo.com/news/turkish-tea-company-dogus-talks-131959803.html,2026-12-02,

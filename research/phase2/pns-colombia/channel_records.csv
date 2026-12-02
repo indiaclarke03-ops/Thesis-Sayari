@@ -1,0 +1,2 @@
+record_id_local,group,recipient_entity,public_body,public_body_country,channel,amount,currency,amount_type,price_basis,date,source_url,retrieved_date,evidence_grade,match_confidence,notes
+CR1,PNS de Colombia,ALQUERIA,Ontario Teachers' Pension Plan (via Mesoamerica alliance),CAN,public_pension,,,ownership_pct_only,,2019,https://www.semana.com/quien-es-el-nuevo-socio-de-alqueria/273175,2026-12-02,C,low,Unconfirmed; listed for follow-up only; do not count

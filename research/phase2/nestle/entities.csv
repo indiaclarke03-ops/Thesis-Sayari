@@ -1,0 +1,9 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes,source_url,retrieved_date
+NE_VOLYN,LLC/PrAT Volynholding,UKR,borrower,,high,"EBRD PSD names LLC Volynholding, fully owned by Nestle S.A.; Sayari EDRPOU 20134889; Nestle FS 2024 lists LLC Volynholding, Torchyn, 100%",EBRD-N0586,operator,Torchyn sauces/ketchup plant; new Smolyhiv food plant (vermicelli) opened June 2025,,
+NE_EGYPT,Nestle Egypt S.A.E.,EGY,borrower,,high,name+country+CR 80825+LEI 2138001TCLQVM3WGD706; FS 2024 Giza 100%,EBRD-N0196,operator,6th of October City industrial zone sites,,
+NE_SPN,Societe des Produits Nestle S.A.,CHE,intermediate_holding,,high,CHE-109.815.753 + LEI 549300CJIDHZBCKJ7T95,,holding,"Direct shareholder of Volynholding (Sayari) and, per checko, of Nestle Rossiya since 2020-12-24",,
+NE_SA,Nestle S.A.,CHE,ultimate_parent,,high,"Group parent; LEI KY37LUS27QQX7BB93L28 appears on a Sayari node mislabelled ""Nestle Venezuela S.A.""",,holding,SIX-listed; widely held,,
+NE_MEXICO,"Nestle Mexico, S.A. de C.V.",MEX,litigant,,high,name+RFC NME980506LPA; lawsuits.json plaintiff; FS 2024 100%,,operator,"Sayari node conflates some foreign identifiers (FRA SIREN), so its flags are treated with caution",,
+NE_MARCAS,"Marcas Nestle, S.A. de C.V.",MEX,subsidiary,,high,RFC MNE0409226K9 + LEI; FS 2024 100%,,holding,Group brand-holding company in Mexico,,
+NE_RUSSIA,Nestle Rossiya LLC,RUS,subsidiary,,high,RUS INN 7705739450 / OGRN 1067746759662; FS 2024 Moscow 100%,,operator,Sayari flag sanctioned_ukr_nsdc,,
+PT_SMART,PT SMART Tbk (Sinar Mas Agro Resources and Technology),IDN,supplier,,medium,supplier entity in shipment rows to NE_EGYPT (entity id matched),,operator,Palm-oil processor,,

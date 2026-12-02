@@ -1,0 +1,28 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Almarai,ALMARAI_SA,Almarai Company,SAU,manufacturing,subsidiary,,2024-12-31,high,A,https://annualreport.almarai.com/assets/img/pdfs/Share%20price%20and%20shareholder%20information.pdf,2026-12-02,Listed parent
+Almarai,ALM_INV_HOLD_BHR,Almarai Investment Holding Company W.L.L.,BHR,holding,subsidiary,100,,medium,B,,2026-12-02,Buyer of PepsiCo 48% (2023)
+Almarai,ALM_INTL_HOLD_BHR,Almarai International Holding W.L.L,BHR,holding,subsidiary,,,medium,B,,2026-12-02,
+Almarai,ALM_BAHRAIN,Al Marai Company Bahrain W.L.L,BHR,distribution,subsidiary,,,medium,B,,2026-12-02,
+Almarai,IDJ_BMU,International Dairy and Juice Limited,BMU,holding,jv,"52 (Almarai, former)",2009-2023,medium,B,https://www.pepsico.com/newsroom/press-releases/2009/pepsicoalmarai-joint-venture-international-dairy-and-juice-limited-acquires-egyptian-dairy-and-juice-company-beyti,2026-12-02,JV with PepsiCo 48%; now 100% Almarai
+Almarai,IDJ_EGY,International Dairy and Juice (Egypt) Limited,EGY,holding,subsidiary,100 via ALM_INV_HOLD_BHR,current,medium,B,,2026-12-02,
+Almarai,IDJ_DUBAI,International Dairy and Juice Dubai Limited,ARE,holding,jv,,,low,C,,2026-12-02,Name only
+Almarai,BEYTI,International Company for Agro-Industrial Projects (Beyti),EGY,manufacturing,subsidiary,100 (post-2023),,high,A,https://disclosures.ifc.org/project-detail/ESRS/38323/almarai-project,2026-12-02,Funded operator
+Almarai,WESTERN_BAKERY,Western Bakery Company,SAU,manufacturing,subsidiary,,,medium,B,,2026-12-02,L'usine bakery (name)
+Almarai,MODERN_FOOD,Modern Food Industries Company Limited,SAU,manufacturing,subsidiary,,,medium,B,,2026-12-02,Via Western Bakeries; 7DAYS-type products (name)
+Almarai,BAKEMART_FZ,Bakemart FZ-LLC,ARE,manufacturing,subsidiary,,,medium,B,,2026-12-02,
+Almarai,BAKEMART_LLC,Bakemart (L.L.C),ARE,manufacturing,subsidiary,,,medium,B,,2026-12-02,
+Almarai,ALM_DRINKS_ARE,Almarai Company Drinks Manufacturing - Sole Proprietorship,ARE,manufacturing,subsidiary,100,,medium,B,,2026-12-02,
+Almarai,ALM_BABYFOOD,Al Marai Baby Food Single Person Company,SAU,manufacturing,subsidiary,100,,medium,B,,2026-12-02,Infant formula
+Almarai,NOURLAC,Nourlac Company Limited,SAU,manufacturing,subsidiary,,,medium,B,,2026-12-02,Infant nutrition
+Almarai,PREMIER_FOODS,Premier Foods Industries Single Person Company,SAU,manufacturing,subsidiary,100,,medium,B,,2026-12-02,
+Almarai,ALYOUM_OMN,Alyoum for Food Products Company LLC,OMN,manufacturing,subsidiary,,,medium,B,,2026-12-02,Poultry brand
+Almarai,HADCO,Hail Agricultural Development Co.,SAU,other,subsidiary,,,medium,B,,2026-12-02,Agriculture
+Almarai,TASEEL,Pure Breed Poultry Company (Taseel),SAU,other,subsidiary,,,medium,B,,2026-12-02,
+Almarai,FONDOMONTE_ARG,Fondomonte Inversiones Argentina S.A.,ARG,other,subsidiary,,,medium,B,,2026-12-02,Fodder farming
+Almarai,FONDOMONTE_DESC,Fondomonte El Descanso S.A.,ARG,other,subsidiary,,,medium,B,,2026-12-02,
+Almarai,FONDOMONTE_SAND,Fondomonte Sandoval S.A.,ARG,other,subsidiary,,,medium,B,,2026-12-02,
+Almarai,AGRO_TERRA,Agro Terra S.A.,ARG,other,subsidiary,,,low,C,,2026-12-02,
+Almarai,AL_RAWABI_JOR,Al Rawabi for Juice and UHT Milk Manufacturing,JOR,manufacturing,subsidiary,,,low,C,,2026-12-02,Possible Cedar Rose conflation
+Almarai,AL_MUTHEDOON_JOR,Al Muthedoon for Dairy Production,JOR,manufacturing,subsidiary,,,low,C,,2026-12-02,Possible conflation
+Almarai,BLUE_YULAN,Blue Yulan S.A.,LUX,holding,subsidiary,,,low,C,,2026-12-02,Luxembourg; unverified
+Almarai,ZAIN_KSA,Mobile Telecommunications Company Saudi Arabia,SAU,other,associate,1.06,,low,C,,2026-12-02,Likely conflation; excluded from counts

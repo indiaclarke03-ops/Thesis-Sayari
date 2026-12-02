@@ -1,0 +1,3 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+dogus,DOGUS_CAY,KARAKAN_HOLDING,owns_majority,,2026,A,https://disclosures.ifc.org/project-detail/SII/51743/dogus-cay,2026-12-02,IFC sponsor statement
+dogus,DOGUS_YIYECEK,KARAKAN_HOLDING,"related (same address, same family; ownership not recorded)",,,C,,,Bloomberg HT (2018) and Reuters (2019) treat the sugar purchases as Doğuş Çay group deals; ownership direction between the two companies unconfirmed

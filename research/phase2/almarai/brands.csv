@@ -1,0 +1,5 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+Almarai,7DAYS,Chipita Industrial and Commercial Company S.A. (D.T. Chipita S.A.),GRC,IMPI MARCIA (MEX) RM201601797291 / reg 1965499,2016,N,high,B,,2026-12-02,"Brand sold by Almarai in GCC/Egypt is owned (in Mexico) by Chipita (Mondelez since 2022, secondary); Egyptian/Saudi registries not in Sayari"
+Almarai,ALMARAI,not found in the sources searched,,,,unclear,low,C,,2026-12-02,No IP node owned by the parent node
+Almarai,BEYTI,not found in the sources searched,,,,unclear,low,C,,2026-12-02,
+Almarai,L'USINE / ALYOUM / NURALAC / FARM'S SELECT,not found in the sources searched,,,,unclear,low,C,,2026-12-02,

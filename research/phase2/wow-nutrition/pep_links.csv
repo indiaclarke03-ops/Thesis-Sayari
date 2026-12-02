@@ -1,0 +1,2 @@
+link_id,entity_key,pep_name_if_public_office,office,office_dates,role_at_firm,role_dates,food_policy_relevant(Y/N),revolving_door(Y/N),which_first,record_id,evidence_grade,match_confidence,private_individuals_count_note,source_url,retrieved_date
+L1,WOW_SA;BSC_EMP,,None found,,,,N,N,n/a,,B,high,"check_watchlist depth 2 returned 0. 3 officers counted, not named. One officer carries mass_business_registration flag (private person; not named)",,2026-12-02

@@ -1,0 +1,14 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Pandurata (Bauducco),PAND_ALIM,PAND_PART,shareholder,99.99,2026-09-28,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,Receita + IFC SII
+Pandurata (Bauducco),PAND_ALIM,BEDECE,shareholder,residual,2018-04-27,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,IFC SII
+Pandurata (Bauducco),PAND_VAREJO,PAND_ALIM,shareholder,100,2026-09-28,B,,2026-12-02,
+Pandurata (Bauducco),ELLECE_VAREJO,PAND_ALIM,shareholder,99.99,2026-09-28,B,,2026-12-02,
+Pandurata (Bauducco),ELLECE_LOG,PAND_ALIM,shareholder,100,2026-09-28,B,,2026-12-02,
+Pandurata (Bauducco),BETA_COMMERCE,PAND_ALIM,shareholder,,2026-09-28,B,,2026-12-02,
+Pandurata (Bauducco),INTERFACE_CC,PAND_ALIM,shareholder,,2026-09-28,B,,2026-12-02,
+Pandurata (Bauducco),BAUD_CIA,PAND_PART,shareholder (former),,,B,,2026-12-02,
+Pandurata (Bauducco),BAUD_NORDESTE_SA,BAUD_CIA,shareholder,,,B,,2026-12-02,
+Pandurata (Bauducco),PAND_NORDESTE,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+Pandurata (Bauducco),BAUD_MINAS,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+Pandurata (Bauducco),BAUD_COMERCIAL,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+Pandurata (Bauducco),PAND_ASSESSORIA,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,

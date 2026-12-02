@@ -1,0 +1,6 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,DOGUS_CAY,Georgian Trading Company; Majid Al Futtaim Hypermarkets (Carrefour) Georgia,GEO,,tea / snacks,2019-01,2024-09,,N (no binding GEO measure in regulation.json),traverse ships_to by entity ID (40 of 52 buyers); countries from names,B,
+D2,DOGUS_CAY,Oman Foodstuff Factory; Muscat United Food Industries,OMN,,tomato paste / food inputs (likely),,,,Y (OMN SSB tax 2019; trans-fat 2022),as above,C,product inferred
+D3,DOGUS_CAY,Antonio Petti fu Pasquale S.p.A.; Frank Hoffmann Konserven GmbH,ITA;DEU,2002 (likely),tomato paste (to processors),,,,Y (ITA R0206; DEU R0192),as above,C,Turkish tomato paste to Italian/German processors; product inferred from buyer type
+D4,DOGUS_CAY,"Orkla Foods Romania; Bulgarian and Balkan wholesalers (Ekspress 2019, Rodopi Les 65, Kaftan Group, Propont S)",ROU;BGR;BIH/SRB,,tea / snacks,,,,"Y (ROU, BGR binding measures)",as above,B,
+D5,DOGUS_CAY,"German/Austrian ethnic wholesalers (Akpa Handels, Pala-Food, Fellx Austria); USA (Macar & Sons, BSB Foods)",DEU;AUT;USA,,tea / snacks,,,,Y,as above,B,

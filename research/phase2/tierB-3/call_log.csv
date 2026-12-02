@@ -1,0 +1,110 @@
+group,timestamp,module,tool,query_or_entity,result_count,notes
+Vonpar Alimentos,2026-12-02T16:45Z,M1,sayari.search_entities,Vonpar Alimentos,2,
+Vonpar Alimentos,2026-12-02T16:46Z,M1,sayari.find_beneficial_owners,VONPAR_ALIM,0,
+Vonpar Alimentos,2026-12-02T16:47Z,M1,sayari.get_entity_profile,VONPAR_ALIM,1,no shareholders
+Vonpar Alimentos,2026-12-02T16:48Z,M4/M8,sayari.check_watchlist,VONPAR_ALIM,0,
+Vonpar Alimentos,2026-12-02T16:49Z,M1,sayari.search_entities,Vonpar Participacoes,2,
+Vonpar Alimentos,2026-12-02T16:50Z,M1,tavily.search,Neugebauer Vonpar controle,6,
+New Greenfield Bakery Plant,2026-12-02T16:51Z,M1,tavily.extract,eib.org 20170447,1,promoter unnamed
+New Greenfield Bakery Plant,2026-12-02T16:52Z,M1,tavily.search,EIB greenfield bakery Poland buns,6,
+New Greenfield Bakery Plant,2026-12-02T16:53Z,M1,tavily.search,nowa piekarnia bulki EBI,8,
+New Greenfield Bakery Plant,2026-12-02T16:54Z,M1,tavily.search,new burger bun bakery Poland 2019,8,LUB Nowa Sol
+New Greenfield Bakery Plant,2026-12-02T16:55Z,M1,tavily.extract,lantmannenunibake.com blog,1,
+New Greenfield Bakery Plant,2026-12-02T16:56Z,M1,tavily.search,Lantmannen Unibake Nowa Sol EIB,6,
+New Greenfield Bakery Plant,2026-12-02T16:57Z,M1,sayari.search_entities,Lantmannen Unibake Poland sp. z o.o.,1,sparse
+New Greenfield Bakery Plant,2026-12-02T16:58Z,M1,sayari.search_entities,UNIBAKE POLAND KRS name,1,
+New Greenfield Bakery Plant,2026-12-02T16:59Z,M1,sayari.find_beneficial_owners,LUB_POL,3,
+New Greenfield Bakery Plant,2026-12-02T17:00Z,M1,tavily.search,Lantmannen Unibake EIB Poland 2018,6,"GTA: unknown promoter, 26 Jun 2018"
+Nabati Group,2026-12-02T17:01Z,M1,sayari.search_entities,Kaldu Sari Nabati Indonesia,14,
+Nabati Group,2026-12-02T17:02Z,M1,sayari.find_beneficial_owners,KSNI,2,
+Nabati Group,2026-12-02T17:03Z,M1,sayari.traverse_network,KSNI,2,
+Nabati Group,2026-12-02T17:04Z,M4/M8,sayari.check_watchlist,KSNI,16,all trade adjacency; output saved
+Nabati Group,2026-12-02T17:05Z,M1,tavily.extract,IFC 40460,0,404
+Nabati Group,2026-12-02T17:06Z,M1,tavily.search,IFC 40460 Nabati,5,SPI found
+Fazer,2026-12-02T17:07Z,M1,sayari.search_entities,OOO Fatser,0,connection lost
+Fazer,2026-12-02T17:08Z,M1,sayari.search_entities,OOO Fatser,2566,saved to file
+Fazer,2026-12-02T17:09Z,M1,sayari.find_beneficial_owners,FAZER_OAO,13,
+Fazer,2026-12-02T17:10Z,M1,sayari.get_entity_profile,FAZER_OAO,1,
+Fazer,2026-12-02T17:11Z,M1,sayari.traverse_network,FAZER_OAO,5,predecessors/successor
+Fazer,2026-12-02T17:12Z,M1,sayari.find_beneficial_owners,FAZER_RU_LLC,4,
+Fazer,2026-12-02T17:13Z,M1,tavily.search,Fazer sells Russian business Kolomenskiy,5,
+Nuvibev Sgps,2026-12-02T17:14Z,M1,sayari.search_entities,Nuvibev SGPS,5,
+Nuvibev Sgps,2026-12-02T17:15Z,M1,tavily.search,IFC 48698 Nuvibev,6,
+Nuvibev Sgps,2026-12-02T17:16Z,M1,tavily.extract,IFC 48698 page,1,
+Nuvibev Sgps,2026-12-02T17:17Z,M1,sayari.find_beneficial_owners,NUVIBEV,1,
+Nuvibev Sgps,2026-12-02T17:18Z,M4,sayari.check_watchlist,NUVIBEV (pep),0,
+Nuvibev Sgps,2026-12-02T17:19Z,M1,sayari.get_entity_profile,FONTEFREIXO (PRT node),1,100%
+Nuvibev Sgps,2026-12-02T17:20Z,M1,tavily.search,Fontefreixo Holding,6,Malta
+Nuvibev Sgps,2026-12-02T17:21Z,M1,sayari.search_entities,Fontefreixo,2,
+Nuvibev Sgps,2026-12-02T17:22Z,M1,sayari.traverse_network,NUVIGROUP,10,
+Nuvibev Sgps,2026-12-02T17:23Z,M1,sayari.find_beneficial_owners,FONTEFREIXO (MLT),2,
+SEE Bakery (Mlinar),2026-12-02T17:24Z,M1,sayari.search_entities,Mlinar pekarska industrija,6,
+SEE Bakery (Mlinar),2026-12-02T17:25Z,M1,sayari.find_beneficial_owners,MLINAR,1,
+SEE Bakery (Mlinar),2026-12-02T17:26Z,M1,tavily.search,EBRD Mlinar 2025,6,
+SEE Bakery (Mlinar),2026-12-02T17:27Z,M1,sayari.search_entities,SEE Bakery International,7,
+SEE Bakery (Mlinar),2026-12-02T17:28Z,M1,sayari.find_beneficial_owners,ORSO_GLOBAL,0,
+SEE Bakery (Mlinar),2026-12-02T17:29Z,M1,sayari.get_entity_profile,SEEB_SARL,1,
+SEE Bakery (Mlinar),2026-12-02T17:30Z,M1,sayari.find_beneficial_owners,SEEB_TOPCO,3,
+SEE Bakery (Mlinar),2026-12-02T17:31Z,M1,tavily.extract,EBRD Mlinar press release,1,
+SEE Bakery (Mlinar),2026-12-02T17:32Z,M4,sayari.check_watchlist,MLINAR (pep),0,
+Papadopoulos,2026-12-02T17:33Z,M1,sayari.search_entities,Papadopoulos E.J. Biscuits bread factory Greece,0,
+Papadopoulos,2026-12-02T17:34Z,M1,tavily.extract,eib.org 20210299,1,
+Papadopoulos,2026-12-02T17:35Z,M1,sayari.search_entities,PAPADOPOULOS OR query,0,
+Papadopoulos,2026-12-02T17:36Z,M1,sayari.search_entities,Papadopoulos Oinofyta,0,
+Papadopoulos,2026-12-02T17:37Z,M1,sayari.search_entities,Papadopoulos S.A. biscuits,16,
+Papadopoulos,2026-12-02T17:38Z,M1,sayari.find_beneficial_owners,PAPADOPOULOS,0,
+Papadopoulos,2026-12-02T17:39Z,M4,sayari.check_watchlist,PAPADOPOULOS (pep),0,
+Papadopoulos,2026-12-02T17:40Z,M1,tavily.search,Greek shareholders query,5,not useful
+Patisen,2026-12-02T17:41Z,M1,sayari.search_entities,Patisen,85,saved
+Patisen,2026-12-02T17:42Z,M8,sayari.check_watchlist,PATISEN,1,PSA sanctioned node
+Patisen,2026-12-02T17:43Z,M1,sayari.get_entity_profile,PATISEN,1,
+Patisen,2026-12-02T17:44Z,M8,sayari.get_entity_profile,PATISEN_SANC,1,South Korea list
+Patisen,2026-12-02T17:45Z,M8,tavily.search,Patisen North Korea sanctions,6,Yonhap/RUSI/VOA
+Patisen,2026-12-02T17:46Z,M8,tavily.search,MOFA Nov 2024 sanctions Patisen,6,
+Patisen,2026-12-02T17:47Z,M8,tavily.search,mofa.go.kr Patisen,5,primary not found
+Patisen,2026-12-02T17:48Z,M1,tavily.extract,IFC 30929,0,404
+Patisen,2026-12-02T17:49Z,M1,tavily.search,IFC 30929 Patisen,4,SPI found
+Chipita,2026-12-02T17:50Z,M1,sayari.search_entities,Chipita Gida Uretim A.S.,12,
+Chipita,2026-12-02T17:51Z,M1,sayari.find_beneficial_owners,CHIPITA_TR,0,
+Chipita,2026-12-02T17:52Z,M1,tavily.search,Chipita Mondelez Turkey,6,
+Chipita,2026-12-02T17:53Z,M1,sayari.get_entity_profile,CHIPITA_TR,1,
+Chipita,2026-12-02T17:54Z,M1,tavily.search,Chipita Gida Mondelez Turkiye,6,
+Chipita,2026-12-02T17:55Z,M1,tavily.search,Mondelez Exhibit 21 Chipita,5,
+Chipita,2026-12-02T17:56Z,M1,tavily.extract,Mondelez Ex.21 FY2023,1,no Chipita TR
+Chipita,2026-12-02T17:57Z,M4,sayari.check_watchlist,CHIPITA_TR (pep),0,
+Dff - Ulduz,2026-12-02T17:58Z,M1,sayari.search_entities,Ulduz Azerbaijan,1,irrelevant
+Dff - Ulduz,2026-12-02T17:59Z,M1,tavily.search,EBRD Ulduz Azerbaijan,6,
+Dff - Ulduz,2026-12-02T18:00Z,M1,sayari.search_entities,Veyseloglu,113,saved
+Dff - Ulduz,2026-12-02T18:01Z,M4,sayari.check_watchlist,VEYSELOGLU (pep),33,trade adjacency only; saved
+Cris-Tim,2026-12-02T18:02Z,M1,sayari.search_entities,CRIS-TIM FAMILY HOLDING,3,
+Cris-Tim,2026-12-02T18:03Z,M1,sayari.find_beneficial_owners,CRISTIM_FH,3,
+Cris-Tim,2026-12-02T18:04Z,M1/M3,tavily.search,Cris-Tim IPO shareholding EBRD,6,
+Cris-Tim,2026-12-02T18:05Z,M4,sayari.check_watchlist,CRISTIM_FH (pep),0,
+Societe Agro-Industrie De Cote D'Ivoire,2026-12-02T18:06Z,M1,sayari.search_entities,Societe Agro-Industrie de Cote d'Ivoire SAICI,0,
+Societe Agro-Industrie De Cote D'Ivoire,2026-12-02T18:07Z,M1,sayari.search_entities,Agro-Industrie de Cote d'Ivoire,4,
+Societe Agro-Industrie De Cote D'Ivoire,2026-12-02T18:08Z,M1,tavily.search,IFC 36031 Agro CI,5,
+Societe Agro-Industrie De Cote D'Ivoire,2026-12-02T18:09Z,M4,sayari.check_watchlist,AGROCI (pep),0,
+Dodla Dairy,2026-12-02T18:10Z,M1,sayari.search_entities,Dodla Dairy Limited,26,
+Dodla Dairy,2026-12-02T18:11Z,M4,sayari.check_watchlist,DODLA (pep),0,
+Dodla Dairy,2026-12-02T18:12Z,M1/M3,sayari.find_beneficial_owners,DODLA,41,
+Incom Bond Issuance,2026-12-02T18:13Z,M1,sayari.search_entities,Incom d.o.o. Ajdovscina sladoled,0,
+Incom Bond Issuance,2026-12-02T18:14Z,M1,sayari.search_entities,INCOM proizvodnja sladoleda,1,unrelated
+Incom Bond Issuance,2026-12-02T18:15Z,M1,sayari.search_entities,INCOM Ajdovscina,11,
+Incom Bond Issuance,2026-12-02T18:16Z,M1,tavily.search,EBRD Incom bond Slovenia,5,PSD 55922
+Incom Bond Issuance,2026-12-02T18:17Z,M4,sayari.check_watchlist,"INCOM (pep, depth1)",1,ZDS GIZ
+Dff - Imkon Plus Expansion,2026-12-02T18:18Z,M1,sayari.search_entities,IMKON PLUS,many,saved
+Dff - Imkon Plus Expansion,2026-12-02T18:19Z,M1,tavily.search,EBRD Imkon Plus Uzbekistan,5,not found
+Dff - Imkon Plus Expansion,2026-12-02T18:20Z,M1,sayari.get_entity_profile,IMKON_PLUS,1,
+Dff - Imkon Plus Expansion,2026-12-02T18:21Z,M1,sayari.find_beneficial_owners,IMKON_PLUS,1,
+Dff - Imkon Plus Expansion,2026-12-02T18:22Z,M8,sayari.check_watchlist,IMKON_PLUS,0,
+Demerara Bakery,2026-12-02T18:23Z,M1,tavily.extract,idbinvest demerara-bakery,1,"Inactive, N/A approval"
+Demerara Bakery,2026-12-02T18:24Z,M1,sayari.search_entities,Demerara Bakery,0,
+Somabis,2026-12-02T18:25Z,M1,sayari.search_entities,SOMABIS,many,trade nodes; saved
+Somabis,2026-12-02T18:26Z,M1,tavily.search,IFC 46236 SOMABIS,5,SPI found
+Rf - Berk Snacks Wc,2026-12-02T18:27Z,M1,sayari.search_entities,Berk Snacks Turkmenistan,0,
+Rf - Berk Snacks Wc,2026-12-02T18:28Z,M1,tavily.search,EBRD Berk snacks Turkmenistan,5,not found
+Rsf- Sparkasse - Zito Capex,2026-12-02T18:29Z,M1,sayari.search_entity_facets,Zito,17847,
+Rsf- Sparkasse - Zito Capex,2026-12-02T18:30Z,M1,tavily.search,EBRD RSF Sparkasse Zito,5,
+Rsf- Sparkasse - Zito Capex,2026-12-02T18:31Z,M1,sayari.search_entities,ZHITO LUKS AD Skopje,10,
+Rsf- Sparkasse - Zito Capex,2026-12-02T18:32Z,M4,sayari.check_watchlist,ZITO_LUKS (pep),0,
+batch,2026-12-02T18:33Z,M8,sayari.lookup_risk_factors,12 ids,10,debarment ids not recognised

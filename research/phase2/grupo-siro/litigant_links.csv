@@ -1,0 +1,2 @@
+litigant_row_id,lawsuit_id,country,plaintiff_as_recorded,litigant_entity_key,litigant_ultimate_parent,funded_entity_key,path_hops,path_type(equity/franchise_label_only/none_found),path_summary,lawsuit_filed,funding_years,funding_before_lawsuit(Y/N/both),thesis_group_t1_usd_m,match_confidence,evidence_grade,notes,source_url,retrieved_date
+M5-1,,,no plaintiff in lawsuits.json matches Siro/Cerealto,,,,,none_found,Searched: none,,2014,,172.8,,B,"Searched, not found in the sources searched",inputs/thesis/lawsuits.json,2026-12-02

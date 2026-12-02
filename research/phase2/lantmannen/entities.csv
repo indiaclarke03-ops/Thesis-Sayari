@@ -1,0 +1,8 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes,source_url,retrieved_date
+LU_ROU,Lantmannen Unibake Romania S.A.,ROU,borrower,,high,name+country+CUI 35898037+J23/1395/2016+LEI; EBRD deal title Lantmannen Romania; press names it as the plant company,EBRD-N0577,operator,"Bakery manufacturer, Pantelimon (Ilfov); legal borrower of the EUR 90m loan not confirmed (see data_questions)",,
+LU_HOLD,Lantmannen Unibake Holding AB,SWE,intermediate_holding,,high,Romanian registry shareholder 99.9997%; SWE org 5569925752,,holding,,,
+LU_SWE,Lantmannen Unibake Sweden AB,SWE,intermediate_holding,,high,Romanian registry shareholder 0.0003%,,holding,Nominal second shareholder of the SA,,
+LM_AXA,PrJSC Lantmannen Axa,UKR,borrower,,high,name+country+EDRPOU 00378537+ISIN UA4000091854; DFF - Lantmannen Ukraine (breakfast cereal producer),EBRD-N0449,operator,"Boryspil, Kyiv oblast; breakfast cereals",,
+LM_VARGARDA,Lantmannen Vargarda Kvarn AB,SWE,intermediate_holding,,medium,SWE org 556001-3178; shareholder of Axa (Ukraine significant-shareholder data via Sayari),,holding,No % shown,,
+LM_COOP,Lantmannen ek. for.,SWE,ultimate_parent,,high,SWE org 7696052856 + LEI 529900AB08F05L4HWU11,,holding,"Economic association (cooperative) owned by Swedish farmer-members (~18,000 per Co-operative News 2023)",,
+LU_RUS,OOO Lantmannen Unibake,RUS,subsidiary,,medium,RUS OGRN 1045002352130; depth-2 holding of LM_COOP in Sayari,,unknown,Current status of Lantmannen ownership not verified (see data_questions),,

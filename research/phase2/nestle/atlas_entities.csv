@@ -1,0 +1,13 @@
+group,entity_key,name,country_iso3,entity_kind(manufacturing/holding/distribution/other/unknown),relation_to_group(subsidiary/jv/associate),pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Nestle,NE_EGYPT,Nestle Egypt S.A.E.,EGY,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_WATERS_EGY,Nestle Waters Egypt S.A.E.,EGY,manufacturing,subsidiary,99.8,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_UKRAINE,LLC Nestle Ukraine,UKR,distribution,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_TECHNOCOM,LLC Technocom (Kharkiv),UKR,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_VOLYN,LLC Volynholding (Torchyn),UKR,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,"Registered capital UAH 100,000"
+Nestle,NE_MEXICO,"Nestle Mexico, S.A. de C.V.",MEX,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,Litigant
+Nestle,NE_MARCAS,"Marcas Nestle, S.A. de C.V.",MEX,holding,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,Brand holding
+Nestle,NE_NESPRESSO_MX,"Nespresso Mexico, S.A. de C.V.",MEX,distribution,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_MANANTIALES,"Manantiales La Asuncion, S.A.P.I. de C.V.",MEX,manufacturing,associate,40,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_RUSSIA,Nestle Rossiya LLC,RUS,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,Listed on Ukraine NSDC list per Sayari
+Nestle,NE_KUBAN,Nestle Kuban LLC,RUS,manufacturing,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_ROMANIA,Nestle Romania S.R.L.,ROU,distribution,subsidiary,100,2024-12-31,high,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,Trade link to both NE_VOLYN and NE_RUSSIA in Sayari

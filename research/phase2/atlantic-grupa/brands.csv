@@ -1,0 +1,9 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+atlantic-grupa,Cedevita,ATLANTIC CEDEVITA d.o.o.,HRV,USPTO; IP Australia; WIPO (via Sayari),,Y,high,B,,2026-12-02,"USPTO reg 6398954 / WIPO 1545191 has_owner Atlantic Cedevita (former=false); 13 CEDEVITA IP nodes in Sayari (USPTO, CIPO, AU)"
+atlantic-grupa,Argeta,ATLANTIC DROGA KOLINSKA d.o.o.,SVN,USPTO; IP Australia; CIPO,,Y,high,B,,2026-12-02,"20 ARGETA IP nodes owned by the ADK node (e.g. USPTO 4911253, 6681550; CIPO TMA994109)"
+atlantic-grupa,Cockta,ATLANTIC DROGA KOLINSKA d.o.o.,SVN,USPTO; IP Australia; CIPO,,Y,high,B,,2026-12-02,"5 COCKTA + variants (Original, Blondie, Light)"
+atlantic-grupa,Donat,ATLANTIC DROGA KOLINSKA d.o.o.,SVN,USPTO/CIPO/UKIPO,,Y,high,B,,2026-12-02,DONAT x2 plus 'Your inner strenght. DoNatural.' (UKIPO WO0000001854909)
+atlantic-grupa,Bebi,ATLANTIC DROGA KOLINSKA d.o.o.,SVN,Sayari IP data,,Y,high,B,,2026-12-02,infant cereal brand
+atlantic-grupa,Jupi,ATLANTIC DROGA KOLINSKA d.o.o.,SVN,Sayari IP data,,Y,high,B,,2026-12-02,soft-drink brand
+atlantic-grupa,Melem,ATLANTIC GRUPA d.d.,HRV,USPTO (WIPO 0875096),,Y,high,B,,2026-12-02,"USPTO reg 3206430; owned by the parent d.d., not an operating company"
+atlantic-grupa,Smoki / Najlepše želje / Štark,not found,,Sayari IP data,,unclear,low,C,,2026-12-02,Atlantic Štark node has 0 trademark edges in Sayari; owner not found in the sources searched

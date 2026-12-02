@@ -1,4 +1,7 @@
 # M5: the litigants (pilot: Coca-Cola system lawsuits only)
+
+> **Phase 2 update (2 Dec 2026):** this module now covers all 22 Tier A groups (plus all 60 Tier B groups for M1, M3, M4 and M8, and all company litigants for M5). The combined data are in `research/all_*.csv` (M5: `research/m5_litigant_links_all.csv`). The ranked results are in `research/FINDINGS.md`. The pilot text below is kept for the record. Per S007, thesis figures are no longer recomputed.
+
 **Done:** resolved all 13 lawsuits.json rows with parent "Coca-Cola system" and tested paths to the funded borrowers with `find_shortest_path` (3 calls timed out). File: `research/pilot/coca-cola-system-m5m6m7/litigant_links.csv`.
 Yıldız, PRAN-RFL, Atlantic Grupa and Maspex have **0** plaintiffs in lawsuits.json; this was confirmed by name search.
 

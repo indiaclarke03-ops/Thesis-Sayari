@@ -1,0 +1,18 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,"""WOW NUTRITION INDUSTRIA E COMERCIO""",14,Main node in recuperacao judicial; alias BS&C Industria e Comercio
+2026-12-02,M1,get_entity_profile,WOW_SA,1,"S.A. fechada: no shareholders in Receita; shareholder_of Gold Nutrition, Coco Verde (100%), ABSN (former)"
+2026-12-02,M1,search_entities,"""BS&C EMPREENDIMENTOS E PARTICIPACOES""",1,IFC ESRS contracting holding
+2026-12-02,M1,get_entity_profile,BSC_EMP,1,"Holds Gold Nutrition 100%, Brasfanta Amazonia 100%; auditor PwC; no shareholders shown"
+2026-12-02,M1,search_entities,"""OEP Nutricao Participacoes""",0,
+2026-12-02,M1,search_entities,OEP Nutricao Participacoes,1,OEP BRASIL NUTRICAO PARTICIPACOES LTDA (closed 2015)
+2026-12-02,M1,find_beneficial_owners,OEP_BR_NUTR,2,OEP BPO Cooperatief U.A. (Amsterdam address) and JPMC Heritage Parent LLC (Delaware address)
+2026-12-02,M1,get_entity_profile,OEP_BR_NUTR,1,"closed 2015-08-17; both shareholders former, ""domiciliado no exterior"""
+2026-12-02,M7,search_trade_facets(shipments),Wow Nutrition,44,20 rows HS 220299 BRA->PRY by trade node; rest are namesakes
+2026-12-02,M4,check_watchlist,WOW_SA depth2,0,
+2026-12-02,M2,search_entities,SUFRESH,27,IP nodes MEX/USA/CAN/CHN
+2026-12-02,M2,get_entity_profile,TM_SUFRESH_MEX,1,owner WOW INDUSTRIA E COMERCIO LTDA.
+2026-12-02,M1,tavily_extract,disclosures.ifc.org SII 37070,0,404
+2026-12-02,M1,tavily_search,IFC 37070 Wow Nutrition shareholders,8,"ESRS 37070: BS&C Empreendimentos, Chang family 60% / OEP 40%; BevNET: $25m equity + $15m loan"
+2026-12-02,M1,tavily_search,Wow Nutrition IFC equity disclosures.ifc.org,5,ESRS text confirmed
+2026-12-02,M8,tavily_search,Wow Nutrition recuperacao judicial 2017,5,RJ filed June 2017 (VEJA 21 Jun 2017); R$392.3m debt; SP Fazenda invoice block over R$89m ICMS; trustee report Apr 2025
+2026-12-02,M5,tavily_search,Wow Nutrition associada ABIR/AFREBRAS/ABIA,5,No membership found

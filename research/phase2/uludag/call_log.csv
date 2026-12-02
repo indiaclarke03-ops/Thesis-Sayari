@@ -1,0 +1,13 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Uludağ İçecek,26,TUR 12; IP data 9; risk exports_ilab_child_labor 1
+2026-12-02,M1,search_entities,"""Uludağ İçecek""",25,ULUDAG_ICECEK matched on TUR tax ID + LEI; ERBAK_ULUDAG sister co (LEI); many branch/trade-name fragments
+2026-12-02,M1,get_entity_profile,ULUDAG_ICECEK,1,no shareholders; 3 directors; owner_of 22 (trademarks); trade sent 3597 recv 381; sugar suppliers ED&F Man & Thai Sugar Trading
+2026-12-02,M1,find_beneficial_owners,ULUDAG_ICECEK,0,no owners in Sayari
+2026-12-02,M2,find_downstream_entities,ULUDAG_ICECEK,0,no subsidiaries in Sayari
+2026-12-02,M2,traverse_network,ULUDAG_ICECEK owner_of/has_director,25,22 trademarks (AUS/USA/GBR/CAN) + 3 directors (private; one shares founding-family surname)
+2026-12-02,M1,get_entity_profile,ERBAK_ULUDAG,1,"LEI-only node, status inactive, same street address as ULUDAG_ICECEK; no relationships"
+2026-12-02,M4/M8,check_watchlist,ULUDAG_ICECEK depth1,0,no sanctions/PEP/regulatory paths
+2026-12-02,M6,get_upstream_supply_chain,"ULUDAG_ICECEK product 1701,1702,2106,3923,7612,2009",16,"sugar: ED&F Man Sugar, Thai Sugar Trading Corp (ILAB child-labour flag); closures Guala/Pelliconi; juice concentrates ES/ISR/NLD; Givaudan (EUDR palm flag)"
+2026-12-02,M7,traverse_network,ULUDAG_ICECEK ships_to,40,"40 of 68 buyers listed (export mode, no countries); diaspora/ethnic importers DEU/NLD/BEL/GBR/SWE/NOR, Gulf (KWT/SAU), Balkans (ALB/XKX/MKD), Caucasus/Central Asia; country inferred from names only"
+2026-12-02,web,tavily_search,EBRD Uludag Icecek loan PSD,8,"PSD 53951 (USD20m, 2023), 57022 Uludag East EUR45m approved 28 May 2026; news"
+2026-12-02,web,tavily_search,EBRD Uludag client ownership,6,PSDs describe borrower but give no shareholders

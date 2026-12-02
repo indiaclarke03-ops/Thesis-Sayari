@@ -1,0 +1,89 @@
+group,timestamp,module,tool,query_or_entity,result_count,notes
+Parag Milk Foods,2026-12-02,M1,search_entities,"""Parag Milk Foods""",13,two IND nodes (CIN; LEI/BSE)
+Parag Milk Foods,2026-12-02,M1,get_entity_profile,PARAG_PMFL_CIN,1,no relationships
+Parag Milk Foods,2026-12-02,M1,get_entity_profile,PARAG_PMFL,1,"102 shareholders, 14 directors"
+Parag Milk Foods,2026-12-02,M3,traverse_network,PARAG_PMFL has_shareholder companies,40,"IFC, NBIM, APG among holders"
+Parag Milk Foods,2026-12-02,M4,check_watchlist,PARAG_PMFL,10,only 2-hop trade counterparties (sanctioned RUS buyers of suppliers) - noise
+Parag Milk Foods,2026-12-02,M4,check_watchlist,PARAG_PMFL pep=true depth2,10,same trade noise; method dropped
+Parag Milk Foods,2026-12-02,M4,traverse_network,PARAG_PMFL pep=true ownership/officer rels,0,
+Parag Milk Foods,2026-12-02,M1,tavily_extract,IFC SII 33134/43983,0,404
+Parag Milk Foods,2026-12-02,M1,tavily_search,IFC equity Parag 2013,6,BS 2014: loan only; 2021 equity+FCCB
+Parag Milk Foods,2026-12-02,M3,tavily_search,Parag shareholding pattern IFC/NBIM,6,BSE allotment letter 29-Sep-2025 (A); ValueResearch
+Parag Milk Foods,2026-12-02,M3,tavily_search,NBIM Parag holding,5,no holding detail
+Wings Group,2026-12-02,M1,search_entities,"""Sayap Mas Utama""",43,
+Wings Group,2026-12-02,M1,find_beneficial_owners,WINGS_SMU,11,11 individuals
+Wings Group,2026-12-02,M1,traverse_network,WINGS_SMU shareholder/subsidiary_of,0,
+Wings Group,2026-12-02,M4,traverse_network,WINGS_SMU pep=true,0,
+Masan Group,2026-12-02,M1,search_entities,"""Masan Group Corporation""",3,
+Masan Group,2026-12-02,M1,traverse_network,MASAN_MSN ownership rels,0,VNM no shareholders
+Masan Group,2026-12-02,M1,get_entity_profile,MASAN_MSN,1,"subsidiaries, bonds"
+Masan Group,2026-12-02,M8,traverse_network,MASAN_MSN has_subsidiary/owner_of,4,WCM regulatory_action
+Masan Group,2026-12-02,M8,get_entity_summary,MASAN_WCM,1,no action detail
+Masan Group,2026-12-02,M4,traverse_network,MASAN_MSN pep=true,0,
+Masan Group,2026-12-02,M1,tavily_search,Masan major shareholders,5,AR from company S3 (A)
+Ariztia,2026-12-02,M1,search_entities,"""Empresas Ariztia""",4,
+Ariztia,2026-12-02,M1,get_entity_profile,ARIZTIA_SPA,1,85 linked_to
+Ariztia,2026-12-02,M1,get_entity_profile,ARIZTIA_LTDA,1,3 linked_to
+Ariztia,2026-12-02,M4,traverse_network,ARIZTIA_SPA pep=true,0,
+Ariztia,2026-12-02,M1,traverse_network,ARIZTIA_SPA company-type,0,gazette nodes typed person
+Ariztia,2026-12-02,M1,traverse_network,ARIZTIA_SPA export,30,family members
+Gaselia Industries Group,2026-12-02,M1,search_entities,Gaselia,28,no Malian match
+Gaselia Industries Group,2026-12-02,M1,search_entities,"""Gaselia Industries"" OR ""Gaselia SA"" Mali",0,
+Gaselia Industries Group,2026-12-02,M1,tavily_search,Gaselia IFC sponsor,5,
+Gaselia Industries Group,2026-12-02,M1,tavily_extract,IFC SII/ESRS 40016,2,sponsor majority shareholder; Proparco parallel loan (A)
+Kilcoy Global Foods,2026-12-02,M1,search_entities,"""Kilcoy Global Foods""",28,Cayman-address node
+Kilcoy Global Foods,2026-12-02,M1,get_entity_profile,KGF_LTD_CYM,1,trademarks; Cayman address
+Kilcoy Global Foods,2026-12-02,M1,find_beneficial_owners,KPC,1,KGF_LTD
+Kilcoy Global Foods,2026-12-02,M1,traverse_network,KGF_LTD depth2,15,BO of >=15 AUS cos; no PEPs
+Kilcoy Global Foods,2026-12-02,M1,tavily_extract,IFC SII 35839,1,loan 20 / equity 10
+Kilcoy Global Foods,2026-12-02,M1,tavily_search,KGF Cayman Atopco,6,IFC SII ownership 55/45; SEC F-1
+Kilcoy Global Foods,2026-12-02,M1,tavily_extract,SEC F-1 principal shareholders,1,"Ananta Trust 45.44, Hosen 38.95"
+Kilcoy Global Foods,2026-12-02,M1,tavily_extract,SEC F-1 Ananta footnote,1,trust chain via SGP
+Hlebprom,2026-12-02,M1,search_entities,Хлебпром,58,
+Hlebprom,2026-12-02,M1,find_beneficial_owners,HLEBPROM_OAO,5,5 individuals
+Hlebprom,2026-12-02,M4,traverse_network,HLEBPROM_OAO pep=true,0,
+Hlebprom,2026-12-02,M1,tavily_search,EBRD Hlebprom,5,no lender page
+Hlebprom,2026-12-02,M1,tavily_search,Hlebprom EBRD equity,5,nothing new
+Heura Foods,2026-12-02,M1,search_entities,"""Foods for Tomorrow"" Heura",1,
+Heura Foods,2026-12-02,M1,traverse_network,HEURA_FFT officer rels,20,officers only
+Heura Foods,2026-12-02,M4,traverse_network,HEURA_FFT pep=true,0,
+Creta Farm,2026-12-02,M1,search_entities,"""Creta Farm"" OR Greek",0,
+Creta Farm,2026-12-02,M1,search_entities,Creta Farm,45,sparse nodes
+Creta Farm,2026-12-02,M1,tavily_search,Creta Farm new owner,5,Impala Invest; EFSI
+Creta Farm,2026-12-02,M1,search_entities,"""Impala Invest""",17,namesakes only
+Dff - Avrora,2026-12-02,M1,search_entities,Avrora Azerbaijan pasta biscuit,0,
+Dff - Avrora,2026-12-02,M1,tavily_search,EBRD Avrora,5,EBRD EUR25m; ADB US$5.9m; owner (A)
+Dff - Avrora,2026-12-02,M1,search_entities,"""Avrora"" MMC Baku",3,trade nodes only
+Don Don Debt,2026-12-02,M1,search_entities,"""Don Don"" d.o.o. pekara",29,branches
+Don Don Debt,2026-12-02,M1,search_entities,"""DON DON DOO BEOGRAD"" -OGRANAK",6,
+Don Don Debt,2026-12-02,M1,find_beneficial_owners,DONDON_SRB,9,SVN parent; BB Global; 5 persons
+Don Don Debt,2026-12-02,M1,traverse_network,DONDON_SVN shareholder/BO,6,
+Don Don Debt,2026-12-02,M1,tavily_search,Don Don BB Global Investing,5,Bimbo takeover via AJPES
+Don Don Debt,2026-12-02,M5,find_shortest_path,DONDON_SVN -> GRUPO_BIMBO,1,4 hops via BB Global
+Don Don Debt,2026-12-02,M1,tavily_search,Grupo Bimbo Don Don acquisition,5,Bimbo website 2025 (A)
+Industrie Des Boissons Du Senegal,2026-12-02,M1,search_entities,"""Industrie des Boissons du Senegal""",7,
+Industrie Des Boissons Du Senegal,2026-12-02,M1,tavily_search,IFC 45637 IBS sponsor,5,SIFAKA family (A)
+Industrie Des Boissons Du Senegal,2026-12-02,M1,traverse_network,IBS_SEN ownership/officer,0,
+Afropa Liberia,2026-12-02,M1,search_entities,Afropa,46,LBR trade node
+Afropa Liberia,2026-12-02,M1,tavily_search,IFC 48425 Afropa,5,100% one owner; IDA PSW (A)
+Rsf - Unicredit - Healthy Bars,2026-12-02,M1,search_entities,"""Healthy Bars"" Bulgaria",0,
+Rsf - Unicredit - Healthy Bars,2026-12-02,M1,search_entities,"""ХЕЛТИ БАРС"" OR ""HEALTHY BARS""",0,
+Rsf - Unicredit - Healthy Bars,2026-12-02,M1,tavily_search,EBRD UniCredit Healthy Bars,5,unfunded risk participation
+Rsf - Unicredit - Healthy Bars,2026-12-02,M1,search_entities,Хелти Барс,5,UIC 203356338
+Rsf - Unicredit - Healthy Bars,2026-12-02,M1,find_beneficial_owners,HEALTHY_BARS,3,3 individuals
+Froneri,2026-12-02,M1,search_entities,Froneri Egypt,7,
+Froneri,2026-12-02,M1,find_beneficial_owners,FRONERI_EGY depth5,10,Nestlé SA; Froneri Intl plc; Lux Topco
+Kadat Foods And Beverages Pvt,2026-12-02,M1,search_entities,"""Kadat Foods""",8,
+Kadat Foods And Beverages Pvt,2026-12-02,M1,tavily_extract,IFC SII 44796,1,two Dubai-based founders (A)
+Rf - Tolkun Wc,2026-12-02,M1,search_entities,Tolkun Turkmenistan,4,trade nodes
+Rf - Tolkun Wc,2026-12-02,M1,tavily_search,EBRD Tolkun,5,nothing specific
+Confectionery Plant Amiri,2026-12-02,M1,search_entities,Amiri confectionery Tajikistan OR Амири,0,
+Confectionery Plant Amiri,2026-12-02,M1,search_entities,Амири Душанбе,0,
+Confectionery Plant Amiri,2026-12-02,M1,tavily_extract,IFC SII 29630,0,404
+Confectionery Plant Amiri,2026-12-02,M1,tavily_search,IFC 29630 Amiri,5,DCF loan 2022; 2023 plant
+Rsf - Sparkasse - Makprogres,2026-12-02,M1,search_entities,Макпрогрес,18,
+Rsf - Sparkasse - Makprogres,2026-12-02,M1,traverse_network,MAKPROGRES ownership/officer,3,3 family shareholders
+Rsf - Rba Yarych,2026-12-02,M1,search_entities,Ярич кондитерська фабрика,2,
+Rsf - Rba Yarych,2026-12-02,M1,find_beneficial_owners,YARYCH_TOV,6,Yarych Holdings Ltd (CYP) + 1 UBO
+(batch),2026-12-02,M8,lookup_risk_factors,10 flag ids,10,definitions quoted in flags.csv
+(batch),2026-12-02,M8,lookup_risk_factors,5 flag ids,5,

@@ -1,0 +1,10 @@
+group,entity_key,name,country_iso3,entity_kind(manufacturing/holding/distribution/other/unknown),relation_to_group(subsidiary/jv/associate),pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Lantmannen,LM_COOP,Lantmannen ek for,SWE,holding,subsidiary,,current,high,B,Sayari (no record_id exposed),2026-12-02,Ultimate parent (cooperative)
+Lantmannen,LU_HOLD,Lantmannen Unibake Holding AB,SWE,holding,subsidiary,,current,high,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LU_ROU,Lantmannen Unibake Romania SA,ROU,manufacturing,subsidiary,99.9997,current,high,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LM_VARGARDA,Lantmannen Vargarda Kvarn AB,SWE,manufacturing,subsidiary,,current,medium,B,Sayari (no record_id exposed),2026-12-02,Mill
+Lantmannen,LM_AXA,PrJSC Lantmannen Axa,UKR,manufacturing,subsidiary,,current,high,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LU_BEL,Lantmannen Unibake Londerzeel NV,BEL,manufacturing,subsidiary,,current,high,B,Sayari (no record_id exposed),2026-12-02,BE 0427.655.479
+Lantmannen,LU_DNK_R,Lantmannen Unibake R ApS,DNK,holding,subsidiary,,current,medium,B,Sayari (no record_id exposed),2026-12-02,Holds the Russian entity
+Lantmannen,LU_RUS,OOO Lantmannen Unibake,RUS,unknown,subsidiary,,"Sayari, date not shown",medium,C,Sayari (no record_id exposed),2026-12-02,Current ownership unverified
+Lantmannen,LM_ORIENT,OOO Orient Products,RUS,unknown,subsidiary,,Sayari,low,C,Sayari (no record_id exposed),2026-12-02,Depth-2 shareholder_of link only

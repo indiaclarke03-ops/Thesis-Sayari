@@ -1,0 +1,4 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+danube-foods,Bambi / Plazma,Koncern Bambi a.d. Požarevac (Coca-Cola HBC since 2019),SRB,not searched (no Serbian IP registry in Sayari),,N (since 2019),medium,B,https://www.coca-colahellenic.com/content/dam/cch/us/documents/oar/Coca-Cola%20HBC%202019_IAR_Financial_Statements_19Mar2020.pdf,2026-12-02,Brand owner inferred from company ownership
+danube-foods,Imlek,Imlek AD (Velatte Bidco since sale),SRB,not searched,,N (since sale),medium,B,https://finance.yahoo.com/news/imlek-ceo-teams-ajfh-buy-125441310.html,2026-12-02,
+danube-foods,Knjaz Miloš,Knjaz Miloš a.d. (KMV/PepsiCo JV since 2019),SRB,not searched,,N (since 2019),medium,B,https://mideuropa.com/news/media-news-2019-mid-europa-completes-exit-from-knjaz-milos,2026-12-02,

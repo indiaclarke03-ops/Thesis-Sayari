@@ -1,0 +1,11 @@
+group,entity_key,name,country_iso3,entity_kind(manufacturing/holding/distribution/other/unknown),relation_to_group(subsidiary/jv/associate),pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+danube-foods,DANUBE_FOODS_BV,Danube Foods Group B.V.,NLD,holding,subsidiary,100 (of Adriatic Luxco 2),current,high,B,,,Still registered; no subsidiaries recorded in Sayari
+danube-foods,CLATES_HOLDING_BV,Clates Holding B.V.,NLD,holding,subsidiary,100 (former),,high,B,,,
+danube-foods,ADRIATIC_LUXCO2,Adriatic Luxco 2 S.à r.l.,LUX,holding,subsidiary,,,high,B,,,
+danube-foods,ADRIATIC_LUX_MIDCO,Adriatic Lux MidCo S.à r.l.,LUX,holding,subsidiary,,,high,B,,,
+danube-foods,ADRIATIC_LUXCO,Adriatic Luxco S.à r.l.,LUX,holding,subsidiary,,,high,B,,,
+danube-foods,MEP_IMPULSE_MIDCO,MEP Impulse Midco S.à r.l.,LUX,holding,subsidiary,,,high,B,,,
+danube-foods,MEP_IMPULSE_TOPCO,MEP Impulse Topco S.à r.l.,LUX,holding,subsidiary,,2022-09-19 (reg.),high,B,,,Top registered BO
+danube-foods,IMLEK_AD,Imlek AD,SRB,manufacturing,subsidiary,"former (sold to Velatte Bidco, 100%)",current,high,B,https://finance.yahoo.com/news/imlek-ceo-teams-ajfh-buy-125441310.html,2026-12-02,No longer in group
+danube-foods,BAMBI_AD,Koncern Bambi a.d. Požarevac,SRB,manufacturing,subsidiary,former (100% CCHBC from 2019-06-18),2019-06-18,high,A,https://www.coca-colahellenic.com/content/dam/cch/us/documents/oar/Coca-Cola%20HBC%202019_IAR_Financial_Statements_19Mar2020.pdf,2026-12-02,No longer in group
+danube-foods,KNJAZ_MILOS_AD,Knjaz Miloš a.d.,SRB,manufacturing,subsidiary,former (KMV/PepsiCo JV from 2019-08-21),2019-08-21,high,B,https://mideuropa.com/news/media-news-2019-mid-europa-completes-exit-from-knjaz-milos,2026-12-02,No longer in group

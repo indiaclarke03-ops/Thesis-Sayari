@@ -1,0 +1,3 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U0,LU_ROU,not found,,,,,,,,Romanian plant has trade_count 0 in Sayari; no EU import data,B,"Searched, not found in the sources searched",Sayari (no record_id exposed),2026-12-02
+U1,LM_AXA,AS Rigas Dzirnavnieks (flour mill),LVA,not returned,flour/grain products (inferred),,,,pep_adjacent;sanctioned_adjacent,Ukrainian import data 2023-; partner list only,B,,Sayari (no record_id exposed),2026-12-02

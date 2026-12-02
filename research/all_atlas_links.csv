@@ -1,0 +1,405 @@
+source_folder,group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+phase2/almarai,Almarai,BEYTI,IDJ_EGY,shareholder,,current,B,,2026-12-02,
+phase2/almarai,Almarai,IDJ_EGY,ALM_INV_HOLD_BHR,shareholder,100,current,B,,2026-12-02,
+phase2/almarai,Almarai,IDJ_EGY,ALMARAI_SA,shareholder (former),52,2009-2023,B,,2026-12-02,
+phase2/almarai,Almarai,IDJ_EGY,PEPSICO,shareholder (former),48,2009/2012-2023,A,https://disclosures.ifc.org/project-detail/ESRS/38323/almarai-project,2026-12-02,IFC ESRS 52:48
+phase2/almarai,Almarai,IDJ_BMU,ALMARAI_SA,shareholder (former),52,,B,,2026-12-02,
+phase2/almarai,Almarai,ALMARAI_SA,SULTAN_HOLDING,shareholder,23.7,2024-12-31,A,https://annualreport.almarai.com/assets/img/pdfs/Share%20price%20and%20shareholder%20information.pdf,2026-12-02,
+phase2/almarai,Almarai,ALMARAI_SA,SALIC,shareholder,16.3,2024-12-31,A,https://annualreport.almarai.com/assets/img/pdfs/Share%20price%20and%20shareholder%20information.pdf,2026-12-02,state
+phase2/almarai,Almarai,SALIC,PIF,shareholder,100,2021-03-25,A,https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/salic,2026-12-02,
+phase2/almarai,Almarai,ALMARAI_SA,SAVOLA,shareholder (former),36.5 -> 34.52 -> 0,2017-03 -> Dec 2024,A,https://disclosures.ifc.org/project-detail/SII/38323/almarai-project,2026-12-02,Distribution to Savola shareholders Dec 2024 is B (SMM)
+phase2/almarai,Almarai,MODERN_FOOD,WESTERN_BAKERY,beneficial_owner,,,B,,2026-12-02,
+phase2/almarai,Almarai,ALM_DRINKS_ARE,ALMARAI_SA,beneficial_owner (via Almarai Emirates),,,B,,2026-12-02,
+phase2/atlantic-grupa,atlantic-grupa,ATL_001,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_002,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_003,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_004,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: ATLANTIC MULTIPOWER UK LIMITED
+phase2/atlantic-grupa,atlantic-grupa,ATL_005,AG_DD,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_006,AG_DD,shareholder_of,,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC GROUP JOINT STOCK COMPANY FOR INTERNAL AND FOREIGN TRADE
+phase2/atlantic-grupa,atlantic-grupa,ATL_007,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_008,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_009,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_010,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_011,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_012,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_013,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_014,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_015,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_016,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_017,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_018,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_019,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_020,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_021,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_022,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_023,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_024,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_025,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_026,AG_DD,(path truncated in preview),,,B,,2026-12-02,"parent as shown by Sayari path: SLOPAK, družba za ravnanje z odpadno embalažo d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_027,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_028,AG_DD,(path truncated in preview),,,B,,2026-12-02,"parent as shown by Sayari path: ZDRUŽENJE DELODAJALCEV SLOVENIJE Gospodarsko interesno združenje, Dimičeva 9, Ljubljana"
+phase2/atlantic-grupa,atlantic-grupa,ATL_029,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_030,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop CEE s.r.o.
+phase2/atlantic-grupa,atlantic-grupa,ATL_031,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop CEE s.r.o.
+phase2/atlantic-grupa,atlantic-grupa,ATL_032,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+phase2/atlantic-grupa,atlantic-grupa,ATL_033,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop Adriatics GmbH
+phase2/atlantic-grupa,atlantic-grupa,ATL_034,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop Adriatics GmbH
+phase2/atlantic-grupa,atlantic-grupa,ATL_035,AG_DD,possibly_same_as,,,C,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+phase2/atlantic-grupa,atlantic-grupa,ATL_036,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC DROGA KOLINSKA ŽIVILSKA INDUSTRIJA DOO
+phase2/atlantic-grupa,atlantic-grupa,ATL_037,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC DROGA KOLINSKA ŽIVILSKA INDUSTRIJA DOO
+phase2/atlantic-grupa,atlantic-grupa,ATL_038,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+phase2/atlantic-grupa,atlantic-grupa,ATL_039,AG_DD,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC TRADE D.O.O.
+phase2/atlantic-grupa,atlantic-grupa,ATL_040,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Atlantic trade d.o.o
+phase2/atlantic-grupa,atlantic-grupa,ATL_041,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Atlantic trade d.o.o
+phase2/barilla,Barilla,BGR_SPA,BARILLA_INTL_BV,subsidiary_of,100,2024-12-31,A,https://www.barillagroup.com/media/filer_public/4b/4b/4b4bbdd3-5268-4c6a-96a3-eabc630e99f4/financial_report_2021_en.pdf,2026-12-02,2024 reorganisation
+phase2/barilla,Barilla,BARILLA_INTL_BV,BARILLA_HOLDING,subsidiary_of,85,2025-12-31,A,https://www.barillagroup.com/media/filer_public/58/fe/58fe4413-2963-4d4f-9966-3470bada52fa/barilla_group_annual_report_2025_en.pdf,2026-12-02,
+phase2/barilla,Barilla,BARILLA_INIZIATIVE,BARILLA_HOLDING,subsidiary_of,85,current,B,Sayari (private ref),2026-12-02,
+phase2/barilla,Barilla,BARILLA_INIZIATIVE,GAFINA_BV,shareholder,,current,B,Sayari (private ref),2026-12-02,
+phase2/barilla,Barilla,BARILLA_HOLDING,FAMILY_SAPA,subsidiary_of,100,current,B,Sayari (private ref),2026-12-02,socio unico
+phase2/barilla,Barilla,BARILLA_MEX,BGR_SPA,jv,50,2025-12-31,A,https://grupoherdez.com.mx/api/media/Estados_Financieros_Dictaminados_2_0d51468eff/Estados_Financieros_Dictaminados_2_0d51468eff.pdf,2026-12-02,"other 50% Grupo Herdez, which consolidates"
+phase2/barilla,Barilla,BARILLA_MEX,GRUPO_HERDEZ,jv,50,2025-12-31,A,https://grupoherdez.com.mx/api/media/Estados_Financieros_Dictaminados_2_0d51468eff/Estados_Financieros_Dictaminados_2_0d51468eff.pdf,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),PAND_ALIM,PAND_PART,shareholder,99.99,2026-09-28,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,Receita + IFC SII
+phase2/bauducco,Pandurata (Bauducco),PAND_ALIM,BEDECE,shareholder,residual,2018-04-27,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,IFC SII
+phase2/bauducco,Pandurata (Bauducco),PAND_VAREJO,PAND_ALIM,shareholder,100,2026-09-28,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),ELLECE_VAREJO,PAND_ALIM,shareholder,99.99,2026-09-28,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),ELLECE_LOG,PAND_ALIM,shareholder,100,2026-09-28,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),BETA_COMMERCE,PAND_ALIM,shareholder,,2026-09-28,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),INTERFACE_CC,PAND_ALIM,shareholder,,2026-09-28,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),BAUD_CIA,PAND_PART,shareholder (former),,,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),BAUD_NORDESTE_SA,BAUD_CIA,shareholder,,,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),PAND_NORDESTE,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),BAUD_MINAS,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),BAUD_COMERCIAL,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+phase2/bauducco,Pandurata (Bauducco),PAND_ASSESSORIA,PAND_PART,shareholder (former),99.99,,B,,2026-12-02,
+phase2/cmi,CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL,PF_ISA,sole_shareholder (socio unico),100,2010-10-13,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2011-22-28,2026-12-02,Later changes not found; Sayari tags the entry former
+phase2/cmi,CMI (Corporacion Multi Inversiones),OPMM,PF_ISA,sole_shareholder,100,2010-10-13,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2011-22-28,2026-12-02,
+phase2/cmi,CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL,CMI_HISPANIA,administrator (Adm. Unico),,2010; 2022,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,
+phase2/cmi,CMI (Corporacion Multi Inversiones),IPAH,CMI_ALIM_GLOBAL,wholly owned; absorbed by merger,100,2022-06-07,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Merger under art. 49.1.4 Ley 3/2009
+phase2/cmi,CMI (Corporacion Multi Inversiones),IPAH,LA_ESTANCIA,administrator (Adm. Unico),,2022,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,
+phase2/cmi,CMI (Corporacion Multi Inversiones),PRONACA,IPAH,shareholder,,,B,,,Ecuador Supercias record via Sayari; no %
+phase2/cmi,CMI (Corporacion Multi Inversiones),PRONACA,LA_ESTANCIA,beneficial owner record,,,B,,,
+phase2/cmi,CMI (Corporacion Multi Inversiones),PRONACA,CMI group (total),shareholder,50,2017-06-07 (SPA),B,https://www.revistalideres.ec/lideres/grupo-guatemala-acciones-pronaca-empresa.html,2026-12-02,Letter to Quito Stock Exchange (secondary report); CMI website: 50% stake 2017
+phase2/cmi,CMI (Corporacion Multi Inversiones),IREKS_CMI,CMI_ALIM_GLOBAL,sole_shareholder,100,2026-11-23,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-229-28,2026-12-02,
+phase2/cmi,CMI (Corporacion Multi Inversiones),CMI_IP,PRIVATE_PERSONS x7,beneficial_owner (Lux RBE),,current,B,,,7 private individuals; counted not named
+phase2/coca-cola-system,coca-cola-system,CCI_001,CCI,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+phase2/coca-cola-system,coca-cola-system,CCI_002,CCI,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+phase2/coca-cola-system,coca-cola-system,CCI_003,CCI,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+phase2/coca-cola-system,coca-cola-system,CCI_004,CCI,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+phase2/coca-cola-system,coca-cola-system,CCI_005,CCI_KAP,has_subsidiary,99.97,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_006,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_007,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_008,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_009,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_010,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_011,CCI_KAP,has_subsidiary,99.34,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_012,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_013,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_014,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_015,CCI_KAP,has_subsidiary,59.5,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_016,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_017,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_018,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_019,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_020,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_021,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_022,CCI_KAP,shareholder_of,50,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_023,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+phase2/coca-cola-system,coca-cola-system,CCI_024,CCI_HOLLAND,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: CCI International Holland B.V.
+phase2/coca-cola-system,coca-cola-system,AGH_025,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_026,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_027,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_028,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_029,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_030,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_031,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_032,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_033,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_034,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_035,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_036,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_037,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_038,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_039,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_040,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_041,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_042,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_043,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_044,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_045,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ANADOLU-ISUZU OTOMOTİV SANAYİİ VE TİCARET ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_046,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_047,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_048,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDING A.S.
+phase2/coca-cola-system,coca-cola-system,AGH_049,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİ A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_050,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_051,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_052,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_053,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_054,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_055,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_056,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_057,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_058,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_059,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_060,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_061,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_062,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_063,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_064,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_065,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_066,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_067,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_068,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_069,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_070,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_071,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_072,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_073,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_074,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_075,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_076,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_077,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_078,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+phase2/coca-cola-system,coca-cola-system,AGH_079,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_080,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/coca-cola-system,coca-cola-system,AGH_081,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+phase2/danube-foods,danube-foods,DANUBE_FOODS_BV,ADRIATIC_LUXCO2,owns,100,current,B,,,NL register via Sayari
+phase2/danube-foods,danube-foods,CLATES_HOLDING_BV,ADRIATIC_LUXCO2,owned (former),100,,B,,,
+phase2/danube-foods,danube-foods,ADRIATIC_LUXCO2,ADRIATIC_LUX_MIDCO,owns,,current,B,,,
+phase2/danube-foods,danube-foods,ADRIATIC_LUXCO2,MEP_IMPULSE_TOPCO,beneficial_owner,,current,B,,,LU/NL UBO registers
+phase2/danube-foods,danube-foods,IMLEK_AD,ADRIATIC_LUXCO2,shareholder (SRB depository; current/former status not given),,,B,,,
+phase2/danube-foods,danube-foods,BAMBI_AD,CCHBC_SRBIJA,"owns (post-2019, outside group)",100,2019-06-18,A,https://www.coca-colahellenic.com/content/dam/cch/us/documents/oar/Coca-Cola%20HBC%202019_IAR_Financial_Statements_19Mar2020.pdf,2026-12-02,
+phase2/danube-foods,danube-foods,IMLEK_AD,VELATTE_BIDCO,"owns (post-sale, outside group)",100,current,B,,,
+phase2/danube-foods,danube-foods,KNJAZ_MILOS_AD,KNJAZ_MILOS_HOLDINGS_BV,"owns (post-2019, outside group)",,current,B,https://mideuropa.com/news/media-news-2019-mid-europa-completes-exit-from-knjaz-milos,2026-12-02,
+phase2/dogus,dogus,DOGUS_CAY,KARAKAN_HOLDING,owns_majority,,2026,A,https://disclosures.ifc.org/project-detail/SII/51743/dogus-cay,2026-12-02,IFC sponsor statement
+phase2/dogus,dogus,DOGUS_YIYECEK,KARAKAN_HOLDING,"related (same address, same family; ownership not recorded)",,,C,,,Bloomberg HT (2018) and Reuters (2019) treat the sugar purchases as Doğuş Çay group deals; ownership direction between the two companies unconfirmed
+phase2/frieslandcampina,FrieslandCampina,KFC_NV,ZFC_UA,subsidiary_of,100,current,B,Sayari (private ref),2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,FCEPL,FC_PAK_HOLD,shareholder,51.00,2025-12-31,A,https://dps.psx.com.pk/download/document/273458.pdf,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,FCEPL,ENGRO_CORP,shareholder (JV partner),39.93,2025-12-31,A,https://dps.psx.com.pk/download/document/273458.pdf,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,ENGRO_CORP,STATE_LIFE_PK,shareholder,6.83,2024-12-31,A,https://www.engro.com/app/media/2025/03/ECORP-Annual-Report-2024.pdf,2026-12-02,computed from share counts
+phase2/frieslandcampina,FrieslandCampina,FC_VNM,FC_VNM_HOLD,shareholder,70,2025,B,https://vnbis.com/products/companies/frieslandcampina-vietnam-company-limited-3418,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,FC_VNM,PROTRADE,shareholder (JV partner),30.00,2025-12-31,A,https://www.protrade.com.vn/pdf/enannualreport2025_vi_1776669183.pdf,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,PROTRADE,BDPIM,shareholder (state),60.9758,2025,A,https://www.protrade.com.vn/pdf/enannualreport2025_vi_1776669183.pdf,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,FC_WAMCO,FC_NGA_HOLD,shareholder,67.81,2015,A,https://s3-eu-central-1.amazonaws.com/fc-nigeria-prod/app/uploads/2015/07/FrieslandCampina-WAMCO-2015-Annual-Report.pdf,2026-12-02,
+phase2/frieslandcampina,FrieslandCampina,FC_WAMCO,BOI_NGA,former shareholder,13.03,until 2015-06-12,A,https://s3-eu-central-1.amazonaws.com/fc-nigeria-prod/app/uploads/2015/07/FrieslandCampina-WAMCO-2015-Annual-Report.pdf,2026-12-02,
+phase2/grupo-siro,Grupo Siro,CEREALTO_UK,SIRO_FOODS_SA,subsidiary_of,,current,B,Sayari (private ref),2026-12-02,
+phase2/grupo-siro,Grupo Siro,SIRO_FOODS_SA,GSC_SL,subsidiary_of,,current,B,Sayari (private ref),2026-12-02,
+phase2/grupo-siro,Grupo Siro,CEREALTO_IND_SPAIN,GSC_SL,subsidiary_of,100,current,B,Sayari (private ref),2026-12-02,
+phase2/grupo-siro,Grupo Siro,GSC_SL,AFENDIS_DK,majority shareholder,76,2022-07-01,B,https://cincodias.elpais.com/cincodias/2022/12/02/companias/1670007788_948304.html,2026-12-02,vehicle unknown
+phase2/kervan,kervan,HISAR_DAGITIM,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,RUZGAR_DAGITIM,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,KERVAN_USA,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,KERVAN_UK,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,ERTI_FOOD,KERVAN_GIDA,owns,55,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,KERVAN_RS,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,KERVAN_INTL_AB,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,MAVI_YILDIZ,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,HAPPY_LIFE,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,TORNELLON,KERVAN_INTL_AB,owns (indirect per KAP; intermediate parent inferred),100,2026,B,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,"KAP gives Tornellon as indirect; Kervan International AB described as ""foreign holding"""
+phase2/kervan,kervan,ZPC_OTMUCHOW,TORNELLON,owns (inferred chain),67,2026,B,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,Effective 67%; acquired 2021
+phase2/kervan,kervan,PWC_ODRA,ZPC_OTMUCHOW,owns (inferred: PWC Odra is an affiliate of ZPC Otmuchów),74.8,2026,B,https://yonetim.kervangida.com/uploads/surdurulebilirlik_raporu_2024_dad7ab4c4f.pdf,2026-12-02,
+phase2/kervan,kervan,MCC_EGYPT,KERVAN_INTL_AB,owns (per 2024 sustainability report: established by decision of Kervan International AB),75,2024,B,https://yonetim.kervangida.com/uploads/surdurulebilirlik_raporu_2024_dad7ab4c4f.pdf,2026-12-02,
+phase2/kervan,kervan,KERVAN_UK_TRADING,KERVAN_UK,owns (inferred),100,2026,C,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+phase2/kervan,kervan,KERVAN_FRANCE,KERVAN_INTL_AB,owns (parent not stated),100,2026,C,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,intermediate parent unknown
+phase2/lantmannen,Lantmannen,LU_ROU,LU_HOLD,shareholder,99.9997,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/lantmannen,Lantmannen,LU_ROU,LU_SWE,shareholder,0.0003,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/lantmannen,Lantmannen,LU_HOLD,LM_COOP,subsidiary_of,,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/lantmannen,Lantmannen,LM_AXA,LM_VARGARDA,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/lantmannen,Lantmannen,LM_VARGARDA,LM_COOP,beneficial_owner,,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/lantmannen,Lantmannen,LU_RUS,LU_DNK_R,shareholder,,Sayari,C,Sayari (no record_id exposed),2026-12-02,
+phase2/maspex,maspex,MSP_001,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_002,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_003,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_004,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_005,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_006,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_007,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_008,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_009,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_010,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: MASPEX FOOD SP. Z O.O.
+phase2/maspex,maspex,MSP_011,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_012,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: AGROS NOVA FOOD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+phase2/maspex,maspex,MSP_013,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_014,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SP. Z O.O.
+phase2/maspex,maspex,MSP_015,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_016,MASPEX_HOLDING,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK-MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+phase2/maspex,maspex,MSP_017,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_018,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+phase2/maspex,maspex,MSP_019,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_020,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ТИМБАРК БЪЛГАРИЯ
+phase2/maspex,maspex,MSP_021,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_022,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_023,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_024,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_025,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_026,MASPEX_HOLDING,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_027,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_028,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_029,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: """"""POLSKI LEK"""" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"""
+phase2/maspex,maspex,MSP_030,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_031,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK-MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+phase2/maspex,maspex,MSP_032,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+phase2/maspex,maspex,MSP_033,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Jan Becher-Karlovarska Becherovka a.s.
+phase2/maspex,maspex,MSP_034,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+phase2/maspex,maspex,MSP_035,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: MASPEX-GMW SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+phase2/maspex,maspex,MSP_036,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: MGD MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+phase2/maspex,maspex,MSP_037,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+phase2/maspex,maspex,MSP_038,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: CEDC INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+phase2/maspex,maspex,MSP_039,MASPEX_HOLDING,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+phase2/maspex,maspex,MSP_040,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+phase2/maspex,maspex,MSP_041,MASPEX_HOLDING,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: MASPEX FOOD SP. Z O.O.
+phase2/maspex,maspex,MSP_042,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Maspex Food Sp. Z.O.O
+phase2/maspex,maspex,MSP_043,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+phase2/maspex,maspex,MSP_044,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+phase2/muller,Muller Group,MAM_KG,UTM_SECS,subsidiary_of,,current,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,SACHSENMILCH_L,UTM_SECS,indirect subsidiary (via Sachsenmilch Anlagen Holding),,current,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,HOMANN,UTM_SECS,indirect subsidiary,,current,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,GRAAL,UTM_SECS,indirect subsidiary,,current,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,UTM_KGAA,MAM_KG,shareholder 89.9% (direction ambiguous),89.9,current,C,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,UTM_KGAA,TM_DAIRY_FIN,shareholder 10.1% (direction ambiguous),10.1,current,C,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,MAM_KOMPL,UTM_BEL_FIN,shareholder (GP chain),,current,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,UTM_SECS,UTM_SARL,general partner,,current,A,https://www.muellergroup.com/en/imprint,2026-12-02,
+phase2/muller,Muller Group,IFR_CAPITAL,TMG_SECS_OLD,former shareholder 63.49%,63.49,before 2016,B,Sayari (private ref),2026-12-02,
+phase2/muller,Muller Group,UTM_SECS,TMG_SECS_OLD,legal successor,,current,B,Sayari (private ref),2026-12-02,
+phase2/naturasol,Naturasol,NATURASOL_REG,PRIVATE_PERSON_1,shareholder,,2026,B,,,Mexico Public Registries of Commerce; no %
+phase2/naturasol,Naturasol,NATURASOL_REG,PRIVATE_PERSON_2,shareholder,,2026,B,,,Mexico Public Registries of Commerce; no %
+phase2/naturasol,Naturasol,NATURASOL_USA,NATURASOL_REG,affiliate (common management; ships_to),,2025,B,,,Not an equity link in the record
+phase2/nestle,Nestle,NE_VOLYN,NE_SPN,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,Ukrainian registry via Sayari
+phase2/nestle,Nestle,NE_RUSSIA,NE_SPN,founder/shareholder,,since 2020-12-24,C,https://checko.ru/company/nestle-rossiya-1067746759662,2026-12-02,checko.ru (aggregator of EGRUL); co-founder Nestle Deutschland AG since 2007
+phase2/nestle,Nestle,NE_EGYPT,NE_SA,shareholder,100,2024-12-31,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,direct
+phase2/nestle,Nestle,NE_MEXICO,NE_SA,subsidiary (ultimate),100,2024-12-31,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+phase2/nestle,Nestle,NE_SPN,NE_SA,subsidiary (ultimate),100,2024-12-31,B,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,SPN SA not extracted from FS here; standard group structure
+phase2/pns-colombia,PNS de Colombia,ALQUERIA,PNS_COL,controlled_by,,2024,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,secondary press; Sayari has no equity edge (shared legal rep only)
+phase2/pns-colombia,PNS de Colombia,ALQUERIA,MESOAMERICA,shareholder,35,2019-05,B,https://www.lavca.org/feature/deal-case-highlight-mesoamerica-alqueria-a-partnership-with-purpose,2026-12-02,
+phase2/pns-colombia,PNS de Colombia,ALQUERIA,IFC,"shareholder (preferred/equity), exited 2019",,2010-2019,A,https://www.cao-ombudsman.org/sites/default/files/downloads/CAO%20Conclusion%20Report_Alqueria_Colombia_Mar%202023_English.pdf,2026-12-02,
+phase2/pns-colombia,PNS de Colombia,FRESKALECHE,PNS_COL,subsidiary_of,,2024,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,
+phase2/pns-colombia,PNS de Colombia,PERGAMO,PNS_COL,subsidiary_of,,2024-01,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,
+phase2/pns-colombia,PNS de Colombia,DANONE_ALQ,ALQUERIA,jv_partner,,2010,A,https://disclosures.ifc.org/project-detail/SPI/28492/alqueria,2026-12-02,
+phase2/pran-rfl,pran-rfl,PDL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,PAL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,MAL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,HAL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,NAL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,PABL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,A,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,PBI,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/pran-rfl,pran-rfl,PFL,PRAN_FAMILY_SPONSORS,common family control (no holding company per IFC 40929),,,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC: 'There is no formal holding company structure at PRAN'
+phase2/rg-brands,RG Brands,RGB_KZ_LLP,RGB_JSC,shareholder,100,2022-12-31,A,https://kase.kz/files/emitters/RGBK/rgbkp_2022_rus.pdf,2026-12-02,
+phase2/rg-brands,RG Brands,RGB_JSC,RGB_HOLD_ARE,shareholder,98.05,2023-12-31,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,
+phase2/rg-brands,RG Brands,RGB_HOLD_ARE,AREA_PLUS,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,DIFC register via Sayari
+phase2/rg-brands,RG Brands,RGB_SOUTH,RGB_HOLD_ARE,shareholder,100,2023,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,Transferred from JSC to RGBH (decision 30.01.2023)
+phase2/rg-brands,RG Brands,RGB_KGZ,RGB_HOLD_ARE,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,Earlier registry node: AO RG Brands
+phase2/rg-brands,RG Brands,RGB_SEVER,RGB_JSC,shareholder,100,current,B,Sayari (no record_id exposed),2026-12-02,
+phase2/uludag,uludag,ERBAK_ULUDAG,ULUDAG_ICECEK,related_same_address (unconfirmed),,,C,,,No ownership link in Sayari; shared address and name only
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,GOLD_NUTR,BSC_EMP,shareholder,100,2026-09-28,B,,2026-12-02,
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,BRASFANTA_AM,BSC_EMP,shareholder,100,2026-09-28,B,,2026-12-02,
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,COCO_VERDE,WOW_SA,shareholder,100,2026-09-28,B,,2026-12-02,
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,GOLD_NUTR,WOW_SA,shareholder,,2026-09-28,B,,2026-12-02,
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,ABSN,WOW_SA,shareholder (former),,,B,,2026-12-02,
+phase2/wow-nutrition,Wow Nutrition Industria E Comercio,WOW_SA,BSC_EMP,group holding (RJ co-debtor),,2025-04,A,https://brasiltrustee.com.br/wp-content/uploads/recuperacoes-judiciais/wow/WOW-RMA-04-2025.pdf,2026-12-02,% not filed
+phase2/yildiz,yildiz,YLD_001,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_002,YILDIZ,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_003,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_004,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_005,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_006,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_007,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_008,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_009,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_010,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_011,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_012,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_013,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_014,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_015,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_016,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_017,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_018,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_019,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_020,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_021,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_022,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_023,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_024,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_025,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_026,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_027,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_028,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_029,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+phase2/yildiz,yildiz,YLD_030,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_031,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_032,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_033,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_034,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_035,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_036,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_037,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_038,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_039,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_040,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_041,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_042,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_043,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_044,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_045,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_046,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_047,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_048,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_049,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_050,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_051,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_052,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_053,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_054,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_055,YILDIZ,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_056,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_057,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_058,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_059,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_060,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_061,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_062,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_063,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_064,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_065,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_066,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_067,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_068,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_069,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_070,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_071,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_072,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+phase2/yildiz,yildiz,YLD_073,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_074,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BISKÜVI SANAYI A.Ş.
+phase2/yildiz,yildiz,YLD_075,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+phase2/yildiz,yildiz,YLD_076,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ A.Ş.
+phase2/yildiz,yildiz,YLD_077,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_078,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_079,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_080,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_081,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_082,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_083,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_084,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_085,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_086,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_087,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_088,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_089,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_090,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_091,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_092,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_093,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_094,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_095,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_096,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_097,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_098,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_099,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_100,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_101,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_102,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_103,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_104,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_105,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_106,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+phase2/yildiz,yildiz,YLD_107,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+phase2/yildiz,yildiz,YLD_108,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: YILDIZ HOLDİNG ANONİM ŞİRKETİ

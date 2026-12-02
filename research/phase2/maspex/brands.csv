@@ -1,0 +1,10 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+maspex,Tymbark,GRUPA MASPEX SP. Z O.O.,POL,USPTO; IP Australia; WIPO Madrid (via Sayari),,Y,high,B,,2026-12-02,'1936 TYMBARK' WIPO 1466869 / USPTO serial 79414598 / AU 2512303 has_owner Grupa Maspex (former=false); also TYMBARK USPTO reg 2963588 and CIPO 2373433 on the same owner node. CNIPA TYMBARK marks exist (5480092-96) - owner not checked
+maspex,Kubuś,GRUPA MASPEX SP. Z O.O.,POL,IP Australia; CIPO; USPTO,,Y,high,B,,2026-12-02,KUBUS AU 1970670 (intl 1434062); K KUBUS Design CIPO 2366017; KUBUS K USPTO serial 98880055
+maspex,Łowicz,GRUPA MASPEX SP. Z O.O.,POL,USPTO; CIPO; IP Australia,,Y,high,B,,2026-12-02,LOWICZ USPTO reg 2829403 and 4223636; CIPO 2374651; AU 2514056
+maspex,Lubella,GRUPA MASPEX SP. Z O.O.,POL,CIPO; IP Australia,,Y,high,B,,2026-12-02,CIPO 2375860; AU 2515982 (intl 770741)
+maspex,Kotlin,GRUPA MASPEX SP. Z O.O.,POL,USPTO; IP Australia; CIPO,,Y,high,B,,2026-12-02,"KOTLIN USPTO reg 6132823, WIPO 1515860; CIPO 2374652. Brand came with Agros Nova (pilot)"
+maspex,La Festa,GRUPA MASPEX SP. Z O.O.,POL,USPTO; IP Australia,,Y,high,B,,2026-12-02,USPTO reg 2313887; AU 1548807
+maspex,Brumi,GRUPA MASPEX SP. Z O.O.,POL,USPTO; CIPO,,Y,high,B,,2026-12-02,WIPO 0694489 / USPTO serial 79414974; CIPO 2374650
+maspex,Ekland,GRUPA MASPEX SP. Z O.O.,POL,USPTO; CIPO,,Y,high,B,,2026-12-02,WIPO 1096206; CIPO 2373434
+maspex,Caprio,GRUPA MASPEX SP. Z O.O.,POL,USPTO,,Y,high,B,,2026-12-02,CAPRIO PLUS USPTO reg 4706714

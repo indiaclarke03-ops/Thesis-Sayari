@@ -1,0 +1,20 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M2,find_downstream_entities,YILDIZ (offset 0),50,continue available
+2026-12-02,M2,find_downstream_entities,YILDIZ (offset 50),50,"continue available, not fetched; 30+ rows via possibly_same_as (German start-ups)"
+2026-12-02,M2-brands,search_entities,McVitie's,100,96 IP entities
+2026-12-02,M2-brands,get_entity_profile,TM_MCVITIES_CA,1,owner United Biscuits UK Ltd
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_BISKUVI,2,KARSA marks only
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),UB_UK,~100,"McVitie's, Jacob's, Carr's, Penguin..."
+2026-12-02,M2-brands,search_entities,ULKER,100,no IP entity in first 100
+2026-12-02,M2-brands,search_entities,GODIVA,100,no IP entity in first 100
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GODIVA_INC,~60,Godiva marks
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_ALT1,0,
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_ALT2,0,
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),YILDIZ,~60,"ÜLKER, Biskrem, Alpella, Cola Turka, pladis..."
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_CIKOLATA,0,
+2026-12-02,M2-upgrade,tavily_search,Ülker faaliyet raporu pladis 47.23%,8,Ülker IR quarterly reports
+2026-12-02,M2-upgrade,tavily_extract,Ülker 31.03.2026 faaliyet raporu,1,47.23%
+2026-12-02,M2-upgrade,tavily_search,Ülker 2019/2020 pladis 51%,6,Ülker AR 2020; demerger report (mirror)
+2026-12-02,M2-upgrade,tavily_extract,Ülker demerger report (fintables KAP attachment mirror),1,UMV GFI (JERSEY) chain
+2026-12-02,M2-upgrade,tavily_search,Ülker bölünme raporu UMV Jersey KAP,6,Ülker IR duyuru metni 2024; 2023 RNS
+2026-12-02,M2-upgrade,tavily_extract,Ülker IR taslak duyuru metni 2024,1,chain confirmed on company site

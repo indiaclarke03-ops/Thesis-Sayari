@@ -1,0 +1,6 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Nestle,NE_VOLYN,NE_SPN,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,Ukrainian registry via Sayari
+Nestle,NE_RUSSIA,NE_SPN,founder/shareholder,,since 2020-12-24,C,https://checko.ru/company/nestle-rossiya-1067746759662,2026-12-02,checko.ru (aggregator of EGRUL); co-founder Nestle Deutschland AG since 2007
+Nestle,NE_EGYPT,NE_SA,shareholder,100,2024-12-31,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,direct
+Nestle,NE_MEXICO,NE_SA,subsidiary (ultimate),100,2024-12-31,A,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,
+Nestle,NE_SPN,NE_SA,subsidiary (ultimate),100,2024-12-31,B,https://www.nestle.com/sites/default/files/2025-02/2024-financial-statements-en.pdf,2026-12-02,SPN SA not extracted from FS here; standard group structure

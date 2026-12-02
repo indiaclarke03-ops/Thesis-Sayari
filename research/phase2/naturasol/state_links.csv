@@ -1,0 +1,2 @@
+link_id,public_body,public_body_country,body_type(ministry/sovereign_fund/state_holding/public_pension/soe/municipal/other),target_key,relation(owns/owned_by/soe_flag),pct,as_of_date,two_hands_test_note,record_id,evidence_grade,match_confidence,notes,source_url,retrieved_date
+S1,Mexican federal/state bodies,MEX,other,NATURASOL_REG,owns,,2026,"Searched, not found in the sources searched: registry lists only 2 natural-person shareholders",,B,high,No state shareholder,,

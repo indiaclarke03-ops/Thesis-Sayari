@@ -1,0 +1,7 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,KERVAN_GIDA,Own sales subsidiaries (Kervan USA LLC; Kervan Gıda UK Ltd),USA;GBR,1704 (not filtered),sugar confectionery,2019-01,2024-09,,"Y (GBR: SSB tax, HFSS TV ad rules 2007; USA R0242)",traverse ships_to by entity ID (40 of 102 buyers listed),B,Intra-group
+D2,KERVAN_GIDA,"MCC for Confectionery Manufacturing (Egypt, 75% subsidiary)",EGY,,confectionery inputs/finished goods,,,,Y (EGY trans-fat limit 2023),as above,B,Intra-group
+D3,KERVAN_GIDA,WMB Supermercados do Brasil (Walmart Brasil legacy entity),BRA (name),,confectionery,,,,Y (BRA front-of-pack warning 2022; marketing-to-children 2014),as above,B,
+D4,KERVAN_GIDA,Ortiz Jacome de Comercio Cia. Ltda.,ECU (name),,confectionery,,,,Y (ECU traffic-light label 2014),as above,B,
+D5,KERVAN_GIDA,TOV ATB-Market (ATB_MARKET),UKR,,confectionery,,,,Y (UKR trans-fat limit 2023),as above,B,Largest Ukrainian grocery chain
+D6,KERVAN_GIDA,BIM Maroc; Uno (LBN); Cloetta UK; Zeeman (NLD); Tanis Confectionery (NLD); Hot Shots (AUS); MYS/THA/SGP distributors,MAR;LBN;GBR;NLD;AUS;MYS;THA;SGP (names),,confectionery,,,,Y (MAR SSB tax 2019; THA FOP 2007; MYS 2019; LBN 2025),as above,B,Country from names; medium confidence

@@ -1,0 +1,15 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,Lantmannen Unibake Romania,5,Sayari; LU_ROU by CUI/J-number/LEI
+2026-12-02,M1,get_entity_profile,LU_ROU,1,Sayari; Unibake Holding AB 99.9997%
+2026-12-02,M1,find_beneficial_owners,LU_ROU,5,Sayari; ends at Lantmannen ek for
+2026-12-02,M1/M3/M4/M9,get_entity_profile,LM_COOP,1,Sayari; PEP board member; Swedish public-body contracts
+2026-12-02,M4,get_entity_profile,LM_PEP1,1,"Sayari; Acuris PEP flag, no office in output"
+2026-12-02,M1,search_entities,Lantmannen Ukraine (Latin/Cyrillic),0,Sayari
+2026-12-02,M2,find_downstream_entities,"LM_COOP countries UKR,ROU,RUS,POL",30,Sayari; Axa (UKR) found at depth 2; ABB noise via possibly_same_as
+2026-12-02,M1,get_entity_profile,LM_AXA,1,Sayari; EDRPOU 00378537; trade sent 2955
+2026-12-02,M1,find_beneficial_owners,LM_AXA,2,Sayari; Vargarda Kvarn AB -> Lantmannen ek for
+2026-12-02,M7,search_trade_facets,"shipments ""Lantmannen Axa"" dep UKR",84,Sayari; free text; HS 1904; UZB 69 TUR 12
+2026-12-02,M4/M8,check_watchlist,LU_ROU (max_depth 2),0,Sayari
+2026-12-02,M4/M8,check_watchlist,LM_AXA (max_depth 2),7,Sayari; 2-hop trade adjacency only
+2026-12-02,M1,tavily_search,EBRD Lantmannen Unibake Romania loan,6,Tavily
+2026-12-02,M1,tavily_search,ebrd.com PSD Lantmannen Romania,5,Tavily; PSD not found

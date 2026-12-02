@@ -1,0 +1,29 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,Volynholding (Latin + Russian),0,Sayari
+2026-12-02,M1,search_entities,Volynholding (Ukrainian),4,Sayari; PrAT Volynholding EDRPOU 20134889
+2026-12-02,M1/M3,find_beneficial_owners,NE_VOLYN (full),10,"Sayari; SPN SA + Nestle SA holders via a conflated ""Nestle Venezuela"" node"
+2026-12-02,M1,traverse_network,NE_VOLYN ownership rels depth1,4,Sayari; shareholder SPN SA (CHE-109.815.753); risk definitions returned
+2026-12-02,M8,lookup_risk_factors,"8 ids incl sanctioned_ukr_nsdc, pep, state_owned",8,Sayari; definitions recorded in flags.csv
+2026-12-02,M8,find_shortest_path,NE_VOLYN -> NE_RUSSIA,3,"Sayari; trade path via Nestle Romania, not equity"
+2026-12-02,M1,search_entities,"""Nestle Egypt""",22,Sayari
+2026-12-02,M1,get_entity_profile,NE_EGYPT,1,"Sayari; CR 80825, LEI; shareholder hidden in output"
+2026-12-02,M1,find_beneficial_owners,NE_EGYPT,1,Sayari; Nestle SA (Cedar Rose)
+2026-12-02,M6,get_upstream_supply_chain,NE_EGYPT depth1,25,"Sayari; PT SMART (Sinar Mas), Givaudan IDN, Altinmarka, FrieslandCampina..."
+2026-12-02,M6,search_trade_facets,shipments receiver Nestle Egypt arr EGY,781,Sayari; top buyer = NE_EGYPT id 509; HS 151790 103; IDN 200
+2026-12-02,M6,search_shipments,receiver Nestle Egypt HS 151790,103,Sayari; PT SMART Tbk Aug-Sep 2026; Lipidos Santiga infant-grade oil mix 2023-2025
+2026-12-02,M5,search_entities,"""Nestle Mexico"" ""S.A. de C.V.""",13,Sayari; RFC NME980506LPA node (conflated identifiers incl FRA SIREN)
+2026-12-02,M5,find_shortest_path,NE_MEXICO -> NE_VOLYN (company),0,Sayari; error
+2026-12-02,M5,find_beneficial_owners,NE_MEXICO,0,Sayari
+2026-12-02,M5,find_shortest_path,NE_MEXICO -> NE_SPN,2,Sayari; trade (receives_from) path only
+2026-12-02,M3,traverse_network,NE_SA has_shareholder depth1 (first 50),50,Sayari; BlackRock and Capital Group entities; no state fund in first 50
+2026-12-02,M2,search_entities,"""Marcas Nestle""",81,Sayari; Marcas Nestle SA de CV RFC MNE0409226K9
+2026-12-02,M2,traverse_network,NE_MARCAS entity_types intellectual_property,0,Sayari; no IMPI marks linked
+2026-12-02,M2,search_entity_facets,Nestle Mexico trademark brands,0,Sayari
+2026-12-02,M2,search_entities,ABUELITA,916,Sayari; no Nestle-owned mark in first 15; abandoned
+2026-12-02,M4/M8,check_watchlist,NE_VOLYN (max_depth 2),10,Sayari; all 2-hop trade adjacency
+2026-12-02,M8,tavily_search,Nestle Rossiya NSDC sanctions,6,Tavily; NACP war-sponsor listing; checko founders
+2026-12-02,M8,tavily_search,NACP war sponsors Nestle date,5,Tavily; 2 Nov 2023
+2026-12-02,M1,tavily_search,EBRD Volynholding Nestle EUR 42m,5,Tavily
+2026-12-02,M1,tavily_extract,EBRD PSD 54570,1,Tavily; client fully owned by Nestle S.A.; approval 19 Jul 2023
+2026-12-02,M1/M2,tavily_search,Companies of the Nestle Group 2024,5,Tavily
+2026-12-02,M1/M2,tavily_extract,Nestle Financial Statements 2024 (UKR/RUS rows),1,Tavily

@@ -1,0 +1,10 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+uludag,ULUDAĞ,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,"USPTO; IP Australia (3 regs incl. IR 795375, 800264)",,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,ULUDAĞ FRUTTI,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,USPTO (IR 785385); IP Australia,,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,FRUTTI EXTRA,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,WIPO IR 1867487; USPTO; IP Australia,,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,ULUDAĞ PREMIUM,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,IP Australia; UKIPO (IR 1863888),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,ULUDAĞ LİMONATA,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,IP Australia; UKIPO (IR 1915447),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,DEEP ENERGY DRINK,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,IP Australia (IR 1879193),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,LEGENDARY ULUDAĞ GAZOZ 1930,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,USPTO; IP Australia; UKIPO (IR 1863510),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,BURSA ULUDAĞ EFSANE GAZOZ,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,USPTO; IP Australia (IR 951455),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari
+uludag,Mesopotamia,ULUDAĞ İÇECEK TÜRK A.Ş.,TUR,CIPO (application 2509412),,Y,high,B,,,Sayari owner_of link from the borrower entity (IP records); Turkish TÜRKPATENT registry not in Sayari

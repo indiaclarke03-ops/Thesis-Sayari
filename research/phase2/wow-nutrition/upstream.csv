@@ -1,0 +1,2 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,WOW_SA,,,,,,,0,,No received shipments on WOW_SA node (trade_count 0); BRA import data thin,B,"Searched, not found in the sources searched. IFC ESRS mentions an acai supplier in the Amazon region",https://disclosures.ifc.org/project-detail/ESRS/37070/wow-nutrition,2026-12-02

@@ -1,0 +1,45 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+maspex,MSP_001,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_002,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_003,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_004,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_005,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_006,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_007,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_008,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_009,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_010,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: MASPEX FOOD SP. Z O.O.
+maspex,MSP_011,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_012,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: AGROS NOVA FOOD SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+maspex,MSP_013,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_014,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SP. Z O.O.
+maspex,MSP_015,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_016,MASPEX_HOLDING,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK-MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+maspex,MSP_017,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_018,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+maspex,MSP_019,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_020,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ТИМБАРК БЪЛГАРИЯ
+maspex,MSP_021,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_022,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_023,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_024,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_025,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_026,MASPEX_HOLDING,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_027,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_028,MASPEX_HOLDING,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_029,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: """"""POLSKI LEK"""" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ"""
+maspex,MSP_030,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_031,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK-MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+maspex,MSP_032,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: TYMBARK MWS SP. Z O.O. SP.K
+maspex,MSP_033,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Jan Becher-Karlovarska Becherovka a.s.
+maspex,MSP_034,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Maspex Holding S.A.
+maspex,MSP_035,MASPEX_HOLDING,partner_of,,,B,,2026-12-02,parent as shown by Sayari path: MASPEX-GMW SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+maspex,MSP_036,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: MGD MWS SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ SPÓŁKA KOMANDYTOWA
+maspex,MSP_037,MASPEX_HOLDING,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: GRUPA MASPEX SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+maspex,MSP_038,MASPEX_HOLDING,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: CEDC INTERNATIONAL SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ
+maspex,MSP_039,MASPEX_HOLDING,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+maspex,MSP_040,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+maspex,MSP_041,MASPEX_HOLDING,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: MASPEX FOOD SP. Z O.O.
+maspex,MSP_042,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Maspex Food Sp. Z.O.O
+maspex,MSP_043,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL
+maspex,MSP_044,MASPEX_HOLDING,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: MASPEX ROMANIA SRL

@@ -1,0 +1,7 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,MOLINOS_GTM,Harinera de Chiapas SA de CV; Pollo Granjero SA de CV; Varesse SA de CV,MEX,,not pulled (flour/feed likely),,,,Y,ships_to traversal; Mexican import data,B,"MEX binding: FOP label 2020, SSB/HFSS tax 2014",,
+D2,MOLINOS_GTM,Bimbo de Panama S.A.,PAN,,not pulled,,,,Y,ships_to traversal,B,PAN binding SSB tax 2019 (R0127). Buyer is a Grupo Bimbo subsidiary,,
+D3,MOLINOS_GTM,PepsiCo (node),unknown,,not pulled,,,,unknown,ships_to traversal,B,,,
+D4,MOLINOS_GTM,Societe Antillaise (SADIPRO); Pomal SARL; HSM SARL,GLP;MTQ;GUF,,not pulled,,,,unknown,ships_to traversal,B,"French overseas departments (EU); regulation.json lists FRA measures, not DOMs",,
+D5,MOLINOS_GTM,Roma Food Group; Supreme Food Corp; Rio Grande Food Products; GMT LLC (PRI); IGD LLC (PRI); others,USA;PRI,,not pulled,,,,Y,ships_to traversal; US import data,B,USA binding = trans-fat 2018 only,,
+D6,MOLINOS_GTM,Productos Avon de Nicaragua; Arabela Nicaragua; Grupo Q Nicaragua; Distribuidora Interamericana,NIC,,not pulled,,,,N,ships_to traversal,B,No NIC binding measure in regulation.json,,

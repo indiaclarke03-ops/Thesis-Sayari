@@ -1,0 +1,14 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+yildiz,Ülker,YILDIZ HOLDİNG A.Ş.,TUR,USPTO; IP Australia (via Sayari),,Y,high,B,,2026-12-02,"ULKER USPTO reg 2304879 and AU 999085 owned by Yıldız Holding, NOT by the DFI-funded operator Ülker Bisküvi (whose node owns only KARSA marks). Same holding node owns Ülker Golden, Ülker Albeni, Ülker Çizi, Ülker Marifet, Ülker Smartt, Biskrem, Alpella, Cola Turka, pladis, Lovells"
+yildiz,Biskrem,YILDIZ HOLDİNG A.Ş.,TUR,Sayari IP data,,Y,high,B,,2026-12-02,also BISCREAM/BISCREM variants
+yildiz,Alpella,YILDIZ HOLDİNG A.Ş.,TUR,Sayari IP data,,Y,high,B,,2026-12-02,
+yildiz,Cola Turka,YILDIZ HOLDİNG A.Ş.,TUR,Sayari IP data,,Y,high,B,,2026-12-02,soft-drink brand held at holding level
+yildiz,Karsa,ÜLKER BİSKÜVİ SANAYİ A.Ş.,TUR,USPTO,,Y,high,B,,2026-12-02,USPTO reg 4779481 and 5932773 (KARSA KLAS); the only marks on the borrower node; KARSA also appears on the Yıldız node
+yildiz,McVitie's,UNITED BISCUITS UK LIMITED,GBR,CIPO; USPTO; IMPI (Mexico); CNIPA,,Y,high,B,,2026-12-02,CIPO 2233178 has_owner UB UK (former=false); IMPI RM200901040485 on the same owner node. UB UK carries Sayari regulatory_action flag (owned_by_regulatory_action_entity propagates to the mark)
+yildiz,Jacob's,UNITED BISCUITS UK LIMITED,GBR,CIPO; USPTO,,Y,high,B,,2026-12-02,CIPO TMA205404
+yildiz,Penguin,UNITED BISCUITS UK LIMITED,GBR,IP Australia,,Y,high,B,,2026-12-02,AU 219888
+yildiz,Jaffa Cakes,UNITED BISCUITS UK LIMITED,GBR,Sayari IP data,,Y,high,B,,2026-12-02,McVITIE'S JAFFA CAKES
+yildiz,Hobnobs,UNITED BISCUITS UK LIMITED,GBR,CIPO,,Y,high,B,,2026-12-02,HOB-NOBS CIPO TMA441985
+yildiz,Carr's,UNITED BISCUITS UK LIMITED,GBR,USPTO; IMPI,,Y,high,B,,2026-12-02,USPTO reg 0310969; IMPI RM200700894870
+yildiz,Mini Cheddars / Twiglets / Crawford's,UNITED BISCUITS UK LIMITED,GBR,Sayari IP data,,Y,high,B,,2026-12-02,UB UK node owns 60+ marks in Sayari
+yildiz,Godiva,GODIVA CHOCOLATIER INC.,USA,USPTO (via Sayari),,Y,medium,B,,2026-12-02,"USPTO reg 4756701, 4696306 etc. (~55 marks). Owner node is shown as Yıldız subsidiary in Sayari; Ülker Bisküvi separately holds 12.95% of Godiva Belgium BVBA"

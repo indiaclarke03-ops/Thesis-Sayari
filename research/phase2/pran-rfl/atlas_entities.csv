@@ -1,0 +1,16 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+pran-rfl,PDL,Pran Dairy Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,"IFC borrower (30568, 31829 as listed by thesis, 47376); Sayari trade-derived node only"
+pran-rfl,PAL,Pran Agro Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC borrower 40929 (working capital) and 47376 guarantor; find_downstream_entities returned 0
+pran-rfl,MAL,Mymensingh Agro Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC 43681 borrower; 47376 guarantor
+pran-rfl,HAL,Habiganj Agro Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC 47376 borrower
+pran-rfl,NAL,Natore Agro Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC 31829 / 40929 per IFC text
+pran-rfl,PABL,PRAN Agro Business Ltd,BGD,manufacturing,group_company_no_holding,,2026-12-02,high,B,https://disclosures.ifc.org/project-detail/ESRS/40929/pran-agro-business-ltd,2026-12-02,IFC 40929 capex borrower
+pran-rfl,PBI,PRAN Beverages (India) Pvt Ltd,IND,manufacturing,group_company_no_holding,,2026-12-02,medium,B,,2026-12-02,India MCA node; no shareholder edge in Sayari
+pran-rfl,PFL,Pran Foods Ltd.,BGD,manufacturing,group_company_no_holding,,2026-12-02,medium,B,,2026-12-02,trade-derived node (BGD TIN); 0 trademark edges
+pran-rfl,PF_FZC,PRAN FOODS LIMITED FZC,ARE,distribution,unconfirmed,,2026-12-02,low,C,,2026-12-02,Cedar Rose node; name match only; affiliation not established
+pran-rfl,PF_RAK,PRAN FOODS FZ LLC (RAK),ARE,distribution,unconfirmed,,2026-12-02,low,C,,2026-12-02,Cedar Rose node; name match only
+pran-rfl,PF_OVS,PRAN FOODS OVERSEAS GENERAL TRADING L.L.C.,ARE,distribution,unconfirmed,,2026-12-02,low,C,,2026-12-02,Cedar Rose node; name match only
+pran-rfl,PF_USA,PRAN FOODS USA LLC,USA,distribution,unconfirmed,,2026-12-02,low,C,,2026-12-02,NY DOS node; name match only
+pran-rfl,PF_MYS,Pinnacle Foods (M) Sdn Bhd (formerly Pran Foods (M) Sdn Bhd),MYS,unknown,unconfirmed,,2026-12-02,low,C,,2026-12-02,name history only
+pran-rfl,PF_UK,PRAN FOODS (UK) LIMITED,GBR,unknown,unconfirmed,,2026-12-02,low,C,,2026-12-02,closed; UK registry shows 1 private individual 100% shareholder; NOT shown as group-owned
+pran-rfl,BPF_MUS,BANGLA PRAN FOODS CO LTD,MUS,distribution,unconfirmed,,2026-12-02,low,C,,2026-12-02,"Mauritius registry: 5 private individual shareholders, reg. 2020-01-14, closed 2023-02-17; no link to PRAN group shown; treat as unrelated name-alike"

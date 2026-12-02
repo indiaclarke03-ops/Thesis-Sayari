@@ -1,4 +1,7 @@
 # M4: public officials and the firms they regulate (pilot)
+
+> **Phase 2 update (2 Dec 2026):** this module now covers all 22 Tier A groups (plus all 60 Tier B groups for M1, M3, M4 and M8, and all company litigants for M5). The combined data are in `research/all_*.csv` (M5: `research/m5_litigant_links_all.csv`). The ranked results are in `research/FINDINGS.md`. The pilot text below is kept for the record. Per S007, thesis figures are no longer recomputed.
+
 **Done:** ran `check_watchlist` (PEP) on officers and shareholders of the main entities in all 5 groups, plus Tavily checks. Private individuals are counted, not named.
 
 **Findings**

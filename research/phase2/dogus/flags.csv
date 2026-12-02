@@ -1,0 +1,4 @@
+flag_id,entity_key,flag_id_sayari,flag_category,flag_definition_quoted,flag_date,source,group_level(Y/N),evidence_grade,notes,source_url,retrieved_date
+F1,DOGUS_CAY,soe_adjacent,state_link,"""The entity is 1 hop away from a state-owned enterprise (SOE). Applies to all relationship types.""",,Sayari,N,B,Adjacency only; a state-owned Indonesian tea supplier is the likely SOE hop,,
+F2,DOGUS_CAY,exports_ilab_child_labor (search-row level),forced_child_labour_trade,"""The entity exported a shipment with an HS code and country of origin covered by the U.S. Department of Labor List of Products Produced by Child Labor.""",,Sayari (US DOL ILAB),N,B,Trade-derived,,
+F3,DOGUS_YIYECEK,psa_owned_by_regulatory_action_entity,regulatory_adjacent,"""possibly owned ... by an entity that has been listed as subject to enforcement action ... up to 3 hops ... may include Possibly the Same As (PSA) relationships""",,Sayari,N,C,Owner in the path not identified; PSA path; not attributed,,

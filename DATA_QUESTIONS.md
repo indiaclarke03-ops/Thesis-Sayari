@@ -44,3 +44,14 @@ Each group's own list is in `research/pilot/<group>/data_questions.md`. Notable 
 - **Coca-Cola:** Sayari shows CCBPL owned by TCCC, but KAP shows CCI with 99.34%. TCCC's stake in CCI is missing from Sayari's graph.
 - **Atlantic Grupa:** firms.json `trade_assoc` says "No evidence found", but Sayari shows ADK as a shareholder in the Slovenian employers' association. Open question: does DEG's stake count as a channel?
 - **Maspex:** Sayari lists 12 shareholders of GMW Partners; a KRS mirror dated June 2026 lists 8.
+
+## Phase 2 (2026-12-02): group-level data questions
+These are listed per folder in `research/{pilot,phase2}/*/data_questions.md`. Per S007 they are recorded only, and no thesis figure is changed. Main items:
+- **Coverage of litigant parents (M5).** Several lawsuits.json rows have a blank `parent` where records show a funded-group parent: Bokados → Arca Continental; Jugos del Valle ×2 and Santa Clara → TCCC/bottlers; Confitería Alegro and Gamesa → PepsiCo; Envasadora La Suprema → Danone. These are lawsuits-data labels, not thesis money.
+- **Country coding.** IFC-32454, IFC-47931 and IFC-46396 have no iso3. Barilla EIB-20110264 is coded SWE but the EIB page lists Italy, France and Sweden. FrieslandCampina EIB-20210039 is coded DEU. Kilcoy is coded CHN; the borrower is a Cayman company owning an Australian operator. CMI 12167-01 is coded GTM; IDB labels it Regional. Almarai's borrower is the Saudi holding company, but the deal is coded EGY.
+- **Deals possibly missing from deals.json.** PRAN IFC-51813 (2026) and IFC-27005; Maspex (the EIB says 3 agreements before 2024); Almarai IFC-46920 'RSE Almarai 3'; RG Brands (an EBRD €25m loan and an equipment loan); two earlier Bauducco IFC loans (FY2007, FY2009; outside the window); Uludağ and Doğuş 2026 loans (outside the window).
+- **Deal character.** Wow Nutrition mixes equity and loan, and entered court reorganisation in 2017 while the deal still shows Active. Healthy Bars is an unfunded guarantee. Afropa and Kadat are mostly bottled water. Danube's 2015 Balkan Debt (169.2) is about twice what €60m mezzanine would give. The CMI 2018 loan partly financed an acquisition.
+- **Tonicorp 2012 (IFC-31439).** It predates the Arca/TCCC purchase of April 2014, but is labelled Coca-Cola system.
+- **Bauducco BNDES.** The group folder says 'not found'; M10 found 5 BNDES loans (2008–2017). M10 supersedes it.
+- **NBIM year.** 2024 holdings are used. The 2025 file is out, and Ülker appears in it but not in 2024.
+- **People.** Several PEP-flagged officers are counted, not named, because their offices and dates are not in the record. A Podravka-related criminal case involving a former official is excluded from public outputs.

@@ -1,0 +1,2 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,BGR_SPA,,,1001;1101;2002,"durum wheat, flour, tomato paste",,,,,Not run (budget); Italian import data coverage not established,B,Gap,Sayari (private ref),2026-12-02

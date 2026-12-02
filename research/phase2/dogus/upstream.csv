@@ -1,0 +1,7 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,DOGUS_CAY,Kenyan tea exporters (Empire Kenya EPZ; LAB International Kenya),KEN,0902 (filter),black tea,,,,exports_ilab_child_labor,get_upstream_supply_chain product filter; dates/HS per supplier not returned; TUR trade Jan 2019-Sep 2024,B,Kenyan tea is on the US DOL child-labour list; flag is supplier-level
+U2,DOGUS_CAY,Van Rees Limited (shipments from MWI),MWI,0902 (filter),tea,,,,exports_ilab_child_labor,as above,B,
+U3,DOGUS_CAY,PT Perkebunan Nusantara XII (PTPN_XII),IDN,0902 (filter),tea,,,,state_owned; owned_by_soe; exports_ilab_child_labor,as above,B,State-owned supplier
+U4,DOGUS_CAY,Sri Lankan tea exporters (Empire Teas; Ceylon Tea Marketing; Stassen Exports),LKA,0902 (filter),tea,,,,Stassen: eu_high_risk_third,as above,B,
+U5,DOGUS_CAY,THE THAI SUGAR TRADING CORPORATION (THAI_SUGAR),THA,1701 (filter),cane sugar,,,,exports_ilab_child_labor; psa_export_to_soe,as above,B,
+U6,DOGUS_CAY,Lind sp. z o.o.,POL,filter set,unspecified (filtered set),,,,,as above,C,product unknown

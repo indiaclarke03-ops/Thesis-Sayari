@@ -1,10 +1,39 @@
 # Every Public Hand (working title)
 
-An industry-wide Sayari investigation that extends the thesis *Public Money, Corporate Power, and the Ultra-Processed Food Transition* (site: https://indiaclarke03-ops.github.io/UPFThesis/). Separate project; it does not change the thesis or its site.
+An industry-wide Sayari investigation building on the thesis *Public Money, Corporate Power, and the Ultra-Processed Food Transition*.
+- Thesis site: https://indiaclarke03-ops.github.io/UPFThesis/
+- This is a separate project. It does not change or recompute the thesis; it asks what corporate-registry, trade and public-record data add to it.
 
-Status: **Phase 0 (setup)** complete. Research modules, pipeline and site follow in later phases.
+**Status:** Phase 2 (full research) complete. Phase 3 (data pipeline and checks) is next.
 
-- `inputs/thesis/` — sanitised public thesis data (see `inputs/README.md`).
-- `research/` — module CSVs, summaries, `RESEARCH_LOG.md`, `sayari_call_log.csv`. `research/private/` holds raw Sayari material and is git-ignored.
-- `DATA_QUESTIONS.md` — open conflicts between sources; nothing is fixed silently.
-- `src/config.ts` — `PUBLISH_SAYARI_DETAIL = false`.
+## Where things are
+| Path | What |
+|---|---|
+| `research/FINDINGS.md` | The 15 most defensible new findings, with grade and confidence |
+| `research/cases/` | Six M11 case files and the rule that selected them |
+| `research/modules/M*_summary.md` | One summary per module (M0–M10) |
+| `research/all_*.csv` | Combined research tables, built by `pipeline/consolidate_research.py` |
+| `research/m5_litigant_links_all.csv` | One row per lawsuit, one classification (`pipeline/merge_m5.py`) |
+| `research/channel_matrix.csv` | Firm × channel matrix: channel counts only, never dollar sums (`pipeline/channel_matrix.py`) |
+| `research/m0_country_scores.csv`, `coverage_*.csv` | What Sayari can and cannot see, by country |
+| `research/pilot/`, `research/phase2/` | Per-group working files from each research agent |
+| `research/RESEARCH_LOG.md` | Judgement calls (S001…) |
+| `DATA_QUESTIONS.md` | Conflicts and open questions; nothing fixed silently |
+| `research/sayari_call_log.csv`, `research/web_call_log.csv` | Every Sayari and web call |
+| `inputs/thesis/` | The thesis's sanitised public JSON (see `inputs/README.md`) |
+
+## Rules this repo keeps
+- **Raw Sayari material** stays in `research/private/` (git-ignored). Sayari entity and record IDs stay in `research/private/ids/`.
+- **ID guard:** `pipeline/strip_ids.py` and the pre-commit hook (`git config core.hooksPath .githooks`) block IDs and private files from commits.
+- **People:** private individuals are never named. PEPs are named only together with their office and dates.
+- **Amounts:** amounts of different kinds are never added together.
+
+## Re-running
+```
+PY=/Library/Developer/CommandLineTools/usr/bin/python3   # or any python3
+$PY pipeline/consolidate_research.py   # rebuild research/all_*.csv from the per-group folders
+$PY pipeline/merge_m5.py               # rebuild the M5 litigant table and link rate
+$PY pipeline/channel_matrix.py         # rebuild the firm × channel matrix
+$PY pipeline/strip_ids.py              # move any Sayari IDs out of committed files
+```
+Each module is re-run by repeating the Sayari and Tavily calls in its folder's `call_log.csv`, following `research/phase2/AGENT_BRIEF_v2.md`.

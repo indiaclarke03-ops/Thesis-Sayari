@@ -1,0 +1,4 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Naturasol,NATURASOL_REG,PRIVATE_PERSON_1,shareholder,,2026,B,,,Mexico Public Registries of Commerce; no %
+Naturasol,NATURASOL_REG,PRIVATE_PERSON_2,shareholder,,2026,B,,,Mexico Public Registries of Commerce; no %
+Naturasol,NATURASOL_USA,NATURASOL_REG,affiliate (common management; ships_to),,2025,B,,,Not an equity link in the record

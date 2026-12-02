@@ -1,0 +1,6 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,ALQUERIA,Arcos Dorados Aruba N.V.; Arcos Dorados Curazao N.V.; Arcos Dorados Trinidad Ltd (McDonald's franchisee),ABW;CUW;TTO,,not pulled,,,,N,ships_to traversal (entity-ID),B,No binding measure for ABW/CUW/TTO in regulation.json,,
+D2,ALQUERIA,Kentucky Foods Chile Ltda (KFC franchisee),CHL,,not pulled,,,,Y,ships_to traversal,B,"CHL binding FOP label 2016 (R0004), marketing 2016, SSB tax 2014",,
+D3,ALQUERIA,Corporacion Candyven C.A. (many name variants); Promotora Metropolitana de Restaurantes 25 CA,VEN,,not pulled,,,,Y,ships_to traversal,B,VEN binding FOP label 2021 (R0010),,
+D4,ALQUERIA,Empresa Cubana Exportadora de Alimentos y Productos Varios,CUB,,not pulled,,,,N,ships_to traversal only; shipment detail not retrievable (name filter failed),B,Name indicates a Cuban state enterprise; no state_owned flag shown in the row; detail unconfirmed,,
+D5,ALQUERIA,La Fe Foods; Family Food Distributors; Produits des Champs; Terragusto (13381706 Canada),USA;CAN,,not pulled,,,,Y,ships_to traversal,B,US trans-fat 2018; CAN FOP 2022,,

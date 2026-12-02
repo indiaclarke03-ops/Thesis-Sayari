@@ -1,0 +1,15 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+Pandurata (Bauducco),BAUDUCCO,PANDURATA ALIMENTOS LTDA,BRA,IMPI MARCIA (MEX) RM200400689722 / reg 1562516,2004;2014,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),BAUDUCCO,PANDURATA ALIMENTOS LTDA,BRA,"USPTO reg 6612506 (also 1496344, 3637975)",,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),BAUDUCCO,PANDURATA ALIMENTOS LTDA,BRA,CIPO (CAN) TMA623570,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),VISCONTI,PANDURATA ALIMENTOS LTDA,BRA,IMPI MARCIA (MEX) RM199400204162,1994,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),VISCONTI,PANDURATA ALIMENTOS LTDA,BRA,USPTO reg 4280435,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),CHOCOTTONE,PANDURATA ALIMENTOS LTDA,BRA,IMPI MARCIA (MEX) RM201301367963,2013,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),CHOCOTTONE,PANDURATA ALIMENTOS LTDA,BRA,USPTO reg 3341064; CIPO TMA1023408,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),CASA BAUDUCCO,PANDURATA ALIMENTOS LTDA,BRA,"USPTO (several serials incl. reg 6364779, 7028639)",,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),GRAN NATALE,PANDURATA ALIMENTOS LTDA,BRA,USPTO reg 3400376,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),FORNELLA,PANDURATA ALIMENTOS LTDA,BRA,USPTO reg 3262539,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),MONTE BIANCO,PANDURATA ALIMENTOS LTDA,BRA,USPTO serial 78647030,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),BAUDUCCO CEREALE,PANDURATA ALIMENTOS LTDA,BRA,USPTO reg 5072181,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),BAUDUCCO BRIOCHINE,PANDURATA ALIMENTOS LTDA,BRA,USPTO serial 98667477,,Y,high,B,,2026-12-02,has_owner edge to the borrower itself (Sayari IP data); Brazilian INPI not in Sayari
+Pandurata (Bauducco),TOMMY,not found in the sources searched,,,,unclear,low,C,,2026-12-02,Brand named in IFC SII; no IP node retrieved

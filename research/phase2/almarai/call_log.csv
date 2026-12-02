@@ -1,0 +1,28 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Almarai,987,"political_exposure 21, owned_by_soe 9; JOR/SAU/ARE dominant"
+2026-12-02,M1,search_entities,"""Almarai Company"" Saudi",12,Plant/consignee nodes only
+2026-12-02,M1,search_entities,CR 1010084223,2,"Almarai Co., Ltd. matched on CR + LEI"
+2026-12-02,M1,get_entity_profile,ALMARAI_SA,1,"has_shareholder Sultan Holding 23.7%; owned_by_soe, former_soe, pep_adjacent, reputational_risk_other_historic; 13 shareholders, 33 subsidiaries"
+2026-12-02,M3,"traverse_network(has_shareholder,has_beneficial_owner) full depth2",ALMARAI_SA,38,"Hop1: Sultan Holding, Savola (BO), PIF, Al Muhaidib & Sons, individuals; Savola holders incl. GOSI (state_owned), Hassana; no % on edges"
+2026-12-02,M1,search_entities,"""International Dairy and Juice""",8,"IDJ Ltd (BMU), IDJ (Egypt) Ltd, IDJ Dubai Ltd"
+2026-12-02,M1,get_entity_profile,IDJ_EGY,1,shareholder ALM_INV_HOLD_BHR 100% (current); ALMARAI_SA 52% (former); parent of BEYTI
+2026-12-02,M1,get_entity_profile,IDJ_BMU,1,ALMARAI_SA 52% (former); Cedar Rose
+2026-12-02,M4,check_watchlist,ALMARAI_SA depth2,3,"3 OFAC SDN entities reached via SABIC linked_to -> ships_to; spurious path, not a group link"
+2026-12-02,M7,search_trade_facets(shipments),Beyti,579,Free-text noisy (Turkish namesakes); not used
+2026-12-02,M7,"traverse_network(ships_to,receives_from)",BEYTI,0,No trade on registry node
+2026-12-02,M7,search_shipments,International Company for Agro Industrial Projects Beyti dep EGY,4,"flavored milk, Beyti/Almarai fruit drinks to GHA, UZB, SWE 2025"
+2026-12-02,M7,search_trade_facets(shipments),same query dep EGY,90,"GHA 78, SWE 5, UZB 4, BEL 2, NLD 1; 2023-02-11 to 2025-12-04"
+2026-12-02,M6,traverse_network(receives_from),BEYTI_TRADE,3,"Havero Hoogwegt (NLD), Arshine Food Additives (CHN), Shanghai Dewang Aluminum (CHN)"
+2026-12-02,M2,find_downstream_entities depth2,ALMARAI_SA,40,"Bahrain holdings, IDJ Bermuda, Fondomonte Argentina, bakeries, UAE, Oman; conflated Zain telecom and Lebanese names"
+2026-12-02,M3,search_entities,"""Saudi Agricultural and Livestock Investment Company""",4,SALIC flagged state_owned; CR 1010333057
+2026-12-02,M8,lookup_risk_factors,11 ids,11,Definitions quoted in flags.csv (shared across 3 groups)
+2026-12-02,M2,search_entities,ALMARAI trademark,0,
+2026-12-02,M2,traverse_network(owner_of),ALMARAI_SA,0,No IP on this node
+2026-12-02,M2,search_entities,"""7DAYS"" Chipita",1,MARCIA mark
+2026-12-02,M2,get_entity_profile,TM_7DAYS_MEX,1,owner Chipita S.A.
+2026-12-02,M3,tavily_search,Almarai substantial shareholders,8,Savola 34.52% (distributed 2024); founder holding 23.7%; PIF 16.32% via SALIC
+2026-12-02,M3,tavily_search,Almarai annual report 2024 major shareholders,8,"AR2024: Sultan Holding Group 23.7%, SALIC 16.3%; govt and quasi-govt institutions 5.6% (27)"
+2026-12-02,M1,tavily_search,IFC 38323 IDJ Beyti PepsiCo,8,ESRS: corporate loan to Almarai holding for 52:48 Almarai-PepsiCo JV; PepsiCo exit 2023
+2026-12-02,M1,tavily_search,IFC SII 38323 shareholders,5,"SII: up to US$150m A loan; signed 2017-09-28, invested 2017-11-29; Savola 36.5%, founder 23.7% (Mar 2017); IFC-46920 RSE Almarai 3 exists"
+2026-12-02,M3,tavily_search,SALIC 16.32% Almarai date,5,PIF press release 25 Mar 2021: transfer of 16.32% to SALIC; Argaam: PIF 16.32% as of 12 Oct (year not printed)
+2026-12-02,M3,tavily_extract,argaam 509441,1,Year not shown; Savola at 34.52% and founder 23.69% in same item

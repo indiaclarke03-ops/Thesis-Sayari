@@ -1,0 +1,16 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
+UTM_SECS,Unternehmensgruppe Theo Müller S.e.c.s.,LUX,ultimate_parent,,high,name+LUX RCS B163670+LEI; named publisher in company imprint,EIB-20170053;EIB-20240746,holding,"Société en commandite simple; reg 2011-09-30; head-office activity; Belgian, German and Irish BO-register filings"
+UTM_SARL,Unternehmensgruppe Theo Müller S.à r.l.,LUX,intermediate_holding,,high,LUX RCS B163375; named general partner in company imprint,,holding,Unlimited-liability partner of UTM_SECS
+TMG_SECS_OLD,Theo Müller Group S.e.c.s.,LUX,intermediate_holding,,medium,LUX RCS B149104+LEI; Sayari legal_successor link,,holding,Predecessor of UTM_SECS (inactive); Sayari also tags CYP because of its Cyprus shareholding
+IFR_CAPITAL,IFR Capital PLC,CYP,subsidiary,,medium,CYP reg HE 185534; shareholder link from TMG_SECS_OLD (Infocredit Cyprus),,holding,Closed 2016-03-31; 63.49% formerly held by TMG_SECS_OLD; purpose not stated
+UTM_KGAA,Unternehmensgruppe Theo Müller GmbH & Co. KGaA,DEU,intermediate_holding,,high,HRB 28324 Augsburg+LEI; named co-borrower in EWS,EIB-20240746,holding,"Register status inactive 2011-06-06 in Sayari (likely converted when seat moved to LUX); EWS names ""UTM GmbH & Co. KG"" as co-borrower"
+MAM_KG,Molkerei Alois Müller GmbH & Co. KG,DEU,borrower,,high,name+country; named borrower in EWS for EIB-20240746; Aretsried plant named on EIB page,EIB-20170053;EIB-20240746,operator,"Core dairy operator, Aretsried (Bavaria). Borrower of EIB-20170053 assumed (same promoter description), not confirmed"
+MAM_KOMPL,Molkerei Alois Müller Komplementär GmbH,DEU,intermediate_holding,,high,partner link to MAM_KG,,holding,General partner of MAM_KG
+UTM_BEL_FIN,UTM Belgium Finance SRL,BEL,intermediate_holding,,high,Arlon address; shareholder of MAM_KOMPL; unlimited partner of UTM_KGAA,,holding,Belgian finance company in the control chain; 3 private BOs (managers)
+TM_DAIRY_FIN,TM Dairy Finance S.à r.l.,LUX,intermediate_holding,,medium,Validatis shareholder list; BO-of link from UTM_SECS,,holding,10.1% holder in UTM_KGAA/LLK Property per Validatis (direction ambiguous)
+SACHSENMILCH_L,Sachsenmilch Leppersdorf GmbH,DEU,subsidiary,,high,name+country; Leppersdorf site named in EIB-20240746,EIB-20240746,operator,Leppersdorf (Saxony) plant: plant-based line and line replacement financed by EIB-20240746
+GRAAL,Graal S.A.,POL,subsidiary,,medium,downstream link via UTM_SECS; Polish fish processor,EIB-20240746,operator,EIB-20240746 RDI covers Poland and the fish value chain; that Graal is the Polish RDI site is not confirmed
+HOMANN,Homann Feinkost GmbH,DEU,subsidiary,,high,downstream link; group website names Homann,EIB-20240746,operator,"Dressings/fish delicatessen (""dressing and fish value chains"" in EIB-20240746)"
+FCE_PAK,FrieslandCampina Engro Pakistan Ltd,PAK,buyer,,high,trade node with PAK NTN; same group FrieslandCampina,,operator,Buyer of lactose from SACHSENMILCH_L
+NESTLE_PAK,Nestlé Pakistan Ltd,PAK,buyer,,medium,trade node,,operator,Buyer of lactose
+PRIVATE_PERSON_1,(private individual - founder/BO),CHE,ultimate_parent,,high,BO-register entries (DEU/LUX/BEL) on UTM_SECS and MAM_KG,EIB-20170053;EIB-20240746,unknown,"Counted, not named. Swiss residence per BO record (address withheld)"

@@ -1,0 +1,2 @@
+record_id_local,group,recipient_entity,public_body,public_body_country,channel,amount,currency,amount_type,price_basis,date,source_url,retrieved_date,evidence_grade,match_confidence,notes
+SIRO-C1,Grupo Siro,Cerealto Siro Foods (Grupo Siro Corporativo),SEPI - FASEE,ESP,state_equity,90-100,EUR m,no_amount_disclosed,nominal,2021-07 (application),https://www.expansion.com/empresas/distribucion/2021/07/02/60de3f79e5fdead6348b4608.html,2026-12-02,B,high,"Amount is the reported request, not an award; press says SEPI offered at most half; not used. Record as application only"

@@ -1,0 +1,7 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+RG Brands,RGB_KZ_LLP,RGB_JSC,shareholder,100,2022-12-31,A,https://kase.kz/files/emitters/RGBK/rgbkp_2022_rus.pdf,2026-12-02,
+RG Brands,RGB_JSC,RGB_HOLD_ARE,shareholder,98.05,2023-12-31,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,
+RG Brands,RGB_HOLD_ARE,AREA_PLUS,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,DIFC register via Sayari
+RG Brands,RGB_SOUTH,RGB_HOLD_ARE,shareholder,100,2023,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,Transferred from JSC to RGBH (decision 30.01.2023)
+RG Brands,RGB_KGZ,RGB_HOLD_ARE,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,Earlier registry node: AO RG Brands
+RG Brands,RGB_SEVER,RGB_JSC,shareholder,100,current,B,Sayari (no record_id exposed),2026-12-02,

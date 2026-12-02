@@ -1,0 +1,7 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Wow Nutrition Industria E Comercio,GOLD_NUTR,BSC_EMP,shareholder,100,2026-09-28,B,,2026-12-02,
+Wow Nutrition Industria E Comercio,BRASFANTA_AM,BSC_EMP,shareholder,100,2026-09-28,B,,2026-12-02,
+Wow Nutrition Industria E Comercio,COCO_VERDE,WOW_SA,shareholder,100,2026-09-28,B,,2026-12-02,
+Wow Nutrition Industria E Comercio,GOLD_NUTR,WOW_SA,shareholder,,2026-09-28,B,,2026-12-02,
+Wow Nutrition Industria E Comercio,ABSN,WOW_SA,shareholder (former),,,B,,2026-12-02,
+Wow Nutrition Industria E Comercio,WOW_SA,BSC_EMP,group holding (RJ co-debtor),,2025-04,A,https://brasiltrustee.com.br/wp-content/uploads/recuperacoes-judiciais/wow/WOW-RMA-04-2025.pdf,2026-12-02,% not filed

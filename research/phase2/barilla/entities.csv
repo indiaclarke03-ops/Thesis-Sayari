@@ -1,0 +1,14 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
+BGR_SPA,Barilla G. e R. Fratelli - Società per Azioni,ITA,borrower,,high,CF 01654010345+LEI; named promoter on EIB page,EIB-20110264,operator,Parma; main operating company and bond issuer
+BARILLA_INTL_BV,Barilla International B.V.,NLD,intermediate_holding,,high,KvK 90076184+LEI; Barilla AR2025,EIB-20110264,holding,"Amsterdam; capital EUR 100,010,100; 100% owner of BGR since the 2024 reorganisation; guarantor of US private placement"
+BARILLA_INIZIATIVE,Barilla Iniziative S.p.A.,ITA,intermediate_holding,,high,Sayari; Barilla reports,EIB-20110264,holding,"Parent of BGR at the time of the 2012 EIB loan (""soggetta alla direzione e coordinamento di Barilla Iniziative"", 2015)"
+GAFINA_BV,Gafina B.V.,NLD,intermediate_holding,,medium,Sayari shareholder link to Barilla Iniziative,,holding,Likely the 15% minority holder; % and owners not retrieved
+BARILLA_HOLDING,Barilla Holding S.r.l.,ITA,intermediate_holding,,high,CF 00489540344+LEI; AR2025 85% of BIBV,EIB-20110264,holding,Formerly CO.FI.BA. S.r.l.
+FAMILY_SAPA,[family S.a.p.A. - legal name contains a private individual's name],ITA,ultimate_parent,,high,Sayari: socio unico 100% of Barilla Holding,EIB-20110264,holding,Società in accomandita per azioni; shareholders = 7 private family members (counted) + 2 Italian fiduciary companies (fiducianti not disclosed)
+BARILLA_LUX,Barilla Luxembourg S.A. (Holding),LUX,unknown,,low,name+LUX RCS B39953 only,,holding,Memorial C record only; no relationships or status; Unconfirmed
+BARILLA_MEX,"Barilla México, S.A. de C.V.",MEX,subsidiary,,high,RFC BME970701R11; Herdez FS,,operator,50/50 JV of BGR and Grupo Herdez since 2002; consolidated by Herdez; owns Yemina/Vesta marks
+GRUPO_HERDEZ,"Grupo Herdez, S.A.B. de C.V.",MEX,litigant,,high,BMV-listed; audited FS,,holding,JV partner; parent of litigant Herdez S.A. de C.V. (lawsuits.json id 6)
+HERDEZ_SA,"Herdez, S.A. de C.V.",MEX,litigant,,high,99.99% subsidiary per Herdez FS 2025; plaintiff name in lawsuits.json,,operator,Plaintiff AR 465/2022 (labelling)
+BARILLA_SVERIGE,Barilla Sverige AB,SWE,subsidiary,,high,Sayari subsidiary of Barilla Holding/BGR,EIB-20110264,operator,Wasa crispbread; Swedish RDI component of EIB-20110264
+BARILLA_RUS,OOO Barilla Rus,RUS,subsidiary,,high,Sayari downstream,,operator,Top counterparty in Barilla trade rows; Russian subs moved to Barilla Servizi Finanziari SpA in 2024 (AR)
+PRIVATE_PERSONS,(7 private family members),ITA,ultimate_parent,,high,Sayari shareholder records of family S.a.p.A. and its GP S.r.l.,EIB-20110264,unknown,"Counted, not named"

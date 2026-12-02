@@ -1,0 +1,2 @@
+link_id,public_body,public_body_country,body_type(ministry/sovereign_fund/state_holding/public_pension/soe/municipal/other),target_key,relation(owns/owned_by/soe_flag),pct,as_of_date,two_hands_test_note,record_id,evidence_grade,match_confidence,notes,source_url,retrieved_date
+S1,(none found),TUR,other,ULUDAG_ICECEK,owns,,,"Two-hands test: no state, sovereign-fund or public-pension shareholder found; Sayari shows no shareholders at all for this unlisted company, so this is ""not found in the sources searched"", not ""none"".",,B,high,,,

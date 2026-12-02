@@ -1,0 +1,101 @@
+country_iso3,n_sources,has_registry_with_shareholders,has_pep,pep_historic,has_trade,trade_window,has_ip,has_procurement,has_asset_declarations,depth_tier
+TUR,14,Y,Y,N,Y,Jan 2019 - Sep 2024,N,N,N,deep
+BGD,1,N,N,N,Y,Jan 2023 - present,N,N,N,thin
+POL,9,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+HRV,4,Y,Y,N,Y,Feb 2023 - present [waterborne only],N,N,N,deep
+MEX,22,Y,Y,Y,Y,Jan 2022 - present,Y,Y,Y,deep
+AGO,1,Y,N,N,N,,N,N,N,thin
+ALB,4,Y,Y,N,N,,N,N,N,medium
+ARG,7,Y,Y,N,Y,Jan 2022 - present,N,N,N,deep
+ARM,5,Y,Y,Y,N,,N,N,N,medium
+AUT,6,Y,Y,Y,Y,Jan 2023 - present,N,N,N,deep
+AZE,2,N,Y,N,N,,N,N,N,thin
+BEL,11,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+BIH,2,Y,Y,N,N,,N,N,N,medium
+BLR,4,N,Y,N,N,,N,N,N,thin
+BLZ,3,N,Y,N,N,,N,N,N,thin
+BOL,4,N,Y,N,Y,Jun 2024 - present,N,N,N,medium
+BRA,17,Y,Y,Y,Y,Jul 2022 - present [sea only],N,N,N,deep
+CHE,9,Y,Y,N,N,,N,N,N,medium
+CHL,7,Y,Y,N,Y,Jan 2022 - present,N,Y,Y,deep
+CHN,36,Y,Y,N,Y,Jul 2022 - present [sea only],Y,Y,N,deep
+CIV,5,N,Y,N,Y,Jan 2023 - present,N,N,N,medium
+CMR,3,N,Y,N,Y,Jan 2024 - present,N,N,N,medium
+COL,5,Y,Y,N,Y,2001 - present,N,N,N,deep
+CRI,4,N,Y,N,Y,Jan 2022 - present,N,N,N,medium
+DEU,11,Y,Y,N,Y,Jan 2023 - present [sea only],N,Y,N,deep
+DNK,4,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+ECU,4,Y,N,N,Y,Jan 2022 - present,N,N,N,medium
+EGY,3,Y,Y,N,N,,N,N,N,medium
+ESP,9,Y,Y,N,Y,Feb 2023 - present [sea only],N,N,N,deep
+EST,7,Y,Y,Y,Y,Feb 2023 - present [sea only],N,N,N,deep
+ETH,2,N,Y,N,Y,Jan 2023 - present,N,N,N,medium
+FIN,5,N,Y,N,Y,Jan 2023 - present [sea only],N,N,N,medium
+FRA,15,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,Y,deep
+GAB,0,N,N,N,N,,N,N,N,none
+GEO,3,Y,Y,N,N,,N,N,Y,medium
+GHA,2,N,Y,N,Y,Jan 2023 - present [imports only],N,N,N,medium
+GIN,1,N,N,N,N,,N,N,N,none
+GRC,3,N,Y,Y,Y,Feb 2023 - present [sea only],N,N,N,medium
+GTM,2,N,Y,N,N,,N,Y,N,thin
+GUY,0,N,N,N,N,,N,N,N,none
+HTI,0,N,N,N,N,,N,N,N,none
+HUN,4,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+IDN,6,Y,Y,N,Y,Jan 2019 - present,N,N,N,deep
+IND,11,Y,Y,Y,Y,Jan 2023 - Feb 2026 [ended],Y,N,N,deep
+IRL,6,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+IRQ,7,Y,N,N,N,,N,N,N,thin
+ITA,6,Y,Y,N,Y,Feb 2023 - present [sea only],N,N,N,deep
+JAM,1,N,N,N,N,,N,N,N,none
+JOR,6,Y,N,N,N,,N,N,N,thin
+KAZ,7,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+KEN,7,N,Y,N,Y,Jan 2024 - present [imports only],N,N,N,medium
+KGZ,4,Y,Y,N,N,,N,N,N,medium
+LBR,1,N,N,N,Y,Jan 2024 - present,N,N,N,thin
+LKA,2,N,Y,N,Y,Jan 2023 - present,N,N,N,medium
+LVA,7,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+MAR,3,N,Y,N,N,,N,N,N,thin
+MDA,6,Y,Y,N,Y,Jan 2023 - May 2023 ONLY (5 months),N,N,N,deep
+MKD,2,N,Y,N,N,,N,N,Y,thin
+MLI,0,N,N,N,N,,N,N,N,none
+MNE,4,Y,Y,N,N,,N,N,Y,medium
+MNG,2,Y,Y,N,N,,N,N,N,medium
+MOZ,1,Y,N,N,N,,N,N,N,thin
+MWI,1,N,N,N,Y,Jan 2024 - present,N,N,N,thin
+NGA,6,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+NIC,3,N,Y,N,Y,Jan 2024 - Dec 2025 [ended],N,N,N,medium
+NLD,10,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+NPL,2,N,Y,Y,N,,N,N,N,thin
+PAK,9,Y,Y,N,Y,Jan 2023 - present + 2011-2021 IMPORTS ONLY [imports only],N,N,N,deep
+PER,5,Y,Y,N,Y,Jan 2023 - present,N,Y,N,deep
+PNG,2,N,Y,N,N,,N,N,N,thin
+PRT,3,Y,Y,Y,Y,Jan 2023 - present [sea only],N,N,N,deep
+ROU,8,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+RUS,19,Y,Y,N,Y,Jan 2022 - present,N,Y,N,deep
+RWA,1,N,Y,N,N,,N,N,N,thin
+SEN,2,N,Y,N,N,,N,N,N,thin
+SLE,0,N,N,N,N,,N,N,N,none
+SLV,2,N,Y,N,N,,N,N,N,thin
+SRB,5,Y,Y,N,N,,N,N,N,medium
+SVK,5,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+SVN,6,Y,Y,N,Y,Feb 2023 - present [sea only],N,N,N,deep
+SWE,7,Y,Y,N,Y,Jan 2023 - present [sea only],N,N,N,deep
+TJK,2,Y,Y,N,N,,N,N,N,medium
+TKM,1,N,Y,N,N,,N,N,N,thin
+TUN,3,N,Y,N,N,,N,N,N,thin
+TZA,3,N,Y,N,Y,Jan 2023 - present,N,N,N,medium
+UGA,2,N,Y,N,Y,Jan 2023 - present,N,N,N,medium
+UKR,9,Y,Y,Y,Y,Jan 2023 - present,N,N,N,deep
+URY,3,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+UZB,5,Y,Y,N,Y,Jan 2022 - present,N,N,N,deep
+VNM,4,N,Y,N,Y,Jan 2019 - present,N,N,N,medium
+XKX,0,N,N,N,N,,N,N,N,none
+YEM,3,Y,N,N,N,,N,N,N,thin
+ZAF,5,Y,Y,N,N,,N,N,N,medium
+ZMB,0,N,N,N,N,,N,N,N,none
+GBR,30,Y,Y,Y,Y,Jan-Dec 2023 (sea) + HMRC traders list [sea only],Y,Y,N,deep
+USA,147,Y,Y,N,Y,"2021 - present [sea only, imports only]",Y,Y,N,deep
+SAU,5,Y,N,N,N,,N,N,N,thin
+ARE,12,Y,N,N,N,,N,N,N,thin
+LUX,8,Y,Y,N,Y,Jan 2023 - present,N,N,N,deep
+CYP,4,Y,Y,N,Y,Feb 2023 - present [sea only],N,N,N,deep

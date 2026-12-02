@@ -1,0 +1,21 @@
+group,link_id,entity_key,pep_name_if_public_office,office,office_dates,role_at_firm,role_dates,food_policy_relevant(Y/N),revolving_door(Y/N),which_first,record_id,evidence_grade,match_confidence,private_individuals_count_note,source_url,retrieved_date
+Parag Milk Foods,L0,PARAG_PMFL,,none found,,,,N,N,n/a,,B,high,"traverse_network pep=true (shareholder/director/officer/BO, depth 2): 0 PEPs. Promoter family individuals counted, not named",,2026-12-02
+Wings Group,L0,WINGS_SMU,,none found,,,,N,N,n/a,,B,high,pep traversal: 0. 11 private BOs,,2026-12-02
+Masan Group,L0,MASAN_MSN,,none found,,,,N,N,n/a,,B,high,pep traversal: 0. Chairman/legal rep pep=false,,2026-12-02
+Ariztia,L0,ARIZTIA_SPA,,none found,,,,N,N,n/a,,B,high,pep traversal depth1: 0. ~85 gazette-linked individuals (private),,2026-12-02
+Gaselia Industries Group,L0,GASELIA_SA,,not screened (not in Sayari),,,,N,N,n/a,,C,low,1 private sponsor; Mali has no Sayari sources,,2026-12-02
+Kilcoy Global Foods,L0,KGF_LTD,,none found,,,,N,N,n/a,,B,high,traversal depth2 of KGF_LTD: all pep=false. Trust settlor (1 private individual) not screened by name,,2026-12-02
+Hlebprom,L0,HLEBPROM_OAO,,none found,,,,N,N,n/a,,B,high,pep traversal: 0. 5 private shareholders,,2026-12-02
+Heura Foods,L0,HEURA_FFT,,none found,,,,N,N,n/a,,B,high,pep traversal: 0. >=20 BORME officers (private),,2026-12-02
+Creta Farm,L0,CRETA_FARM_SA,,not screened (no registry node),,,,N,N,n/a,,C,low,founding family (2 individuals) private,,2026-12-02
+Dff - Avrora,L0,AVRORA_LLC,,not screened (no registry node),,,,N,N,n/a,,C,low,1 private owner (ADB),,2026-12-02
+Don Don Debt,L0,DONDON_SRB/DONDON_SVN,,none found,,,,N,N,n/a,,B,high,all BOs pep=false in find_beneficial_owners. 5 private individuals,,2026-12-02
+Industrie Des Boissons Du Senegal,L0,IBS_SEN,,not screened (no relationships in Sayari),,,,N,N,n/a,,C,low,family of 3 (private),,2026-12-02
+Afropa Liberia,L0,AFROPA_LBR,,not screened (trade node only),,,,N,N,n/a,,C,low,1 private owner,,2026-12-02
+Rsf - Unicredit - Healthy Bars,L0,HEALTHY_BARS,,none found,,,,N,N,n/a,,B,high,3 shareholders pep=false,,2026-12-02
+Froneri,L0,FRONERI_EGY,,none found,,,,N,N,n/a,,B,high,BO chain entities pep=false,,2026-12-02
+Kadat Foods And Beverages Pvt,L0,KADAT_SLE,,not screened (trade node only),,,,N,N,n/a,,C,low,2 private founders,,2026-12-02
+Rf - Tolkun Wc,L0,TOLKUN,,not screened,,,,N,N,n/a,,C,low,,,2026-12-02
+Confectionery Plant Amiri,L0,AMIRI,,not screened (not in Sayari),,,,N,N,n/a,,C,low,,,2026-12-02
+Rsf - Sparkasse - Makprogres,L0,MAKPROGRES,,none found,,,,N,N,n/a,,B,high,3 shareholders pep=false,,2026-12-02
+Rsf - Rba Yarych,L0,YARYCH_TOV,,none found,,,,N,N,n/a,,B,high,shareholder/BO pep=false; 1 private UBO,,2026-12-02

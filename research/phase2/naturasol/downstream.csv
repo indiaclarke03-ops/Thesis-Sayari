@@ -1,0 +1,7 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,NATURASOL_TRADE,NESTLE_COL (Nestle de Colombia SA),COL,0409,natural honey,2014-03-17,2015-12-22,8,Y,Colombian import data (DIAN forms),B,"COL binding at the time = trans-fat limit 2012 (R0468); honey not covered. ~US$332,800 total declared value; ~87.4 t. A thesis-funded firm supplying another thesis-funded group (Nestle); Nestle alias list includes ""NESTLE TRIGO MIEL"" (cereal)",,
+D2,NATURASOL_TRADE,Industrias La Coruna Ltda,COL,0409,natural honey,2014-08-16,2014-08-16,1,Y,Colombian import data,B,"3,600 kg, US$13,895",,
+D3,NATURASOL_TRADE,Schutte Honey GmbH & Co KG / J.G. Schutte Honig (several nodes),DEU,0409 (by buyer type),honey,,,,Y,entity-ID traversal (ships_to); dates/HS not pulled,B,Honey packer; DEU binding measure = trans-fat limit 2021 (R0192) only,,
+D4,NATURASOL_TRADE,Jakobsens A/S,DNK,0409 (by buyer type),honey,,,,Y,ships_to traversal,B,"DNK binding = trans-fat limits (R0470, R0193) only",,
+D5,NATURASOL_TRADE,Costco Wholesale; Maya Honey Traders; CSS Farms; Allied Potato; Market 5201 LLC; Xel-Ha LLC,USA,,honey/snacks (not pulled),,,,Y,ships_to traversal,B,USA binding = trans-fat limit 2018 (R0242) only,,
+D6,NATURASOL_TRADE,NATURASOL_USA (Naturasol USA LLC),USA,,not pulled,2025,2026,35,Y,Mexican export data,B,Intra-group-type distributor created 2025-03-06,,

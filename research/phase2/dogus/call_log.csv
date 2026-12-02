@@ -1,0 +1,19 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Doğuş Çay,42,TUR 24; soe_adjacent 3; political_exposure 3
+2026-12-02,M1,search_entities,"""Doğuş Çay""",34,DOGUS_CAY matched on LEI/MERSIS/tax ID; many factory branches (Rize/Ordu/Aksaray)
+2026-12-02,M1,get_entity_profile,DOGUS_CAY (LEI node),1,LEI-only node; no relationships
+2026-12-02,M1,get_entity_profile,DOGUS_CAY_IST,1,Istanbul CoC + Trade Registry Gazette; 8 factory branches; 2 officers (private); soe_adjacent; trade sent 5009 recv 606; no shareholders
+2026-12-02,M1,search_entities,"""Karakan Yatırım Holding""",2,KARAKAN_HOLDING matched tax ID; same address as DOGUS_CAY_IST
+2026-12-02,M1,get_entity_profile,KARAKAN_HOLDING,1,reg 2011-04-18 holding; 6 former board members (5 share one family surname; private); no shareholding links in Sayari
+2026-12-02,M1,search_entities,"""Doğuş Holding Anonim Şirketi""",8,DOGUS_HOLDING (Şahenk conglomerate) for disambiguation
+2026-12-02,M1,find_shortest_path,DOGUS_CAY_IST -> DOGUS_HOLDING,0,HTTP 408 timeout; no path tested
+2026-12-02,M1,traverse_network,DOGUS_CAY_IST officers/shareholders,2,2 officers (private; same family surname as Karakan Holding board); no shareholders
+2026-12-02,M2,search_entities,"""Doğuş Yiyecek ve İçecek""",4,DOGUS_YIYECEK matched tax ID/LEI; same Maltepe address
+2026-12-02,M2,get_entity_profile,DOGUS_YIYECEK,1,reg 2013-04-15; former names Kar Gıda / Kardeşler Gıda; chips; LEI status inactive; 6 officers; trade sent 1608
+2026-12-02,M4/M8,check_watchlist,DOGUS_CAY_IST depth1,0,no sanctions/PEP/regulatory paths
+2026-12-02,M6,get_upstream_supply_chain,DOGUS_CAY_IST product palm/tea/sugar/potato/starch,9,"tea from KEN (Empire Kenya EPZ, LAB International; ILAB child flags), LKA, MWI (Van Rees; ILAB flag); PT Perkebunan Nusantara XII (IDN, state_owned); Thai Sugar Trading Corp (ILAB flag)"
+2026-12-02,M7,traverse_network,DOGUS_CAY_IST ships_to,40,"40 of 52 buyers: GEO (Georgian Trading, Carrefour Georgia), OMN, ROU (Orkla Foods Romania), DEU/AUT ethnic wholesalers, BGR, SRB/BIH, ITA tomato processors (Antonio Petti), USA"
+2026-12-02,web,tavily_search,EBRD Dogus Cay snacks and drinks 2015,8,PSD 47408 EUR50m; IFC 51743 Dogus Cay EUR250m A-loan (sponsor Karakan Yatırım Holding)
+2026-12-02,web,tavily_extract,IFC disclosure 51743,1,"sponsor and family ownership statement; approved 7 Aug 2026, signed 23 Sep 2026, invested 2 Nov 2026"
+2026-12-02,web,tavily_search,Doğuş Çay şeker fabrikası özelleştirme,6,"Doğuş Yiyecek ve İçecek top bidder Bor (TL336m), Yozgat (TL275m), Afyon (TL725m) sugar factories 2018 (Bloomberg HT, Reuters)"
+2026-12-02,web,tavily_search,ÖİB/Türkşeker Afyon sugar privatisation,5,Türkşeker page confirms 14-factory privatisation tender (2018) but not buyers

@@ -1,0 +1,3 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,KNJAZ_MILOS_AD,"OOO ""Belgrad"" (Omsk); OOO ""Organik Fud"" (Moscow)",RUS,2201/2202 (not filtered),mineral water / soft drinks,,,,Y (RUS SSB tax 2023),traverse ships_to by entity ID; dates and HS not returned,B,Owner at time of shipments not determinable without dates (MidEuropa until Aug 2019; KMV/PepsiCo after)
+D2,KNJAZ_MILOS_AD,US diaspora importers (Global Nikola Imports; A.B. Company entities; Bozic Imports) and Danamex Trade (CAN),USA;CAN,,mineral water,,,,Y (USA R0242; CAN FOP 2022),as above,B,

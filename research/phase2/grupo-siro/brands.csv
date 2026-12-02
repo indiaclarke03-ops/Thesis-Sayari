@@ -1,0 +1,2 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Grupo Siro,Siro and other marks (12 IP records),"Grupo Siro Corporativo, S.L.",ESP,Mexico IMPI MARCIA; Australia IP; USPTO (per Sayari source list),,Y,high,B,Sayari (private ref),2026-12-02,"Mark names not extracted (owner_of list not paged). Most Siro volume is private label for Mercadona (~60% of sales per elEconomista 2022), so few consumer brands"

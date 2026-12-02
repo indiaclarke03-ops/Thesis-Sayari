@@ -1,0 +1,8 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,PAND_ALIM_TRADE,BAUD_FOODS_US (related US entity),USA,1905,"biscuits, wafers, panettone, toast",2004-10,2026-11,782,N,US import (bill of lading) data,B,Largest buyer; related-name US distributor (equity link not in Sayari),,2026-12-02
+D2,PAND_ALIM_TRADE,"multiple (Exito, Congrupo, Dissantamaria, E.Quatro, Altipal ...)",COL,1905,"sweet biscuits, wafers, panettone",2004-10,2025-10-25,595,Y,Colombian import data,B,Colombia has binding FOP label (2022) and UPF tax (2023) in regulation.json; rows extend to Oct 2025; post-Nov-2023 count not separable (tool ignored date filter),,2026-12-02
+D3,PAND_ALIM_TRADE,PAND_PERU + others,PER,1905,bakery,,,275,Y,Peru import data,B,"Peru FOP label 2019, sugary drink tax 2018",,2026-12-02
+D4,PAND_ALIM_TRADE,PROFARCO; Compania Distribuidora Internacional; others,PRY,1905,bakery,,,252,Y,Paraguay import data,B,PRY UPF tax 2020 (regulation.json),,2026-12-02
+D5,PAND_ALIM_TRADE,MINOIL S.A. and others,BOL,1905,bakery,,,172,N,Bolivia import data,B,BOL FOP label binding but not implemented,,2026-12-02
+D6,PAND_ALIM_TRADE,Corporacion Favorita; Tricomnor; others,ECU,1905,bakery,,,168,Y,Ecuador import data,B,ECU FOP label 2014,,2026-12-02
+D7,PAND_ALIM_TRADE,various,VNM;GHA;MEX;ESP;CAN;JPN;MLT;KOR;PHL;SAU;ARE;QAT;LBY;AGO;MOZ,1905,bakery,,,220,unknown,mixed sources,B,"Smaller corridors (VNM 79, GHA 39, MEX 19 ...)",,2026-12-02

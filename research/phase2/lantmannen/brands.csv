@@ -1,0 +1,2 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+Lantmannen,AXA (Ukraine cereals),PrJSC Lantmannen Axa / Lantmannen group (registrant not checked),UKR,UK IPO / CIPO trademark sources appear on the Axa node; trademark rows not pulled,,unclear,medium,B,Sayari (no record_id exposed),2026-12-02,Not resolved to a registration in this run

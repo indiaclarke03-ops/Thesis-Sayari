@@ -1,0 +1,6 @@
+deal_id,lender,borrower_as_disclosed,borrower_type(operator/holding),retraced_ultimate_parent,thesis_parent,same_as_thesis(Y/N/partial),on_global_top30(Y/N),offshore_hop(Y/N),offshore_jurisdictions,confidence,evidence_grade,notes,source_url,retrieved_date
+IFC-35534,IFC,RG Brands JSC,holding,RG Brands Holding Ltd (DIFC) -> Area Plus DMCC -> PRIVATE_PERSON_1 (current); at deal time 2 private individuals directly,RG Brands,partial,N,Y (current only),"ARE (DIFC, DMCC)",high,A,"Borrower is the KASE-listed holding JSC; UAE layers inserted 2021-22, after all thesis deals",,2026-12-02
+EBRD-N0161,EBRD,RG Working Capital Facility,unknown,as IFC-35534,RG Brands,partial,N,Y (current only),ARE,medium,B,Facility name only; legal borrower not named in EBRD dataset,,2026-12-02
+EBRD-N0162,EBRD,RG Working Capital Facility (KGZ),unknown,RG Brands Holding Ltd (DIFC) via RG Brands Kyrgyzstan (current),RG Brands,partial,N,Y (current only),ARE,medium,B,KGZ operator re-registered under DIFC holding,,2026-12-02
+EBRD-N0253,EBRD,RG Brands Loan Facility,unknown,as IFC-35534,RG Brands,partial,N,Y (current only),ARE,medium,B,,,2026-12-02
+EBRD-N0406,EBRD,DFF - RG Brands,unknown,as IFC-35534,RG Brands,partial,N,Y (current only),ARE,medium,B,2019 deal predates DIFC holding (2021-11-16),,2026-12-02

@@ -1,0 +1,3 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,FCE_PAK (FCEPL trade node),SACHSENMILCH_L (Müller),DEU,1702.11,lactose,2026-07-02,2026-08-25,2,none on supplier beyond basel/cpi,Pakistan import data,B,Trade records show shipments of lactose from Müller's EIB-financed Leppersdorf plant to FrieslandCampina Engro Pakistan (see muller/downstream.csv D1),Sayari (private ref),2026-12-02
+U2,FCEPL;FC_VNM;FRISIAN_FLAG_ID,,,0402;1701;1511,"milk powder, sugar, palm oil",,,,,Not run (budget),B,Gap,Sayari (private ref),2026-12-02

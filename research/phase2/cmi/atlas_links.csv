@@ -1,0 +1,11 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL,PF_ISA,sole_shareholder (socio unico),100,2010-10-13,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2011-22-28,2026-12-02,Later changes not found; Sayari tags the entry former
+CMI (Corporacion Multi Inversiones),OPMM,PF_ISA,sole_shareholder,100,2010-10-13,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2011-22-28,2026-12-02,
+CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL,CMI_HISPANIA,administrator (Adm. Unico),,2010; 2022,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,
+CMI (Corporacion Multi Inversiones),IPAH,CMI_ALIM_GLOBAL,wholly owned; absorbed by merger,100,2022-06-07,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Merger under art. 49.1.4 Ley 3/2009
+CMI (Corporacion Multi Inversiones),IPAH,LA_ESTANCIA,administrator (Adm. Unico),,2022,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,
+CMI (Corporacion Multi Inversiones),PRONACA,IPAH,shareholder,,,B,,,Ecuador Supercias record via Sayari; no %
+CMI (Corporacion Multi Inversiones),PRONACA,LA_ESTANCIA,beneficial owner record,,,B,,,
+CMI (Corporacion Multi Inversiones),PRONACA,CMI group (total),shareholder,50,2017-06-07 (SPA),B,https://www.revistalideres.ec/lideres/grupo-guatemala-acciones-pronaca-empresa.html,2026-12-02,Letter to Quito Stock Exchange (secondary report); CMI website: 50% stake 2017
+CMI (Corporacion Multi Inversiones),IREKS_CMI,CMI_ALIM_GLOBAL,sole_shareholder,100,2026-11-23,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-229-28,2026-12-02,
+CMI (Corporacion Multi Inversiones),CMI_IP,PRIVATE_PERSONS x7,beneficial_owner (Lux RBE),,current,B,,,7 private individuals; counted not named

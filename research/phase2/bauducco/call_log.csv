@@ -1,0 +1,25 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,"""Pandurata Alimentos""",116,Matriz CNPJ 70.940.994/0001-01 + ~98 branches; trade/IP activity sits on branch-0081 node
+2026-12-02,M1,get_entity_profile,PAND_ALIM,1,has_shareholder PAND_PART 99.99%; 2 legal reps; 98 branches; Receita/Equifax
+2026-12-02,M1,find_beneficial_owners,PAND_ALIM,5,5 private persons via PAND_PART and BEDECE
+2026-12-02,M1,get_entity_profile,PAND_PART,1,3 private shareholders 34/33/33%; shareholder_of 6 group cos
+2026-12-02,M2,find_downstream_entities,PAND_PART,50,Dominated by branches; truncated; replaced by traverse shareholder_of
+2026-12-02,M2,traverse_network(shareholder_of),PAND_PART,10,10 Brazilian legal entities (no foreign subsidiaries via Receita)
+2026-12-02,M6,traverse_network(receives_from),PAND_ALIM_TRADE,31,"31 suppliers incl. TUR dried fruit, COL veg fats, PRY, USA raisins"
+2026-12-02,M6,search_shipments,Pandurata dep TUR,5,"77 rows; raisins 2022, dried apricots 2022, wafer machinery 2024"
+2026-12-02,M7,traverse_network(ships_to),PAND_ALIM_TRADE,87,87 buyers in ~30 countries incl. related US entities
+2026-12-02,M7,search_trade_facets(shipments),Pandurata dep BRA,2846,"arrival USA 1157, COL 595, PER 275, PRY 252, BOL 172, ECU 168; HS 1905 dominant; 2004-10 to 2026-11"
+2026-12-02,M2,get_entity_profile,BAUD_FOODS_US,1,"Florida inc. 2004, inactive; 1977 received shipments; no shareholder data"
+2026-12-02,M4,check_watchlist,PAND_ALIM depth2,0,No sanctions/PEP paths
+2026-12-02,M0,lookup_data_sources,"BRA,EGY,SAU",9,No BRA IP registry; Receita gives partial ownership; CGU PEP list
+2026-12-02,M2,search_entity_facets,Bauducco,644,33 intellectual_property entities; regulatory_action 2
+2026-12-02,M2,search_entities,Bauducco,100,IP nodes in USA/CAN/MEX/CHN/IND
+2026-12-02,M2,get_entity_profile,TM_BAUD_MEX,1,owner PAND_ALIM_TRADE (MARCIA)
+2026-12-02,M2,get_entity_profile,TM_BAUD_USA,1,owner PAND_ALIM_TRADE (USPTO)
+2026-12-02,M2,traverse_network(owner_of),PAND_ALIM_TRADE,30,"30 marks: Bauducco, Visconti, Chocottone, Casa Bauducco, Gran Natale etc."
+2026-12-02,M7,search_trade_facets(shipments),Pandurata BRA->COL date_from 2023-11-01,595,"date filter not applied by tool (same 595 total, earliest 2004); latest COL row 2025-10-25"
+2026-12-02,M10,tavily_search,BNDES Pandurata Bauducco,8,"IFC SII 40796 gives shareholders; earlier IFC projects 25765 (FY2007), 27783 (FY2009)"
+2026-12-02,M10,tavily_search,"""Pandurata"" BNDES operacoes",8,No BNDES financing found; TRF3 e-journal lists case Pandurata v Uniao/BNDES (nature unverified)
+2026-12-02,M10,tavily_search,Bauducco Rio Largo incentivo,8,Alagoas state site: plant uses Prodesin state incentives; R$98m investment
+2026-12-02,M10,tavily_extract,alagoas.al.gov.br Bauducco,0,Failed to fetch
+2026-12-02,M5,tavily_search,ABIMAPI associadas Bauducco,6,ABIMAPI site lists Bauducco news under Associados; Bauducco president on ABIMAPI 2026 congress panel

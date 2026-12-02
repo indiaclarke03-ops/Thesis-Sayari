@@ -1,0 +1,7 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+PNS de Colombia,ALQUERIA,PNS_COL,controlled_by,,2024,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,secondary press; Sayari has no equity edge (shared legal rep only)
+PNS de Colombia,ALQUERIA,MESOAMERICA,shareholder,35,2019-05,B,https://www.lavca.org/feature/deal-case-highlight-mesoamerica-alqueria-a-partnership-with-purpose,2026-12-02,
+PNS de Colombia,ALQUERIA,IFC,"shareholder (preferred/equity), exited 2019",,2010-2019,A,https://www.cao-ombudsman.org/sites/default/files/downloads/CAO%20Conclusion%20Report_Alqueria_Colombia_Mar%202023_English.pdf,2026-12-02,
+PNS de Colombia,FRESKALECHE,PNS_COL,subsidiary_of,,2024,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,
+PNS de Colombia,PERGAMO,PNS_COL,subsidiary_of,,2024-01,B,https://www.halconesypalomas.com/2024/01/26/pergamo-ventures-propiedad-de-la-holding-de-alqueria-es-la-apuesta-para-la-competencia-en-negocios-fintech-y-agro-en-colombia,2026-12-02,
+PNS de Colombia,DANONE_ALQ,ALQUERIA,jv_partner,,2010,A,https://disclosures.ifc.org/project-detail/SPI/28492/alqueria,2026-12-02,

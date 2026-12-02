@@ -1,0 +1,11 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M2,find_downstream_entities,AG_DD,30,thin: Cedevita direct; ADK/Atlantic Trade only as path nodes; Waterdrop minority
+2026-12-02,M2-brands,search_entities,Cedevita,31,13 IP entities
+2026-12-02,M2-brands,get_entity_profile,TM_CEDEVITA_US,1,owner Atlantic Cedevita
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),AG_DD,2,MELEM
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ADK,~40,"Argeta, Cockta, Donat, Bebi, Jupi"
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),STARK,0,
+2026-12-02,M2-upgrade,tavily_search,Atlantic Grupa AR 2010 EBRD 8.53% DEG,8,"AR 2010, ZSE Q4 2010, AR 2011"
+2026-12-02,M2-upgrade,tavily_extract,EBRD 2015 news page,1,page body did not load (title/date only)
+2026-12-02,M2-upgrade,tavily_search,Atlantic Grupa 2006 DEG (hr),5,AR 2022/2023 only
+2026-12-02,M2-upgrade,tavily_search,EBRD sold 2.55% 2015 stake 5.98,5,"finchannel; AR 2014, AR 2015"

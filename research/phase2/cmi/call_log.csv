@@ -1,0 +1,34 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,"""CMI Alimentos"" OR ""Corporacion Multi Inversiones"" OR ...",0,OR syntax returns 0 (S005)
+2026-12-02,M1,search_entity_facets,"""CMI Alimentos""",26,"MEX 11, ESP 6, CRI 4, GTM 2, LUX 1, PAN 1, ECU 1"
+2026-12-02,M1,search_entities,"""CMI Alimentos""",26,"ESP holding (borrower), PAN branch, LUX node, GTM RGAE node, CRI nodes, unrelated MEX same-names"
+2026-12-02,M1,get_entity_profile,CMI_ALIM_GLOBAL (Accumin),1,"Madrid, active 2026-11-03; 20 managers (not listed)"
+2026-12-02,M1,get_entity_profile,CMI_ALIM_GLOBAL_BORME,1,former name Operaciones Pecuarias DIP Holding SL; socio unico PRIVATE FOUNDATION ISA 100%; admin CMI Hispania SL; absorbed IPAH and OPMM
+2026-12-02,M1,get_entity_profile,PF_ISA_ES,1,sole shareholder of 3 Madrid holding SLs
+2026-12-02,M1,search_entities,foundation ISA variants with OR,0,OR syntax unsupported
+2026-12-02,M1,search_entities,"""Private Foundation ISA""",5,4 BORME-derived ESP nodes + 1 Curacao registry node (mass_address_usage)
+2026-12-02,M1,get_entity_profile,PF_ISA_CUW,1,Curacao Business Registry; Pareraweg 45; no relationships
+2026-12-02,M1/M2,get_entity_profile,CMI_HISPANIA,1,"administrator/liquidator of CMI divisional holdings (energy, construction, finance)"
+2026-12-02,M2,search_entities,"""CMI IP HOLDING""",5,LUX (RCS B191600) and ESP (H M 549246) nodes
+2026-12-02,M2,traverse_network,CMI_IP_LUX depth 1,50,"7 beneficial owners (Luxembourg RBE, private) + trademark ownership (IMPI, USPTO, CIPO)"
+2026-12-02,M2,get_entity_profile,CMI_IP_LUX,1,"IP leasing; owner_of 109 IP records; sources Lux RBE, RESA, IMPI, USPTO, CIPO"
+2026-12-02,M4,check_watchlist,CMI_IP_LUX depth 2,0,none of 7 beneficial owners PEP-flagged or sanctioned within 2 hops
+2026-12-02,M2,search_entities,"""PROCESADORA NACIONAL DE ALIMENTOS""",32,Pronaca RUC 1790319857001
+2026-12-02,M2,find_beneficial_owners,PRONACA,8,shareholders: Industria Pecuaria Andina Holding SL; Proteinas y Granos Andinos Holding SL; La Estancia Investment Holding SL; links to CMI Alimentos Global SL
+2026-12-02,M2,traverse_network,PRONACA has_shareholder/has_beneficial_owner,4,+ Pronaca-ECU Holding SAS; no %
+2026-12-02,M1,get_entity_profile,MX CMI ALIMENTOS DE MEXICO SA DE CV,1,"Guadalajara meat-products co with 3 Mexican individual shareholders: unrelated same-name, excluded"
+2026-12-02,M0,lookup_data_sources,GTM,2,only RGAE (state-supplier registry) and Congress deputies; no shareholder registry
+2026-12-02,M9,get_entity_profile,CMI_ALIM_GTM,1,"CMI Alimentos SA (ex Los Dorados SA), NIT 698827K, CMI HQ address; source RGAE (state-supplier registry)"
+2026-12-02,M2,search_entities,"""MOLINOS MODERNOS""",23,"GTM trade node (NIT 729329, LEI); ESP divisional holding; HND, COL, PAN entities; MX trademarks"
+2026-12-02,M6,get_upstream_supply_chain,MOLINOS_GTM depth 1,54,"machinery, flavours, seasonings, enzymes; no wheat rows"
+2026-12-02,M7,traverse_network,MOLINOS_GTM ships_to,37,"buyers in MEX, PAN (Bimbo), USA/PRI, NIC, French Antilles, CAN; PepsiCo"
+2026-12-02,M8,check_watchlist,MOLINOS_GTM depth 2,5,"sanctioned RUS/CUB entities only via shared suppliers (Buhler, Sinotrans); discarded"
+2026-12-02,M8,lookup_risk_factors,5 flag ids,5,definitions recorded (shared with naturasol)
+2026-12-02,M1,tavily_search,"""PRIVATE FOUNDATION ISA"" socio unico BORME",8,BORME 2011 constitution notices; datocapital Curacao stichting
+2026-12-02,M1,tavily_extract,BORME-A-2011-22-28,1,Operaciones Pecuarias DIP Holding SL (H M 512246): socio unico PRIVATE FOUNDATION ISA; grade A
+2026-12-02,M1,tavily_search,"""CMI ALIMENTOS GLOBAL SL"" BORME (boe.es)",10,2022 merger notice; 2026 apoderados; IREKS CMI SL sole shareholder change 2026-11-23
+2026-12-02,M1,tavily_extract,BORME-C-2022-7875,1,wrong notice (unrelated company)
+2026-12-02,M1,tavily_extract,BORME-C-2022-7876,1,CMI Alimentos Global absorbs Industria Pecuaria Andina Holding (2022)
+2026-12-02,M1,tavily_extract,IDB Invest CMI Alimentos I / III / Expansion,3,12167-01 purpose incl. purchase of 50% of Pronaca (Ecuador) up to US$140m
+2026-12-02,M2,tavily_search,CMI Pronaca 50% acciones,6,2017 SPA; Quito exchange letter 7 Jun 2017; brands
+2026-12-02,M3/M10,tavily_search,IFC investment CMI food,6,no IFC equity in CMI food business found

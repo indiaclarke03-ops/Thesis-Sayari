@@ -25,3 +25,17 @@ The pilot was split into 6 research agents (Coca-Cola as two), sharing `research
 2. **Grade A:** a primary document retrieved from its official publisher (KAP, KRS, Companies House, lender disclosure, annual report, court record), found directly or via Tavily, makes a finding grade A. Record `source_url` and `retrieved_date`.
 3. **COI pairing:** 42.8% with 26.8%.
 4. **Publishing:** pushing to GitHub is allowed. The lead judges where a name or ID goes too far. Working rule: private individuals are never named anywhere in the repo. Sayari entity and record IDs live only in `research/private/ids/` (git-ignored). Company registry numbers may appear in research files.
+
+## S008 — One M5 classification across all litigant files (2026-12-02)
+`pipeline/merge_m5.py` merges every `litigant_links.csv` into one row per lawsuit and assigns one class to each:
+- **C1_common_control:** the litigant's controlling parent also controls, or jointly controls, a thesis Tier 1 borrower. Tier 1 here includes the thesis's two supply-chain Tier 1 deals, IFC-48820 (PepsiCo) and IDBI-12886-01 (Sigma).
+- **C2:** shared or minority shareholder only.
+- **C3:** joint-venture partner.
+- **C4:** non-Tier-1 DFI deal or historic link only.
+- **C5:** unconfirmed.
+- **label_only:** shares only a franchise label.
+
+Only C1 counts in the headline. The denominator is lawsuits with a named company plaintiff (140 = 188 company rows − 48 "Unknown").
+
+## S009 — Firm × channel matrix overrides (2026-12-02)
+`pipeline/channel_matrix.py` derives channels from `all_channel_records.csv`, `all_state_links.csv` and the M5 C1 links. Seven cells are hand-corrected where free-text rows misclassify; the reason for each is in the script's `OVERRIDES` table. The matrix shows channel counts only, never a dollar sum.

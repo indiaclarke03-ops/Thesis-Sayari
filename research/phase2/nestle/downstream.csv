@@ -1,0 +1,2 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D0,NE_VOLYN,not run,,,,,,,unknown,EBRD/AmCham describe the Volyn hub as supplying Ukrainian and other European markets; trade rows not pulled,B,M7 not run for Nestle (budget),https://chamber.ua/news/nestle-launches-new-production-in-volyn,2026-12-02

@@ -1,0 +1,42 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+atlantic-grupa,ATL_001,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_002,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_003,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_004,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: ATLANTIC MULTIPOWER UK LIMITED
+atlantic-grupa,ATL_005,AG_DD,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_006,AG_DD,shareholder_of,,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC GROUP JOINT STOCK COMPANY FOR INTERNAL AND FOREIGN TRADE
+atlantic-grupa,ATL_007,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_008,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_009,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_010,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_011,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_012,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_013,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_014,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_015,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_016,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_017,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_018,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_019,AG_DD,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_020,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_021,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_022,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_023,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_024,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_025,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_026,AG_DD,(path truncated in preview),,,B,,2026-12-02,"parent as shown by Sayari path: SLOPAK, družba za ravnanje z odpadno embalažo d.o.o."
+atlantic-grupa,ATL_027,AG_DD,shareholder_of,,,B,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_028,AG_DD,(path truncated in preview),,,B,,2026-12-02,"parent as shown by Sayari path: ZDRUŽENJE DELODAJALCEV SLOVENIJE Gospodarsko interesno združenje, Dimičeva 9, Ljubljana"
+atlantic-grupa,ATL_029,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_030,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop CEE s.r.o.
+atlantic-grupa,ATL_031,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop CEE s.r.o.
+atlantic-grupa,ATL_032,AG_DD,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: WATERDROP MICRODRINK GMBH
+atlantic-grupa,ATL_033,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop Adriatics GmbH
+atlantic-grupa,ATL_034,AG_DD,(path truncated in preview),,,B,,2026-12-02,parent as shown by Sayari path: Waterdrop Adriatics GmbH
+atlantic-grupa,ATL_035,AG_DD,possibly_same_as,,,C,,2026-12-02,"parent as shown by Sayari path: Atlantic Droga Kolinska, Živilska industrija, d.o.o."
+atlantic-grupa,ATL_036,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC DROGA KOLINSKA ŽIVILSKA INDUSTRIJA DOO
+atlantic-grupa,ATL_037,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC DROGA KOLINSKA ŽIVILSKA INDUSTRIJA DOO
+atlantic-grupa,ATL_038,AG_DD,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Atlantic Grupa d.d.
+atlantic-grupa,ATL_039,AG_DD,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ATLANTIC TRADE D.O.O.
+atlantic-grupa,ATL_040,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Atlantic trade d.o.o
+atlantic-grupa,ATL_041,AG_DD,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Atlantic trade d.o.o

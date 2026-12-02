@@ -1,0 +1,3 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,WOW_TRADE,CDI_PRY (Compania Distribuidora Internacional SA),PRY,220299,non-alcoholic beverages,2022-03,2026-09,20,Y,Paraguay import data,C,"Trade node matched by name only (""S/A"", no country); PRY UPF tax 2020",,2026-12-02
+D2,WOW_SA (US),"Cascadia (US importer, per BevNET)",USA,,Feel Good tea,2016,,0,unknown,not found in Sayari trade rows,C,BevNET 2016: US entry via Cascadia; no matched rows,https://www.bevnet.com/news/2016/ifc-announces-40-million-investment-wow-nutrition,2026-12-02

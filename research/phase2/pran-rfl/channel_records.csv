@@ -1,0 +1,2 @@
+record_id_local,group,recipient_entity,public_body,public_body_country,channel,amount,currency,amount_type,price_basis,date,source_url,retrieved_date,evidence_grade,match_confidence,notes
+PR-P2-01,pran-rfl,Pran Agro Ltd; Pran Dairy Ltd,Bangladesh Bank Entrepreneurial Fund,BGD,state_equity,,,no_amount_disclosed,n/a,before 2009,https://disclosures.ifc.org/project-detail/SPI/27005/pran-project,2026-12-02,A,high,IFC: both companies 'were started with the assistance from Bangladesh Bank's Entrepreneurial Fund'; form (equity/loan) and amount not stated; channel label provisional

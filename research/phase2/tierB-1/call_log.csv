@@ -1,0 +1,81 @@
+group,timestamp,module,tool,query_or_entity,result_count,notes
+Podravka,2026-12-02,M1,search_entities,Podravka d.d.,181,target PODRAVKA_DD (OIB/MBS/LEI)
+Podravka,2026-12-02,M1,find_beneficial_owners,PODRAVKA_DD,0,no owners in Sayari
+Podravka,2026-12-02,M1,traverse_network,PODRAVKA_DD (ownership rels),0,
+Podravka,2026-12-02,M1,get_entity_profile,PODRAVKA_DD,1,no shareholder rel; flags state_owned etc
+Podravka,2026-12-02,M4,check_watchlist,PODRAVKA_DD depth1,0,
+Podravka,2026-12-02,M4,check_watchlist,PODRAVKA_DD depth2,0,
+Podravka,2026-12-02,M4,traverse_network,PODRAVKA_DD pep=true d1,9,9 Acuris PEPs
+Podravka,2026-12-02,M4,get_entity_summary,PODRAVKA_PEP (PEP_P),1,no office info
+Podravka,2026-12-02,M3,tavily_search,Podravka shareholders RoC CERP,6,ZSE AR2023/AR2024 (A)
+Podravka,2026-12-02,M4,tavily_search,Martina Dalic Podravka,4,Podravka release + office dates
+Podravka,2026-12-02,M4,tavily_search,Podravka Spice affair former Deputy PM,4,first-instance acquittal 2016
+Podravka,2026-12-02,M3,tavily_search,EBRD Podravka 2013/2014/Agri,5,EBRD EUR50m equity Podravka Agri 2024
+Edita Food Industries,2026-12-02,M1,search_entities,Edita Food Industries,25,
+Edita Food Industries,2026-12-02,M1,get_entity_profile,EDITA_SAE,1,CYP/UAE subsidiaries
+Edita Food Industries,2026-12-02,M1,find_beneficial_owners,EDITA_SAE d3,11,Quantum BV NLD; Kingsway LUX; Exoder CYP
+Edita Food Industries,2026-12-02,M4,traverse_network,EDITA_SAE pep=true d1,0,
+Edita Food Industries,2026-12-02,M1,tavily_search,Edita shareholders Quantum,5,AR2018/AR2021
+Edita Food Industries,2026-12-02,M4,tavily_search,Mounir Fakhry Abdel Nour Edita board,4,edita.com.eg leadership (A)
+Eti,2026-12-02,M1,search_entities,Eti European Confectionery (quoted OR),0,
+Eti,2026-12-02,M1,search_entities,ETI EUROPEAN CONFECTIONERY SRL,0,
+Eti,2026-12-02,M1,search_entities,Eti European Confectionery,0,
+Eti,2026-12-02,M1,search_entity_facets,ETI Romania confectionery Bucuresti,0,
+Eti,2026-12-02,M1,tavily_search,EBRD Eti Romania 2014,5,ETI European Food Industries; EUR23m
+Eti,2026-12-02,M1,search_entities,ETI EUROPEAN FOOD INDUSTRIES,19,target ETI_EFI_RO
+Eti,2026-12-02,M1,find_beneficial_owners,ETI_EFI_RO d3,4,Eti Gida + 3 private
+Eti,2026-12-02,M4,traverse_network,ETI_EFI_RO pep=true d2,0,
+Eti,2026-12-02,M8,get_entity_summary,ETI_GIDA,1,psa trade flags only
+SILL Entreprises,2026-12-02,M1,search_entities,SILL ENTREPRISES Plouvien,0,
+SILL Entreprises,2026-12-02,M1,search_entities,SILL ENTREPRISES,12,target SIREN 636220220
+SILL Entreprises,2026-12-02,M1,find_beneficial_owners,SILL_ENT d3,2,2 private BOs
+SILL Entreprises,2026-12-02,M4,traverse_network,SILL_ENT pep=true d2,0,
+SILL Entreprises,2026-12-02,M3,tavily_search,Sill actionnariat Bpifrance BEI,5,Bpifrance lease; EAFRD grant
+Agrokor/Fortenova,2026-12-02,M1,search_entities,FRIKOM DOO BEOGRAD,11,target MB 07042728
+Agrokor/Fortenova,2026-12-02,M1,find_beneficial_owners,FRIKOM d4,39,Nomad Foods Europe Ltd
+Agrokor/Fortenova,2026-12-02,M8,get_entity_summary,NOMAD_EUROPE,1,owned_by_regulatory_action_entity
+Agrokor/Fortenova,2026-12-02,M1,tavily_search,Nomad acquisition Fortenova Frozen,4,completed Sept 2021
+Agrokor/Fortenova,2026-12-02,M1,tavily_search,Nomad Foods 20-F BVI (sec.gov),4,BVI incorporation (A)
+CBL Group (Ceylon Biscuits),2026-12-02,M1,search_entities,CBL INVESTMENTS LIMITED,many,LKA nodes from TM data only
+CBL Group (Ceylon Biscuits),2026-12-02,M1,traverse_network,CBLI_TM_NODE d1,7,trademarks/legal reps
+CBL Group (Ceylon Biscuits),2026-12-02,M1,tavily_search,IFC 46576 CBL,5,IFC disclosure (A)
+Globino Meat-Processing Plant,2026-12-02,M1,search_entities,Globino meat plant (Russian),0,
+Globino Meat-Processing Plant,2026-12-02,M1,search_entities,Globino (Ukrainian),many,target EDRPOU 25167451
+Globino Meat-Processing Plant,2026-12-02,M1,find_beneficial_owners,GLOBINO_MK d4,2,2 private UBOs
+Globino Meat-Processing Plant,2026-12-02,M4,traverse_network,GLOBINO_MK pep=true d2,0,
+Ozgorkey,2026-12-02,M1,tavily_search,EBRD Project Key Ozgorkey,5,EUR50m loan to Ozgorkey Otomotiv Turizm Gida
+Ozgorkey,2026-12-02,M1,search_entities,OZGORKEY OTOMOTIV TURIZM GIDA,21,target tax 6920062226
+Ozgorkey,2026-12-02,M1,find_beneficial_owners,OZGORKEY_OTG d3,0,
+Ozgorkey,2026-12-02,M1,traverse_network,OZGORKEY_OTG d1 persons/companies,315,no previews; trade neighbours
+Ozgorkey,2026-12-02,M4,traverse_network,OZGORKEY_OTG pep=true d2,11,PEPs only via trade counterparties
+Ozgorkey,2026-12-02,M1,tavily_search,Ozgorkey family ownership,4,Erdogan branch vs Ozgorkey Holding
+Rupshi Foods,2026-12-02,M1,search_entity_facets,RUPSHI FOODS,8,trade-data nodes only
+Rupshi Foods,2026-12-02,M1,tavily_search,IFC 46329 Rupshi Foods,4,City Group subsidiary (A)
+GB Foods,2026-12-02,M1,search_entity_facets,THE GB FOODS,147,mostly trade
+GB Foods,2026-12-02,M1,search_entities,AGROLIMEN,22,Agrolimen SA; LUX/CUW affiliates
+GB Foods,2026-12-02,M1,find_downstream_entities,AGROLIMEN_SA d1,9,GB Foods SA subsidiary
+GB Foods,2026-12-02,M1,find_beneficial_owners,AGROLIMEN_SA d2,0,
+GB Foods,2026-12-02,M4,traverse_network,GBFOODS_SA pep=true d1,0,
+Datly Sherbet,2026-12-02,M1,search_entity_facets,Datly Sherbet,7,trade person-nodes only
+Datly Sherbet,2026-12-02,M1,tavily_search,EBRD Datly Sherbet,5,family holding; Taze Ay sister; TaiwanICDF
+Dff - Tolkun,2026-12-02,M1,search_entity_facets,Tolkun Turkmenistan,4,maritime/trade only
+Dff - Berk,2026-12-02,M1,search_entity_facets,Berk Turkmenistan,16,trade/maritime only
+Dlf - Salkyn Icecream,2026-12-02,M1,search_entity_facets,Salkyn,714,mostly KGZ; TKM 4
+Minsk Soft Drinks (MZBN),2026-12-02,M1,search_entities,Minsk soft drinks plant (Russian name),1,BLR reg 100262573
+Minsk Soft Drinks (MZBN),2026-12-02,M1,traverse_network,MZBN d1,0,
+Minsk Soft Drinks (MZBN),2026-12-02,M1,tavily_search,MZBN owners EBRD,5,founders paywalled
+Sosagrin-Ibs,2026-12-02,M1,search_entity_facets,Sosagrin,4,trade-data only
+Sosagrin-Ibs,2026-12-02,M1,tavily_search,IFC 40131 Sosagrin-IBS,4,family via SIFAKA (A)
+Maziwa,2026-12-02,M1,search_entity_facets,Maziwa Uganda,0,
+Maziwa,2026-12-02,M1,search_entity_facets,MAZIWA,350,no UGA/MUS bucket
+Maziwa,2026-12-02,M1,search_entities,Pearl Dairy Farms,11,UGA TIN node
+Maziwa,2026-12-02,M1,tavily_search,IFC 47227 Maziwa,4,founders + TPG Rise; FMO co-lender (A)
+Dff - Milk Euro Food,2026-12-02,M1,search_entities,MILK EURO FOOD,7,target TIN 205282091
+Dff - Milk Euro Food,2026-12-02,M1,find_beneficial_owners,MILK_EURO_FOOD d3,7,4 private + 3 companies
+Dff - Milk Euro Food,2026-12-02,M1,get_entity_profile,BRADVALE_UZ,1,former shareholder
+Dff - Milk Euro Food,2026-12-02,M1,search_entities,BRADVALE MANAGEMENT,3,Scottish LP SL010577
+Dff - Milk Euro Food,2026-12-02,M1,tavily_extract,Companies House SL010577 overview,1,
+Dff - Milk Euro Food,2026-12-02,M1,tavily_extract,Companies House SL010577 PSC + filing history,1,PSC timed out; filing history read
+Dff - Makprogres,2026-12-02,M1,search_entities,MAKPROGRES,18,target EMBS 5602092 (shared with Rsf - Sparkasse - Makprogres Wc)
+Dff - Makprogres,2026-12-02,M1,traverse_network,MAKPROGRES d1 ownership rels,3,3 private shareholders
+(batch),2026-12-02,M8,lookup_risk_factors,7 ids,7,definitions quoted in flags.csv

@@ -1,0 +1,8 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Barilla,BGR_SPA,BARILLA_INTL_BV,subsidiary_of,100,2024-12-31,A,https://www.barillagroup.com/media/filer_public/4b/4b/4b4bbdd3-5268-4c6a-96a3-eabc630e99f4/financial_report_2021_en.pdf,2026-12-02,2024 reorganisation
+Barilla,BARILLA_INTL_BV,BARILLA_HOLDING,subsidiary_of,85,2025-12-31,A,https://www.barillagroup.com/media/filer_public/58/fe/58fe4413-2963-4d4f-9966-3470bada52fa/barilla_group_annual_report_2025_en.pdf,2026-12-02,
+Barilla,BARILLA_INIZIATIVE,BARILLA_HOLDING,subsidiary_of,85,current,B,Sayari (private ref),2026-12-02,
+Barilla,BARILLA_INIZIATIVE,GAFINA_BV,shareholder,,current,B,Sayari (private ref),2026-12-02,
+Barilla,BARILLA_HOLDING,FAMILY_SAPA,subsidiary_of,100,current,B,Sayari (private ref),2026-12-02,socio unico
+Barilla,BARILLA_MEX,BGR_SPA,jv,50,2025-12-31,A,https://grupoherdez.com.mx/api/media/Estados_Financieros_Dictaminados_2_0d51468eff/Estados_Financieros_Dictaminados_2_0d51468eff.pdf,2026-12-02,"other 50% Grupo Herdez, which consolidates"
+Barilla,BARILLA_MEX,GRUPO_HERDEZ,jv,50,2025-12-31,A,https://grupoherdez.com.mx/api/media/Estados_Financieros_Dictaminados_2_0d51468eff/Estados_Financieros_Dictaminados_2_0d51468eff.pdf,2026-12-02,

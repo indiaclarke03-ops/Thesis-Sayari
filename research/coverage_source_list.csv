@@ -49,3 +49,644 @@ MEX,SAT Art. 69 Noncompliance,taxpayer_data,,,
 MEX,SAT Art. 69-B Noncompliance,regulatory_enforcement_data,,,
 MEX,Senate,"pep,_politician_&_public_servant_data",,,current
 MEX,Yucatan Property,land_&_property_data,,,
+AGO,Angola GUE Company Portal Announcements,company_data,Y,Y,formation/modification announcements since 2020
+ALB,Albania Members of Parliament,"pep,_politician_&_public_servant_data",,,current members only
+ALB,Albania National Business Center Register of Beneficial Owners,company_data,Y,N,beneficial ownership
+ALB,Albania Trade Register Bulletins,company_data,Y,Y,historical filing notices; ownership/management in linked documents
+ALB,Albania Trade Register Extracts,company_data,Y,Y,managers and shareholders
+ARG,Argentina AFIP CUIT Registry,taxpayer_data,,,active taxpayers
+ARG,Argentina Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air"
+ARG,Argentina Members of Parliament,"pep,_politician_&_public_servant_data",,,current and recent
+ARG,Argentina Members of Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+ARG,Argentina Ministry of Justice Company Registrations,company_data,Y,Y,partial ownership/directors; registrations or changes since 2017
+ARG,Argentina Official Bulletin,company_data,Y,Y,formation/modification announcements; partial ownership
+ARG,Argentina Public Registry of Terrorism,sanctions_lists,,,
+ARM,Armenia Electronic Register,company_data,Y,N,founders only; undated snapshots
+ARM,Armenia Members of the National Assembly,"pep,_politician_&_public_servant_data",,,current and historical
+ARM,Armenia Public Officials and Associates,"pep,_politician_&_public_servant_data",,,public officials and family members
+ARM,Armenia UBO Electronic Register,company_data,Y,N,beneficial owners and founders
+ARM,Armenia Voter Rolls,voter_data,,,
+AUT,Austria Auszug.at Firmenbuch (Active Entities),company_data,Y,Y,active entities only
+AUT,Austria Beneficial Ownership,company_data,Y,N,beneficial owners with stake
+AUT,Austria Imports & Exports,trade_data,,,Jan 2023 - present; sea and land
+AUT,Austria Public Officials,"pep,_politician_&_public_servant_data",,,politicians and officials (period unspecified)
+AUT,Austrian Members of Parliament,"pep,_politician_&_public_servant_data",,,current and historical
+AUT,Austrian National Bank Regulations on Terrorism Financing Restrictions,sanctions_lists,,,
+AZE,Azerbaijan A Data Pro Company Database (3rd Party Data),company_data,N,Y,managers/directors only; third-party data
+AZE,Azerbaijan National Assembly (Milli Majlis),"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BEL,Belgium Beneficial Ownership,company_data,Y,Y,UBO register
+BEL,Belgium Central Balance Sheet Office,company_data,Y,N,filings with shareholders
+BEL,Belgium Crossroads Bank for Enterprises,company_data,N,Y,directors and officers
+BEL,Belgium Flemish Parliament,"pep,_politician_&_public_servant_data",,,current members only
+BEL,Belgium FSMA Listed Companies Database,company_data,Y,N,listed cos; major shareholdings
+BEL,Belgium Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+BEL,Belgium KBO Open Data (Active Entities),company_data,N,N,active entities; basic info
+BEL,Belgium Members of the Chamber of Representatives,"pep,_politician_&_public_servant_data",,,current and recent
+BEL,Belgium Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BEL,Belgium National Financial Sanctions,sanctions_lists,,,
+BEL,Belgium Parliament of Wallonia,"pep,_politician_&_public_servant_data",,,current members only
+BIH,Bosnia and Herzegovina Corporate Registry,company_data,Y,Y,"shareholders, founders, directors, subsidiaries"
+BIH,Bosnia and Herzegovina Parliamentary Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BLR,Belarus A Data Pro SOE List (3rd Party Data),risk_intelligence_data,,,state-owned enterprise list
+BLR,Belarus Members of the Council of the Republic,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BLR,Belarus Ministry of Justice Gazette,company_data,N,Y,modification/liquidation announcements; legal reps only
+BLR,Belarus Ministry of Justice Registry,company_data,N,N,partial basic info only
+BLZ,Belize Companies & Corporate Affairs Registry,company_data,N,N,basic info only
+BLZ,Belize International Corporate Affairs Registry,company_data,N,N,IBCs; basic info only
+BLZ,Belize Members of National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BOL,Bolivia Corporate e-Gazette,company_data,N,N,basic info only
+BOL,Bolivia Imports & Exports,trade_data,,,"Jun 2024 - present; sea, land, air"
+BOL,Bolivia Members of the Chamber of Deputies,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BOL,Bolivia Members of the Chamber of Senators,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+BRA,Brazil CGU PEP List,"pep,_politician_&_public_servant_data",,,PEPs in prior five years (historic to 5y)
+BRA,Brazil CNJ Federal Judiciary National E-Journal,litigation_data,,,federal court case extracts
+BRA,Brazil Comissão de Valores Mobiliários Annual Filings,company_data,Y,N,"listed cos; shareholders, subsidiaries"
+BRA,Brazil Equifax Company Dataset - Select States (3rd Party Data),company_data,Y,N,6 states only; shareholdings
+BRA,Brazil Espirito Santo State Court of Justice E-Journal,litigation_data,,,state court
+BRA,Brazil Imports & Exports (2022),trade_data,,,Jul 2022 - present; SEA ONLY
+BRA,Brazil List of Debarred Bidders,regulatory_enforcement_data,,,procurement debarment (TCU)
+BRA,Brazil List of Individuals Disqualified from Public Service,regulatory_enforcement_data,,,
+BRA,Brazil Ministry of Labour and Employment slavery prevention list,regulatory_enforcement_data,,,forced-labour employer list
+BRA,Brazil National Register of Disreputable and Suspended Companies,regulatory_enforcement_data,,,procurement debarment (CEIS)
+BRA,Brazil Parana State Court of Justice E-Journal,litigation_data,,,state court
+BRA,Brazil Receita Federal,company_data,Y,Y,"all entities; partial ownership (QSA), IDs redacted"
+BRA,Brazil Register of Persons Disqualified from Senior Roles,regulatory_enforcement_data,,,central bank
+BRA,Brazil STJ Judicial E-Journal,litigation_data,,,superior court
+BRA,Brazil TRF 2 Federal Appeals Court E-Journal,litigation_data,,,federal appeals
+BRA,Brazil TRF 3 Federal Appeals Court E-Journal,litigation_data,,,federal appeals
+BRA,Brazil TRF 4 Federal Appeals Court E-Journal,litigation_data,,,federal appeals
+CHE,Swiss FINMA Final Rulings,regulatory_enforcement_data,,,
+CHE,Switzerland Asset Freezes of Foreign Politically Exposed Persons,sanctions_lists,,,foreign PEP asset freezes
+CHE,Switzerland Geneva Land Gazette,land_&_property_data,,,Geneva canton
+CHE,Switzerland Members of Federal Assembly,"pep,_politician_&_public_servant_data",,,current and recent
+CHE,Switzerland Official Gazette of Commerce,company_data,Y,Y,SOGC announcements; partial ownership
+CHE,Switzerland Registry of Commerce,company_data,N,Y,directors/officers
+CHE,Switzerland SECO Sanctions List,sanctions_lists,,,
+CHE,Switzerland Stock Exchange,company_data,Y,N,listed cos; significant shareholders
+CHE,Switzerland Vaud Land Registry,land_&_property_data,,,Vaud canton
+CHL,Chile Central State Collaborators Registry,government_procurement_data,,,recipients of state fund transfers; legal reps
+CHL,Chile Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air"
+CHL,Chile Members of the Chamber of Deputies,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CHL,Chile Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CHL,Chile Official Gazette,company_data,Y,Y,formation/modification announcements since 2011; partial ownership
+CHL,Chile Register of Companies,company_data,Y,Y,"shareholders, legal reps, officers"
+CHL,PEPs from Chile Interest and Asset Declarations,"pep,_politician_&_public_servant_data",,,asset and interest declarations (InfoProbidad)
+CHN,China Central Government Procurement Center Enterprise Database,government_procurement_data,,,authorised government contractors
+CHN,China Classification Society Register of Ships,maritime_data,,,vessel owners/operators
+CHN,China CNinfo Shanghai/Shenzhen Stock Exchange Database,company_data,Y,Y,listed cos; top shareholders
+CHN,China Company Directory (Aiqicha)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Dingtalk)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Feiyang Shangwu)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Gouxin)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Huangye 88) (Web Crawled Data),company_data,N,Y,legal reps only; web crawled
+CHN,China Company Directory (Lanjing Zhengxin) (Web Crawled Data),company_data,N,Y,legal reps only; web crawled
+CHN,China Company Directory (Qizhidao)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Shuidi)(Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Shunqiwang) (Web Crawled Data),company_data,Y,Y,partial; web crawled
+CHN,China Company Directory (Xin Gongshang Minglu)(Web Crawled Data),company_data,N,N,basic info only
+CHN,China Company Directory (Xinqicha)(Web Crawled Data),company_data,Y,Y,newly incorporated cos
+CHN,China Customs Penalty Database,supply_chain_screening_data,,,Shanghai/Kunming customs penalties
+CHN,China Cyberspace Administration Algorithm Filings List,intellectual_property_data,,,algorithm filings
+CHN,China Deputies of National People's Congress,"pep,_politician_&_public_servant_data",,,14th NPC deputies (current)
+CHN,China Imports & Exports (2022 - Present),trade_data,,,Jul 2022 - present; SEA ONLY
+CHN,China LHNB MOFCOM Foreign Investment Directory,company_data,Y,Y,foreign shareholders only
+CHN,China Liaoning Quarantine Bureau,company_data,N,N,Liaoning traders; basic info
+CHN,China Ministry of Finance Government Procurement Announcements,government_procurement_data,,,procurement contract announcements
+CHN,China MOFCOM CCN Database,company_data,N,N,basic info
+CHN,China MOFCOM Overseas Investment Database,company_data,N,N,overseas subsidiaries of Chinese cos
+CHN,China National Equities Exchange and Quotations Database,company_data,Y,Y,NEEQ listed cos
+CHN,China National Public Credit Information Center,company_data,N,Y,credit/penalty; legal reps
+CHN,China NECIPS,company_data,Y,Y,national enterprise credit info system
+CHN,China SAIC,company_data,Y,Y,partial collection
+CHN,China Sanctions Research,sanctions_lists,,,"counter-sanctions, UEL, export control lists"
+CHN,China Semiconductor Industry Association Members List,company_data,N,N,basic info
+CHN,China State Taxation Administration List of Supervised Professional Service Institutions,company_data,N,Y,tax service providers; legal reps
+CHN,China Trademarks & Intellectual Property System,intellectual_property_data,,,trademark owners (CNIPA)
+CHN,China Xinjiang Cotton Suppliers Database,company_data,N,N,Xinjiang cotton e-commerce listings
+CHN,China Xinjiang Department of Housing and Urban-Rural Development Company Database,company_data,N,N,Xinjiang contract parties
+CHN,China Xinjiang Development and Reform Commission Credit Information Database,company_data,N,Y,Xinjiang credit; legal reps
+CHN,China Xinjiang Exporters Database (Sino Customs) (Web Crawled Data),company_data,N,N,Xinjiang customs registrants
+CHN,China XPCC Construction Industry Supervision Platform,government_procurement_data,,,XPCC construction contractors
+CIV,Côte d'Ivoire Members of the National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CIV,Côte d'Ivoire Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CIV,Ivory Coast Abidjan Legal Announcements,company_data,N,Y,formation/modification announcements; managers
+CIV,Ivory Coast CEPICI Legal Announcements,company_data,N,Y,formation announcements; directors
+CIV,Ivory Coast Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+CMR,Cameroon Imports & Exports,trade_data,,,Jan 2024 - present; mode unspecified
+CMR,Cameroon Members of the National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CMR,Cameroon Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+COL,Colombia Chambers of Commerce,company_data,Y,Y,5 city chambers only
+COL,Colombia Imports & Exports (2001-Present),trade_data,,,2001 - present; official customs (DIAN); mode unspecified
+COL,Colombia Superintendencia de Sociedades Registry,company_data,N,Y,"directors, officers, auditors"
+COL,Colombian Joining the Dots PEPs,"pep,_politician_&_public_servant_data",,,Directorio Legislativo PEP project (period unspecified)
+COL,Colombian PEP Declarations,"pep,_politician_&_public_servant_data",,,PEP status declarations of public servants
+CRI,Costa Rica Deputies of the Legislative Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+CRI,Costa Rica Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air"
+CRI,Costa Rica Small/Medium Enterprises Registry,company_data,N,N,SMEs; basic info only
+CRI,Costa Rica Voters,voter_data,,,
+DEU,German Legislators from AbgeordnetenWatch,"pep,_politician_&_public_servant_data",,,federal and state legislators (period unspecified)
+DEU,Germany BaFin Major Holdings of Voting Rights Register,company_data,Y,N,listed cos; major holdings
+DEU,Germany Banned organizations involved in foreign-related extremism,risk_intelligence_data,,,
+DEU,Germany Beneficial Ownership,company_data,Y,N,transparency register; stake
+DEU,Germany BKA Wanted Fugitives,regulatory_enforcement_data,,,
+DEU,Germany Handelsregister Announcements,company_data,N,N,modification announcements; basic info
+DEU,Germany Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+DEU,Germany Members of the Bundesrat,"pep,_politician_&_public_servant_data",,,current members only
+DEU,Germany Members of the Bundestag,"pep,_politician_&_public_servant_data",,,current and recent
+DEU,Germany Public Procurement Portal Contract Awards,government_procurement_data,,,below-EU-threshold contract awards; added 2026-10-26
+DEU,Germany Validatis Shareholder Lists (3rd Party Data),company_data,Y,N,active GmbH/KG/UG >10 employees
+DNK,Denmark Beneficial Ownership,company_data,Y,N,stake
+DNK,Denmark Central Business Register,company_data,Y,Y,"CVR; BOs, shareholders, directors"
+DNK,Denmark Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+DNK,"Denmark, Faroe Islands and Greenland PEPs","pep,_politician_&_public_servant_data",,,official FSA PEP list (period unspecified)
+ECU,Ecuador Corporate Registry,company_data,Y,Y,"Supercias; BOs, shareholders, directors"
+ECU,Ecuador Corporate Registry (Company Extracts),company_data,N,Y,legal reps only
+ECU,Ecuador Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air"
+ECU,Ecuador SRI Taxpayer Database (Individuals),taxpayer_data,,,individuals only
+EGY,Egypt Cedar Rose Company Database (3rd Party Data),company_data,Y,Y,third-party data
+EGY,Egypt Domestic Terrorist List,regulatory_enforcement_data,,,
+EGY,Egypt Members of the House of Representatives,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+ESP,Spain Accumin Intelligence Companies Database (3rd Party Data),company_data,N,Y,directors/officers
+ESP,Spain Bank of Spain Register of Agents,company_data,N,N,payment agents
+ESP,Spain CNMV Annual Financial Reports,company_data,N,N,listed cos annual reports
+ESP,Spain CNMV Significant Holdings Register,company_data,Y,N,listed cos; significant holdings
+ESP,Spain Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+ESP,Spain Mayors and Councillors,"pep,_politician_&_public_servant_data",,,municipal officials (period unspecified)
+ESP,Spain Members of Parliament,"pep,_politician_&_public_servant_data",,,current members only
+ESP,Spain National Police Most Wanted List,regulatory_enforcement_data,,,
+ESP,Spain Official Mercantile Registry Gazette,company_data,Y,Y,BORME 2001-present (entities from 2009); partial ownership
+EST,Estonia Business Register,company_data,Y,N,"shareholders, financials"
+EST,Estonia Business Register (Beneficial Owners),company_data,Y,N,beneficial owners
+EST,Estonia Business Register (Legal Representatives),company_data,N,Y,legal reps
+EST,Estonia Commercial Register Notices,company_data,N,Y,notices since 2001; board members
+EST,Estonia Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+EST,Estonia International Sanctions Act List,sanctions_lists,,,
+EST,Estonia Members of the Riigikogu,"pep,_politician_&_public_servant_data",,,current and historical
+ETH,Ethiopia Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+ETH,Ethiopia Members of the House of Peoples' Representatives,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+FIN,Finland Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+FIN,Finland Members of Parliament,"pep,_politician_&_public_servant_data",,,current members only
+FIN,Finland PRH Trade Register Notifications,company_data,N,Y,formation/modification announcements; board/directors
+FIN,Finland Suomen Asiakastieto (3rd Party Data),company_data,N,Y,directors
+FIN,Finland YTJ Open Data,company_data,N,N,basic info
+FRA,France AMF Annual Financial Reports,company_data,N,N,listed cos annual reports
+FRA,France AMF Regulatory sanctions,regulatory_enforcement_data,,,
+FRA,France BODACC,company_data,Y,Y,announcements 2008-present; partial shareholding
+FRA,France HATVP Declarations of Interests and Assessments,"pep,_politician_&_public_servant_data",,,interest and asset declarations
+FRA,France Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+FRA,France INPI Registry of Beneficial Owners and Legal Representatives,company_data,Y,Y,active cos; BOs where reported
+FRA,France Legal Entity Real Property Database,land_&_property_data,,,property owned by legal entities
+FRA,France Ministry of Labor Blacklist,regulatory_enforcement_data,,,illegal-work convictions
+FRA,France National Asset Freeze Register,sanctions_lists,,,
+FRA,France Official Journal of Business Associations and Foundations,company_data,N,N,associations/foundations; basic info
+FRA,France Pappers Company and Beneficial Ownership Dataset (3rd Party Data),company_data,Y,Y,"officers, directors, BOs"
+FRA,France Sirene/Infogreffe Commercial Registries,company_data,Y,Y,partial shareholding
+FRA,French Mayors,"pep,_politician_&_public_servant_data",,,mayors (period unspecified)
+FRA,French National Assembly,"pep,_politician_&_public_servant_data",,,current and recent
+FRA,French Senators,"pep,_politician_&_public_servant_data",,,current and recent
+GEO,Georgia Members of Parliament,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+GEO,Georgia NAPR Business Register,company_data,Y,Y,"shareholders, directors"
+GEO,Georgia Public Official Asset Declarations,"pep,_politician_&_public_servant_data",,,asset/property declarations
+GHA,Ghana Imports,trade_data,,,"Jan 2023 - present; IMPORTS ONLY; sea, land, air"
+GHA,Ghana Members of Parliament,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+GIN,Guinea Trade Name Register (APIP),company_data,N,Y,RCCM key personnel; added 2026-11-12
+GRC,Greece General Commercial Registry,company_data,N,Y,GEMI; directors/officers
+GRC,Greece Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+GRC,Hellenic Parliament,"pep,_politician_&_public_servant_data",,,MPs since Metapolitefsi (historic)
+GTM,Guatemala Deputies of Congress of the Republic,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+GTM,Guatemala General Registry for State Acquisitions,company_data,N,N,RGAE government supplier/taxpayer registry; basic info
+HUN,Hungary Imports & Exports,trade_data,,,Jan 2023 - present; sea and land
+HUN,Hungary National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+HUN,Hungary Opten Corporate Registry (3rd Party Data),company_data,Y,Y,"BOs, shareholders, managers"
+HUN,Hungary Stock Exchange,company_data,Y,Y,BSE listed cos
+IDN,Indonesia Berita Negara Company Gazette,company_data,N,N,formation/modification announcements; basic info only
+IDN,Indonesia Imports & Exports,trade_data,,,Jan 2019 - present; mode unspecified
+IDN,Indonesia Regional Representative Council (DPD) Members,"pep,_politician_&_public_servant_data",,,upper chamber only (period unspecified)
+IDN,Indonesia Stock Exchange,company_data,Y,Y,IDX listed cos; subsidiaries
+IDN,Indonesia UBO Registry,company_data,Y,N,active cos; beneficial owners
+IDN,Indonesian List of Suspected Terrorists and Terrorist Organizations,sanctions_lists,,,
+IND,India BSE Stock Exchange,company_data,N,Y,listed issuers; directors
+IND,India Darpan Database,company_data,N,Y,NGO Darpan enrolled entities
+IND,India Greater Hyderabad Municipal Corporation Trade License Database,company_data,Y,N,Hyderabad trade licences; owners
+IND,India Imports & Exports,trade_data,,,"Jan 2023 - Feb 2026 (ENDED); sea, land, air"
+IND,India Lok and Rajya Sabha Members,"pep,_politician_&_public_servant_data",,,current and historical
+IND,India MCA Corporate Registry,company_data,N,Y,directors only
+IND,India National Stock Exchange,company_data,Y,Y,NSE listed issuers; BOs
+IND,India National Stock Exchange Debarred Entities,regulatory_enforcement_data,,,SEBI debarment
+IND,India Techsalerator Company Dataset (3rd Party Data),company_data,N,Y,active cos
+IND,India Trademarks Database,intellectual_property_data,,,trademark owners
+IND,Indian Ministry of Home Affairs Banned Organizations,sanctions_lists,,,
+IRL,Ireland Beneficial Ownership,company_data,Y,N,stake
+IRL,Ireland Companies Registration Office Database,company_data,Y,Y,"CRO; owners, directors, secretaries"
+IRL,Ireland Disqualified/Restricted Persons List,regulatory_enforcement_data,,,
+IRL,Ireland Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+IRL,Ireland Members of Parliament,"pep,_politician_&_public_servant_data",,,current and recent
+IRL,Ireland Register of Charities,company_data,N,Y,charity boards
+IRQ,Iraq Baghdad Stock Exchange,company_data,Y,Y,listed cos; current and historical shareholders
+IRQ,Iraq Cedar Rose Company Database (3rd Party Data),company_data,N,N,basic info
+IRQ,Iraq Independent High Electoral Commission Voter Registry,voter_data,,,
+IRQ,Iraq Ministry of Trade Licenses,company_data,Y,Y,founders and key personnel; excludes Kurdistan governorates
+IRQ,Iraq Securities Commission,company_data,N,Y,board members; ownership in PDFs
+IRQ,Iraq Tasjeel,company_data,Y,Y,founders and key personnel; excludes Kurdistan governorates
+IRQ,Iraq Terrorist Fund Freezing Lists,sanctions_lists,,,
+ITA,Italy Chambers of Commerce Registry,company_data,Y,Y,"directors, shareholders"
+ITA,Italy Company Registry (3rd Party Data),company_data,Y,Y,"directors, shareholders"
+ITA,Italy CONSOB Listed Company Database,company_data,Y,Y,listed cos; BOs
+ITA,Italy Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+ITA,Italy Members of the Chamber of Deputies,"pep,_politician_&_public_servant_data",,,current and recent
+ITA,Italy Members of the Senate,"pep,_politician_&_public_servant_data",,,current and recent
+JAM,Jamaica Corporate Registry,company_data,N,Y,officers only
+JOR,Jordan Companies Control Department Company Registry,company_data,Y,Y,all private cos
+JOR,Jordan Independent Election Commission Voter Registration Records (2013),voter_data,,,
+JOR,Jordan Independent Election Commission Voter Registration Records (2016),voter_data,,,
+JOR,Jordan Independent Election Commission Voter Registration Records (2017),voter_data,,,
+JOR,Jordan Ministry of Industry Trade and Supply Sole Proprietorships Records,company_data,Y,N,sole proprietors; owner
+JOR,Kingdom of Jordan National Sanctions List,sanctions_lists,,,
+KAZ,Kazakhstan A Data Pro Company Database (3rd Party Data),company_data,N,Y,directors; ownership for sole proprietors only
+KAZ,Kazakhstan DFO Registry,company_data,N,Y,financial/JSC/subsoil/SOE subset; key personnel
+KAZ,Kazakhstan GR5 Registry,company_data,Y,Y,entities with state participation; owners
+KAZ,Kazakhstan Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+KAZ,"Kazakhstan List of Registered Legal Entities, Branches and Representative Offices",company_data,N,Y,head of business only
+KAZ,Kazakhstan Members of the Mäjilis,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+KAZ,Kazakhstan Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+KEN,Kenya FRC Domestic Terrorism List,risk_intelligence_data,,,
+KEN,Kenya Gazette,legal_announcements,,,weekly gazette 2005-present; may name company related parties
+KEN,Kenya Imports,trade_data,,,Jan 2024 - present; IMPORTS ONLY
+KEN,Kenya Judges of the Superior Courts,"pep,_politician_&_public_servant_data",,,current judges
+KEN,Kenya Law,litigation_data,,,case judgments
+KEN,Kenya Members of the National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+KEN,Kenya Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+KGZ,Kyrgyz National List,risk_intelligence_data,,,FIU sanctions list
+KGZ,Kyrgyzstan Members of the Jogorku Kenesh,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+KGZ,Kyrgyzstan Ministry of Justice Registry,company_data,Y,Y,"shareholders, directors"
+KGZ,Kyrgyzstan Voter Rolls,voter_data,,,2017
+LBR,Liberia Imports & Exports,trade_data,,,Jan 2024 - present; mode unspecified; ONLY Liberia source
+LKA,Sri Lanka Imports & Exports,trade_data,,,"Jan 2023 - present; land, sea, air"
+LKA,Sri Lanka Members of Parliament,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+LVA,Latvia Enterprise Register,company_data,Y,Y,"BOs, shareholders, directors"
+LVA,Latvia Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+LVA,Latvia Joint Stock Company Shareholders Database,company_data,Y,N,JSC shareholders
+LVA,Latvia National Sanctions,sanctions_lists,,,
+LVA,Latvia's Magnitsky Law Sanctions List,sanctions_lists,,,
+LVA,Latvian Official Gazette,company_data,N,Y,formation/modification announcements; key personnel
+LVA,Latvian Saeima,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+MAR,Morocco Cedar Rose Company Database (3rd Party Data),company_data,N,N,basic info only
+MAR,Morocco Members of the House of Councillors,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+MAR,Morocco Members of the House of Representatives,"pep,_politician_&_public_servant_data",,,11th legislature 2021-2026
+MDA,Moldova Imports & Exports,trade_data,,,"Jan 2023 - May 2023 ONLY (5 months); land, sea, air"
+MDA,Moldova Parliament Members,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+MDA,Moldovan Ban List of Economic Operators,regulatory_enforcement_data,,,procurement debarment
+MDA,Moldovan Corporate Registry,company_data,Y,Y,founders (not current shareholders) and directors
+MDA,Moldovan Sanctions for Terrorism and Proliferation of WMD,risk_intelligence_data,,,
+MDA,RISE Moldova People of interest,"pep,_politician_&_public_servant_data",,,journalistic database
+MKD,North Macedonia Central Registry Announcements,company_data,N,N,basic info only
+MKD,North Macedonia Elected and Appointed Officials,"pep,_politician_&_public_servant_data",,,asset declarations of officials
+MNE,Montenegro Central Business Entities,company_data,Y,Y,"shareholders, directors"
+MNE,Montenegro declarations of interests by public officials,"pep,_politician_&_public_servant_data",,,income and asset declarations
+MNE,Montenegro Land Registry,land_&_property_data,,,land ownership
+MNE,Montenegro Members of Parliament (Skupština),"pep,_politician_&_public_servant_data",,,current convocation incl. former members of it
+MNG,Mongolia Corporate Registry,company_data,Y,Y,"shareholders, directors/managers"
+MNG,Mongolia Members of the State Great Khural,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+MOZ,Mozambique Boletim da Republica,company_data,Y,Y,formation/modification announcements; ONLY Mozambique source
+MWI,Malawi Imports & Exports,trade_data,,,Jan 2024 - present; mode unspecified; ONLY Malawi source
+NGA,Nigeria Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+NGA,Nigeria Joining the Dots PEPs and PEP Relatives,"pep,_politician_&_public_servant_data",,,PEPs and relatives (Directorio Legislativo)
+NGA,Nigeria NG-Check (3rd Party Data),company_data,Y,Y,partial ownership
+NGA,Nigeria Persons with Significant Control Register,company_data,Y,N,PSC/BO register
+NGA,Nigeria Sanctions List,sanctions_lists,,,
+NGA,Nigerian Corporate Registry,company_data,Y,Y,"CAC; directors, shareholders, PSCs"
+NIC,Nicaragua Corporate Registry,company_data,N,N,basic info only
+NIC,Nicaragua Deputies of National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+NIC,Nicaragua Imports & Exports,trade_data,,,Jan 2024 - Dec 2025 (ENDED); mode unspecified
+NLD,Netherlands AFM Annual Filings,company_data,N,N,listed issuers annual reports
+NLD,Netherlands AFM Substantial Holdings and Gross Short Positions Register,company_data,Y,N,listed cos; substantial holdings
+NLD,Netherlands Beneficial Ownership,company_data,Y,N,stake
+NLD,Netherlands Drimble Companies Database (3rd Party Data),company_data,N,N,basic info
+NLD,Netherlands Handelsregister Announcements (Partial),company_data,N,Y,"partial; officers, legal reps"
+NLD,Netherlands House of Representatives,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+NLD,Netherlands Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+NLD,Netherlands National Sanctions List for Terrorism,sanctions_lists,,,
+NLD,Netherlands Police Nationale Opsporingslijst,regulatory_enforcement_data,,,
+NLD,Netherlands Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+NPL,Nepal Company Registrar,company_data,N,N,basic info only
+NPL,Nepal Members of the Federal Parliament,"pep,_politician_&_public_servant_data",,,current and former
+PAK,Pakistan Federal Board of Revenue Active Taxpayers,taxpayer_data,,,active taxpayers
+PAK,Pakistan Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+PAK,Pakistan Imports (2011-2021),trade_data,,,2011-2021 IMPORTS ONLY; official customs (FBR IGM); historic window
+PAK,Pakistan Members of National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+PAK,Pakistan Members of the Senate,"pep,_politician_&_public_servant_data",,,current members only
+PAK,Pakistan NACTA Proscribed Persons,risk_intelligence_data,,,
+PAK,Pakistan NPO Central Registry (FBR Entities),company_data,N,Y,NPO directors
+PAK,Pakistan NPO Central Registry (SECP Entities),company_data,N,N,NPOs; basic info
+PAK,Pakistan SECP Company Registry,company_data,Y,Y,owners for some company types only
+PER,Peru El Peruano Official Gazette (2013-),legal_announcements,,,"2013-present; may include shareholders/directors, trademark filings"
+PER,Peru Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+PER,Peru Members of the Congress of the Republic,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+PER,Peru OSCE Corporate Government Contractors,company_data,Y,Y,registered government contractors (procurement-linked)
+PER,Peru SUNAT Registry,taxpayer_data,,,RUC; legal reps
+PNG,Papua New Guinea IPA Corporate Registry,company_data,N,N,basic info only
+PNG,Papua New Guinea Members of Parliament,"pep,_politician_&_public_servant_data",,,current members only
+PRT,Portugal Company Registry (3rd Party Data),company_data,Y,Y,"directors, officers, shareholders"
+PRT,Portugal Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+PRT,Portugal Members of the Assembly,"pep,_politician_&_public_servant_data",,,current and historical
+ROU,Romania FIU Public Officials,"pep,_politician_&_public_servant_data",,,FIU officials; asset/interest declarations page
+ROU,Romania Government Decision No. 1.272/2005: List of Suspected Terrorists,sanctions_lists,,,
+ROU,Romania Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+ROU,Romania Members of Chamber of Deputies,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+ROU,Romania MFP Taxpayer ID Database,taxpayer_data,,,
+ROU,Romania Monitorul Oficial,company_data,Y,Y,announcements 2001-2008 only
+ROU,Romania Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+ROU,Romania Termene.ro (3rd Party Data),company_data,Y,Y,"shareholders, directors"
+RUS,Russia A Data Pro SOE List (3rd Party Data),risk_intelligence_data,,,SOE list; directors/shareholders where available
+RUS,Russia Central Bank Financial Institution UBO Disclosures,company_data,Y,N,financial institutions; BOs
+RUS,Russia Central Bank Financial Institutions,company_data,N,N,basic info
+RUS,Russia ClearSpending (3rd Party Data),government_procurement_data,,,government contracts attached to supplier profiles; not searchable
+RUS,Russia Company Dossiers (Audit-it),company_data,Y,Y,EGRUL-derived
+RUS,Russia E-Disclosures,company_data,Y,Y,issuer related-party disclosures; partial ownership
+RUS,Russia Federal Registry of Foreign Company Representatives,company_data,N,Y,foreign branch representatives
+RUS,Russia Federal Tax Registry,company_data,Y,Y,EGRUL all entities from 2019
+RUS,Russia Federal Tax Registry (2018),company_data,Y,Y,EGRUL snapshot as of 2018
+RUS,Russia Federal Tax Service Financial Statements,company_data,N,N,financials
+RUS,Russia Federal Tourist Site Registry,land_&_property_data,,,tourist site ownership
+RUS,Russia Federation Council Members,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+RUS,Russia Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air; 2024 maritime partial"
+RUS,Russia Legal Entities with Disqualified Executives,regulatory_enforcement_data,,,
+RUS,Russia Registry of Disqualified Persons,regulatory_enforcement_data,,,
+RUS,Russia Ship Registry,maritime_data,,,
+RUS,Russia Small/Medium Enterprises Registry,company_data,N,N,basic info
+RUS,Russia State Duma Deputies,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+RUS,Russia Unified Procurement Information System (EIS) Government Contracts,government_procurement_data,,,44-FZ/94-FZ contracts; added 2026-10-08
+RWA,Rwanda Members of Parliament,"pep,_politician_&_public_servant_data",,,members (period unspecified); ONLY Rwanda source
+SEN,Senegal BCE Legal Announcements,company_data,N,Y,formation announcements; directors
+SEN,Senegal Members of the National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+SLV,El Salvador Commercial Register,company_data,N,Y,announcements; legal reps
+SLV,El Salvador Deputies of Legislative Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+SRB,Serbia Business Registers Agency (Active Entity Shareholders),company_data,Y,N,active entities; shareholders
+SRB,Serbia Central Depository of Securities,company_data,Y,N,securities issuers; top shareholders
+SRB,Serbia National Assembly Members,"pep,_politician_&_public_servant_data",,,current convocation
+SRB,Serbia UBO Registry,company_data,Y,N,active cos; BOs
+SRB,Serbian Domestic List of Designated Persons,risk_intelligence_data,,,domestic sanctions list
+SVK,Slovakia Business Register,company_data,Y,Y,"ORSR; shareholders, directors"
+SVK,Slovakia Imports & Exports,trade_data,,,Jan 2023 - present; sea and land
+SVK,Slovakia National Council Members,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+SVK,Slovakia Public Officials,"pep,_politician_&_public_servant_data",,,public officials (period unspecified)
+SVK,Slovakia UBO Register,company_data,Y,Y,"BOs, directors"
+SVN,Slovenia AJPES Corporate Registry,company_data,Y,Y,"shareholders, directors"
+SVN,Slovenia AJPES Entity List,company_data,N,N,basic info
+SVN,Slovenia Business Restrictions,"pep,_politician_&_public_servant_data",,,conflict-of-interest business restrictions on officials
+SVN,Slovenia Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+SVN,Slovenia Members of the National Assembly,"pep,_politician_&_public_servant_data",,,current members only
+SVN,Slovenia UBO Registry,company_data,Y,N,BOs
+SWE,Sweden Beneficial Ownership,company_data,Y,N,stake
+SWE,Sweden Bolagsverket,company_data,N,Y,"officers, board, partners"
+SWE,Sweden Business Register (Statistics Sweden),company_data,N,N,basic info
+SWE,Sweden FI Major Shareholders Register,company_data,Y,Y,listed cos; major shareholdings
+SWE,Sweden Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+SWE,Sweden Members of Riksdag,"pep,_politician_&_public_servant_data",,,current and recent
+SWE,Sweden State-Owned Enterprises Leadership,company_data,N,Y,"SOE board chairs, members, CEOs"
+TJK,Tajikistan A Data Pro Company Database (3rd Party Data),company_data,Y,Y,"managers, shareholders; third-party"
+TJK,Tajikistan Members of the Majlisi Milli,"pep,_politician_&_public_servant_data",,,upper chamber only
+TKM,Turkmenistan Members of the Mejlis,"pep,_politician_&_public_servant_data",,,members (period unspecified); ONLY Turkmenistan source
+TUN,Tunisia Cedar Rose Company Database (3rd Party Data),company_data,N,N,basic info only
+TUN,Tunisia Members of the Assembly of the Representatives of the People,"pep,_politician_&_public_servant_data",,,current (2022 constitution) chamber
+TUN,Tunisia National Counter-Terrorism List,risk_intelligence_data,,,
+TZA,Tanzania Business Registry,company_data,N,N,BRELA; basic info only
+TZA,Tanzania Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+TZA,Tanzania Members of the National Assembly,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+UGA,Uganda Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+UGA,Uganda Members of Parliament,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+UKR,Ukraine Financial Reports,company_data,N,Y,"directors, financials"
+UKR,Ukraine Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+UKR,Ukraine Members of Verkhovna Rada,"pep,_politician_&_public_servant_data",,,current and historical
+UKR,Ukraine Ministry of Justice Registry of Companies,company_data,Y,Y,all entities; BO/shareholder partly free text
+UKR,Ukraine Sanctions List,sanctions_lists,,,NSDC
+UKR,Ukraine SFMS List for Terrorism,sanctions_lists,,,
+UKR,Ukraine Significant Shareholders of Securities Issuers,company_data,Y,N,JSC issuers; >=5% holders
+UKR,Ukraine War and Sanctions,risk_intelligence_data,,,GUR war-sponsor list
+UKR,Ukraine YouControl Company Dataset (3rd Party Data),company_data,Y,Y,"directors, shareholders"
+URY,Uruguay Imports & Exports,trade_data,,,"Jan 2023 - present; sea, land, air"
+URY,Uruguay Official Bulletin,company_data,Y,Y,announcements; partial ownership
+URY,Uruguayan Politically Exposed Persons (PEP),"pep,_politician_&_public_servant_data",,,official SENACLAFT PEP list (period unspecified)
+UZB,Uzbekistan A Data Pro Company Database (3rd Party Data),company_data,Y,Y,"managers, directors, shareholders"
+UZB,Uzbekistan Corporate Registry,company_data,Y,Y,"founding shareholders, managers"
+UZB,Uzbekistan Imports & Exports,trade_data,,,"Jan 2022 - present; sea, land, air"
+UZB,Uzbekistan Members of the Legislative Chamber,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+UZB,Uzbekistan Members of the Senate,"pep,_politician_&_public_servant_data",,,members (period unspecified)
+VNM,Vietnam Imports & Exports,trade_data,,,"Jan 2019 - present; sea, land, air"
+VNM,Vietnam MPI e-Gazette,company_data,N,Y,formation/modification announcements; directors
+VNM,Vietnam National Assembly (Quốc hội),"pep,_politician_&_public_servant_data",,,15th legislature deputies (current)
+VNM,Vietnam National Business Registration Service,company_data,N,Y,one legal rep only
+YEM,Yemen Cedar Rose Company Database (3rd Party Data),company_data,Y,Y,third-party data
+YEM,Yemen Chamber of Commerce,company_data,Y,Y,chamber members; partial ownership
+YEM,Yemen Ministry of Industry and Trade Gazette,company_data,Y,Y,announcements incl. trademark notifications; partial ownership
+ZAF,South Africa CIPC Registry,company_data,Y,Y,"partial ownership, directors"
+ZAF,South Africa Municipal Leadership,"pep,_politician_&_public_servant_data",,,mayors and municipal managers
+ZAF,South Africa National and Provincial Legislators,"pep,_politician_&_public_servant_data",,,current members only
+ZAF,South Africa Targeted Financial Sanctions,risk_intelligence_data,,,FIC list
+ZAF,South Africa Wanted Persons,regulatory_enforcement_data,,,
+SAU,Saudi Arabia Cedar Rose Company Database (3rd Party Data),company_data,Y,Y,third-party data
+SAU,Saudi Arabia Commercial Newspaper Publications,legal_announcements,,,formation/modification announcements with shareholders; added 2026-09-14
+SAU,Saudi Arabia Commercial Register Database,company_data,N,N,basic info only
+SAU,Saudi Arabia National Terrorism List,sanctions_lists,,,
+SAU,Saudi Arabia Saudi Exchange Annual Filings,company_data,N,Y,Tadawul listed cos; board and executives
+ARE,UAE Abu Dhabi Global Market Corporate Registry,company_data,Y,Y,ADGM; current and former shareholders/directors
+ARE,UAE Abu Dhabi Securities Exchange Annual Filings,company_data,N,N,ADX annual reports
+ARE,UAE Cedar Rose Company Database (3rd Party Data),company_data,Y,Y,third-party data
+ARE,UAE Dubai Airport Free Zone (DAFZ) Licensed Businesses,company_data,N,Y,managers
+ARE,UAE Dubai Court Judgments,litigation_data,,,Dubai courts since 2010
+ARE,UAE Dubai Customs Documents,other,,,Jebel Ali Free Zone licences and bills of lading; key personnel and ownership
+ARE,UAE Dubai Free Zone Registry,company_data,N,N,contact person only
+ARE,UAE Dubai International Financial Centre (DIFC) Public Register,company_data,Y,Y,current and former shareholders/directors
+ARE,UAE Dubai Rental Disputes Center Judgments,litigation_data,,,
+ARE,UAE Real Estate Records (3rd Party Data),land_&_property_data,,,subset of UAE properties
+ARE,United Arab Emirates DFSA Prohibited/Restricted Individuals,regulatory_enforcement_data,,,
+ARE,United Arab Emirates Local Terrorist List,sanctions_lists,,,
+LUX,Luxembourg Administrative Sanctions,regulatory_enforcement_data,,,CSSF; not exhaustive
+LUX,Luxembourg Beneficial Ownership,company_data,Y,N,stake
+LUX,Luxembourg Imports & Exports,trade_data,,,Jan 2023 - present; sea and land
+LUX,Luxembourg Journal of Registry of Companies and Associations,company_data,Y,Y,RESA announcements 2016-present
+LUX,Luxembourg Journal of the Register of Commerce and Companies - Memorial C,company_data,Y,Y,Memorial C announcements 1996-2016
+LUX,Luxembourg Members of the Chamber of Deputies,"pep,_politician_&_public_servant_data",,,current and recent
+LUX,Luxembourg Municipal Mayors and Aldermen,"pep,_politician_&_public_servant_data",,,current (since 2023 communal elections)
+LUX,Luxembourg Registry of Beneficial Owners,company_data,Y,N,RBE beneficial owners
+CYP,Cyprus Department of Registrar of Companies and Official Receiver,company_data,N,Y,"directors, officers, partners"
+CYP,Cyprus House of Representatives,"pep,_politician_&_public_servant_data",,,current members only
+CYP,Cyprus Imports & Exports,trade_data,,,Feb 2023 - present; SEA ONLY
+CYP,Infocredit Cyprus Company Shareholders Database (3rd Party Data),company_data,Y,N,200k+ shareholder relationships
+GBR,DPRK Reports,risk_intelligence_data,,,DPRK sanctions evasion
+GBR,UK Bankruptcy and Insolvency Register,regulatory_enforcement_data,,,
+GBR,UK Cabinet Office Government Grants Register,government_procurement_data,,,grant awards 2013-2021
+GBR,UK Charity Commission Registry,company_data,N,Y,charity trustees
+GBR,UK Consolidated Sanctions List,sanctions_lists,,,
+GBR,UK Corporate Registry,company_data,N,Y,Companies House; directors
+GBR,UK Corporate Registry Confirmation Statements,company_data,Y,N,"shareholders, BOs"
+GBR,UK Disqualified Directors Register,regulatory_enforcement_data,,,
+GBR,UK FCA Annual Financial Reports,company_data,N,N,listed cos annual reports
+GBR,UK FCA Financial Services Register,company_data,N,N,payment firms; agents
+GBR,UK FCA Major Shareholdings Register,company_data,Y,N,listed cos; major holdings
+GBR,UK FCA Warning List,regulatory_enforcement_data,,,
+GBR,UK FCDO Sanctions List,sanctions_lists,,,
+GBR,UK Find a Tender Database,government_procurement_data,,,high-value contract awards 2021-present
+GBR,UK HM Revenue & Customs Traders Database,trade_data,,,HMRC trader list with commodity codes (no shipments)
+GBR,UK HMRC Supervised Business Register,company_data,N,N,AML-supervised businesses
+GBR,UK HMT/OFSI Investment Bans,sanctions_lists,,,
+GBR,UK House of Commons,"pep,_politician_&_public_servant_data",,,current and historical
+GBR,UK House of Lords,"pep,_politician_&_public_servant_data",,,current and historical
+GBR,UK Imports & Exports,trade_data,,,labelled Jan 2023 - present but described as Jan-Dec 2023; SEA ONLY
+GBR,UK Intellectual Property Office Trademark Journal,intellectual_property_data,,,trademark applications/owners
+GBR,UK Land Commercial and Corporate Ownership Data (CCOD),land_&_property_data,,,UK-company-owned property
+GBR,UK Land Overseas Company Ownership Data (OCOD),land_&_property_data,,,overseas-company-owned property
+GBR,UK National Crime Agency Press Releases,risk_intelligence_data,,,
+GBR,UK NCA Most Wanted,regulatory_enforcement_data,,,
+GBR,UK Persons with Significant Control,company_data,Y,N,PSC register
+GBR,UK Pomanda Shareholder Profiles (3rd Party Data),company_data,Y,N,shareholders
+GBR,UK Proscribed Terrorist Groups or Organizations,sanctions_lists,,,
+GBR,UK Register of Enforcement Actions,regulatory_enforcement_data,,,Environment Agency
+GBR,UK Sanctions Press Releases,company_data,N,N,sanctions press releases (typed company_data)
+USA,American Cotton Exporters Association (ACEA) List of Parties Reported to be in Default,regulatory_enforcement_data,,,
+USA,US Advisory on North Korean Joint Ventures,regulatory_enforcement_data,,,
+USA,US Anti-Kleptocracy and Human Rights Visa Restrictions,regulatory_enforcement_data,,,
+USA,US BIS Alleged Antiboycott Violations,regulatory_enforcement_data,,,
+USA,US BIS Export Violations,regulatory_enforcement_data,,,
+USA,US BIS Military-Intelligence End User List,sanctions_lists,,,
+USA,US CFTC Enforcement Actions,regulatory_enforcement_data,,,
+USA,US CIA World Leaders,"pep,_politician_&_public_servant_data",,,foreign cabinet members worldwide (current)
+USA,US DEA Fugitives,regulatory_enforcement_data,,,
+USA,US Department of State Foreign Terrorist Organizations,sanctions_lists,,,
+USA,US Department of State Terrorist Exclusion,sanctions_lists,,,
+USA,US Directorate of Defense Trade Controls Penalties & Oversight Agreements,regulatory_enforcement_data,,,
+USA,US FBI Most Wanted,regulatory_enforcement_data,,,
+USA,US FDA Clinical Investigator Disqualification Proceedings,regulatory_enforcement_data,,,
+USA,US Federal Reserve Enforcement Actions,regulatory_enforcement_data,,,
+USA,US FinCEN 311 and 9714 Special Measures,regulatory_enforcement_data,,,
+USA,US FinCEN Enforcement Actions,regulatory_enforcement_data,,,
+USA,US FINRA Enforcement Actions,regulatory_enforcement_data,,,
+USA,US Legislators by Plural (formerly OpenStates),"pep,_politician_&_public_servant_data",,,state legislators
+USA,US Members of the Congress,"pep,_politician_&_public_servant_data",,,current and recent
+USA,US NFA Enforcement and Regulatory Actions,regulatory_enforcement_data,,,
+USA,US OCC Enforcement Actions,regulatory_enforcement_data,,,
+USA,US OFAC Enforcement Actions,regulatory_enforcement_data,,,
+USA,US OFAC Specially Designated Nationals (SDN) List,sanctions_lists,,,
+USA,US Periodically Listing Updates to Management (PLUM) Reporting,"pep,_politician_&_public_servant_data",,,federal political appointees
+USA,US Public Alert: Unregistered Soliciting Entities (PAUSE),regulatory_enforcement_data,,,
+USA,US SEC Actions Due to Harmed Investors,regulatory_enforcement_data,,,
+USA,US Secret Service Most Wanted Fugitives,regulatory_enforcement_data,,,
+USA,US Special Legislative Exclusions,sanctions_lists,,,
+USA,US State Department Cuba Sanctions,sanctions_lists,,,
+USA,US State Department Senior Officials,"pep,_politician_&_public_servant_data",,,State Dept senior officials
+USA,US Washington DC Excluded Parties List,regulatory_enforcement_data,,,
+USA,USA Alabama Secretary of State,company_data,N,Y,state registry
+USA,USA Alaska Secretary of State Corporations Database,company_data,N,Y,state registry
+USA,USA Arizona Secretary of State,company_data,N,Y,state registry
+USA,USA Arkansas Secretary of State,company_data,N,Y,state registry
+USA,USA BIS Boycott Requester List,company_data,N,N,
+USA,USA California Secretary of State,company_data,N,Y,state registry
+USA,USA CBP Withhold Release Orders and Findings List,supply_chain_screening_data,,,
+USA,USA Chicago Business Licenses,company_data,N,Y,
+USA,USA City of Washington D.C. Real Property Tax Assessments,land_&_property_data,,,
+USA,USA Colorado Secretary of State,company_data,N,N,state registry
+USA,USA Commerce BIS Enforcement Action Press Releases,supply_chain_screening_data,,,
+USA,USA Commerce BIS Entity List - Analyst Content,supply_chain_screening_data,,,
+USA,USA Commerce BIS MEU List Entities,supply_chain_screening_data,,,
+USA,USA Connecticut Secretary of State,company_data,N,Y,state registry
+USA,USA Consolidated Screening List,supply_chain_screening_data,,,
+USA,USA CorpWatch SEC 10-K Exhibit 21 Database (3rd Party Data),company_data,N,N,SEC filings
+USA,USA Defense Logistics Agency CAGE/NCAGE Registry,company_data,N,N,
+USA,USA Delaware Secretary of State,company_data,N,N,state registry
+USA,USA Department of Labor Form 5500 Filings Database,other,,,
+USA,USA DHS Uyghur Forced Labor Prevention Act List,supply_chain_screening_data,,,
+USA,USA Environmental Protection Agency Facility Registry System,company_data,N,N,
+USA,"USA Fairfax County, VA Real Estate Assessment Records",land_&_property_data,,,
+USA,USA FATCA Foreign Financial Institution (FFI) List,company_data,N,N,
+USA,USA FCC Covered List,regulatory_enforcement_data,,,
+USA,USA FDA Debarment List (Drug Imports),regulatory_enforcement_data,,,
+USA,USA Federal Maritime Commission Ocean Transportation Intermediaries List,company_data,N,Y,
+USA,USA FinCEN MSB Registrant Database,company_data,N,N,
+USA,USA FINRA Barred Individuals,regulatory_enforcement_data,,,
+USA,USA FINRA BrokerCheck,other,,,
+USA,USA Florida Broward County Property,land_&_property_data,,,
+USA,USA Florida Corporate Registry,company_data,N,Y,state registry
+USA,USA Florida Department of Revenue,land_&_property_data,,,
+USA,USA Florida Martin County Property Database,land_&_property_data,,,
+USA,USA Florida Miami-Dade Property Records,land_&_property_data,,,
+USA,USA Florida Palm Beach County Property Database,land_&_property_data,,,
+USA,USA Florida Saint Lucie County Property Database,land_&_property_data,,,
+USA,USA FMCSA Motor Carrier Registrations,company_data,N,N,
+USA,USA Form ADV Investment Adviser Disclosures,company_data,Y,Y,
+USA,USA Georgia Secretary of State,company_data,N,Y,state registry
+USA,USA Hawaii Secretary of State,company_data,N,Y,state registry
+USA,USA HHS LEIE Database,regulatory_enforcement_data,,,
+USA,USA Idaho Secretary of State,company_data,N,N,state registry
+USA,USA Illinois Secretary of State,company_data,N,Y,state registry
+USA,USA Imports (2021 - Present),trade_data,,,2021 - present; IMPORTS ONLY; SEA ONLY; official source
+USA,USA Indiana Secretary of State,company_data,Y,Y,state registry
+USA,USA Iowa Secretary of State (Active Entities),company_data,N,N,state registry
+USA,USA IRS 990 Filings,taxpayer_data,,,
+USA,USA IRS Paid Tax Return Preparers (PTIN List),company_data,N,N,
+USA,USA Kansas Secretary of State (Active Entities),company_data,N,N,state registry
+USA,USA Kentucky Secretary of State,company_data,N,Y,state registry
+USA,USA Louisiana Secretary of State,company_data,N,Y,state registry
+USA,USA Maine Secretary of State,company_data,N,N,state registry
+USA,USA Maryland Department of Assessments & Taxation,company_data,N,N,state registry
+USA,USA Massachusetts Secretary of State,company_data,N,Y,state registry
+USA,USA Michigan Department of Licensing and Regulatory Affairs,company_data,N,Y,state registry
+USA,USA Minnesota Secretary of State,company_data,N,Y,state registry
+USA,USA Mississippi Secretary of State,company_data,N,N,state registry
+USA,USA Missouri Secretary of State,company_data,N,Y,state registry
+USA,USA Montana Secretary of State,company_data,N,Y,state registry
+USA,USA National Defense Authorization Act Section 889 Covered Entities,company_data,N,N,
+USA,USA NDAA Section 1260H List,supply_chain_screening_data,,,
+USA,USA Nebraska Secretary of State,company_data,N,Y,state registry
+USA,USA Nevada NT7 Sole Proprietorship/General Partnership Registry,company_data,N,N,
+USA,USA Nevada Secretary of State,company_data,N,Y,state registry
+USA,USA New Hampshire Department of State,company_data,N,Y,state registry
+USA,USA New Jersey Department of Treasury,company_data,N,N,state registry
+USA,USA New Mexico Secretary of State,company_data,N,Y,state registry
+USA,USA New York City Property Assessment Rolls (2007-),land_&_property_data,,,
+USA,USA New York Corporate Registry (Active Entities),company_data,N,Y,state registry
+USA,USA North Carolina Secretary of State,company_data,N,Y,state registry
+USA,USA North Dakota Secretary of State,company_data,N,N,state registry
+USA,USA OFAC Non-SDN Consolidated Sanctions List,sanctions_lists,,,
+USA,USA Ohio Secretary of State,company_data,N,Y,state registry
+USA,USA Oklahoma Secretary of State,company_data,N,Y,state registry
+USA,USA Oregon Secretary of State (Active Entities),company_data,N,Y,state registry
+USA,USA Patents and Trademark Office Trademark Applications,intellectual_property_data,,,USPTO trademark applications/owners
+USA,USA Paycheck Protection Program (PPP) Loan Recipient Database,company_data,N,N,
+USA,USA Pennsylvania Secretary of State,company_data,N,Y,state registry
+USA,USA Puerto Rico Corporate Registry,company_data,N,N,state registry
+USA,USA Rhode Island Secretary of State (Active Entities),company_data,N,Y,state registry
+USA,USA SAM Contract Opportunities Database,company_data,N,N,federal contractor registration/opportunities
+USA,USA SAM.gov Entity Exclusions Database,regulatory_enforcement_data,,,
+USA,USA SAM.gov Entity Registration Database,company_data,N,N,federal contractor registration/opportunities
+USA,USA SBA 504 and 7(a) Loan Program Database,company_data,N,N,
+USA,USA SBA Dynamic Small Business Database,government_procurement_data,,,SBA small-business procurement profiles
+USA,USA SEC 10-K Database,company_data,N,Y,SEC filings
+USA,USA SEC 13F Security Ownership Reports,other,,,
+USA,USA SEC Adviser Info,other,,,
+USA,USA SEC Beneficial Ownership Report Database,company_data,Y,N,SEC filings
+USA,USA SEC Broker-Dealer/CIK ID Numbers Dataset,company_data,N,N,SEC filings
+USA,USA SEC Central Index Key Database,company_data,N,N,SEC filings
+USA,USA SEC Financial Statements Dataset,company_data,N,N,SEC filings
+USA,USA SEC Form 20-F Exhibit 8,company_data,N,N,SEC filings
+USA,USA SEC Form 3/4,company_data,Y,N,SEC filings
+USA,USA SEC Form D Database,company_data,Y,Y,SEC filings
+USA,USA SEC Investment Advisers Dataset,company_data,N,N,SEC filings
+USA,USA SEC Investment Company Identifiers,company_data,N,N,SEC filings
+USA,USA SEC Securities Issuers,company_data,N,N,SEC filings
+USA,USA South Carolina Secretary of State,company_data,N,N,state registry
+USA,USA South Dakota Secretary of State,company_data,N,N,state registry
+USA,USA Tennessee Secretary of State,company_data,N,N,state registry
+USA,USA Texas Bexar Property Records,land_&_property_data,,,
+USA,USA Texas Secretary of State,company_data,N,Y,state registry
+USA,USA Treasury OFAC Related Press Releases,company_data,N,N,
+USA,USA Treasury OFAC Specially Designated Nationals (SDN) List,sanctions_lists,,,
+USA,USA USASpending.gov Profiles Database,government_procurement_data,,,federal contract awards 2009-present
+USA,USA Utah Department of Commerce,company_data,N,Y,state registry
+USA,USA Vermont Secretary of State,company_data,N,Y,state registry
+USA,USA Virgin Islands Corporations and Trade Names Online Registry,company_data,N,N,
+USA,USA Virginia Corporate Registry,company_data,N,Y,state registry
+USA,USA Washington Secretary of State,company_data,N,Y,state registry
+USA,"USA Washington, D.C. DLCP CorpOnline",company_data,Y,N,
+USA,USA West Virginia Secretary of State,company_data,N,Y,state registry
+USA,USA Wisconsin Department of Financial Institutions,company_data,N,N,state registry
+USA,USA Wyoming Secretary of State,company_data,N,Y,state registry

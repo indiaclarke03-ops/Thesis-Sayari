@@ -1,0 +1,6 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes,source_url,retrieved_date
+P1,EBRD-N0577,1,LU_ROU,LU_HOLD,company,99.9997,current (Romanian registry via Sayari),SWE,N,sayari_registry,,B,high,Former node 99.9976%,Sayari (no record_id exposed),2026-12-02
+P1,EBRD-N0577,2,LU_HOLD,LM_COOP,company,,current,SWE,N,sayari_registry,,B,high,Sayari: subsidiary_of / beneficial owner chain (DEU/DNK BO registers),Sayari (no record_id exposed),2026-12-02
+P1,EBRD-N0577,3,LM_COOP,farmer-members (cooperative),unknown,,2023,SWE,N,press,,B,medium,"Cooperative of about 18,000 Swedish farmers; no controlling individual",https://www.thenews.coop/swedish-agricultural-co-op-receives-funding-to-expand-operations-in-romania,2026-12-02
+P2,EBRD-N0449,1,LM_AXA,LM_VARGARDA,company,,current,SWE,N,sayari_registry,,B,medium,"Ukraine Significant Shareholders of Securities Issuers via Sayari; % not shown; a generic ""shareholders"" minority node also present",Sayari (no record_id exposed),2026-12-02
+P2,EBRD-N0449,2,LM_VARGARDA,LM_COOP,company,,current,SWE,N,sayari_registry,,B,high,has_beneficial_owner,Sayari (no record_id exposed),2026-12-02

@@ -1,0 +1,5 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group,match_confidence,evidence_grade,source_url,retrieved_date,notes
+FrieslandCampina,Olper's / Tarang / Omoré,FrieslandCampina Engro Pakistan Ltd (per company),PAK,not in Sayari,,Y,medium,B,https://dps.psx.com.pk/download/document/273458.pdf,2026-12-02,Brand ownership per FCEPL annual report / Wikipedia; trademark register not checked
+FrieslandCampina,Dutch Lady (VNM),"FrieslandCampina Vietnam Co., Ltd. (per Protrade AR)",VNM,not in Sayari,,Y,medium,B,https://www.protrade.com.vn/pdf/enannualreport2025_vi_1776669183.pdf,2026-12-02,Trademark owner not checked
+FrieslandCampina,Peak / Three Crowns,FrieslandCampina WAMCO Nigeria PLC (per company),NGA,not in Sayari,,Y,medium,B,https://www.frieslandcampina.com/news/frieslandcampina-increases-its-equity-stake-in-frieslandcampina-wamco-nigeria-plc-to-nearly-68-percent-t,2026-12-02,Trademark owner not checked
+FrieslandCampina,Friso / Frisian Flag / Alaska / Fristi / Yomost,not retrieved,,none in Sayari,,unclear,low,C,,2026-12-02,No IP data for NLD/PAK/NGA/VNM/IDN in Sayari

@@ -1,0 +1,20 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,"""Zuivelcoöperatie FrieslandCampina"" OR ""Koninklijke FrieslandCampina""",0,OR/phrase syntax returns 0 (as S005)
+2026-12-02,M1,search_entities,Koninklijke FrieslandCampina N.V.,7,"KFC_NV (KvK 11057544, LEI)"
+2026-12-02,M1,find_beneficial_owners,KFC_NV,2,via ZFC_UA to 2 private persons (registry artefacts; not used)
+2026-12-02,M3,search_entities,FrieslandCampina Engro Pakistan Limited,20,FCEPL registry/LEI node + trade node + fragments
+2026-12-02,M3,find_beneficial_owners,FCEPL,0,PAK shareholder registry not in Sayari
+2026-12-02,M3,search_entities,Engro Corporation Limited Pakistan,41,ENGRO_CORP (Acuris; regulatory_action flag)
+2026-12-02,M3,get_entity_profile,ENGRO_CORP,1,Acuris only; 2 private family board members; 1 former officer PEP-flagged
+2026-12-02,M3,search_entities,FrieslandCampina Việt Nam,6,FC_VNM enterprise code 3700229344 + branches
+2026-12-02,M3,find_beneficial_owners,FC_VNM,0,no ownership in Sayari
+2026-12-02,M2,find_downstream_entities,KFC_NV depth2,50,more available; one Dutch holding BV per country
+2026-12-02,M4,check_watchlist,KFC_NV pep depth2,8,7 PEP-flagged directors of DUTCH_LADY_MY; 1 trade-path noise
+2026-12-02,M4,get_entity_profile,PEP_1 (DUTCH_LADY_MY chair),1,board of Khazanah Nasional (state_owned) and other SOEs; no government office in record
+2026-12-02,M3,tavily_search,FCEPL pattern of shareholding,8,"PSX/AR filings: FC Pakistan Holdings BV 51%, Engro Corp 39.93%"
+2026-12-02,M3,tavily_extract,FCEPL AR2025 (PSX doc 273458),1,public sector companies: nil
+2026-12-02,M3,tavily_search,Engro Corporation pattern of shareholding,6,AR2024: State Life Insurance Corp. of Pakistan ≥5% holder
+2026-12-02,M3,tavily_extract,Engro AR2024,1,"State Life 36,638,986 of 536,626,468 shares"
+2026-12-02,M3,tavily_search,FrieslandCampina Vietnam Protrade 30%,6,Protrade AR2025
+2026-12-02,M3,tavily_extract,Protrade AR2025,1,state shareholder 60.98% of Protrade
+2026-12-02,M3,tavily_search,FrieslandCampina WAMCO Nigeria shareholders,5,AR2015: Bank of Industry sold 13.03% to FC on 2015-06-12

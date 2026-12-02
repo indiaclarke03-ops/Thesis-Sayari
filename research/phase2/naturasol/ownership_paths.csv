@@ -1,0 +1,9 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes,source_url,retrieved_date
+P-IDBI-13117-01,IDBI-13117-01,1,NATURASOL_REG,PRIVATE_PERSON_1,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Mexico Public Registries of Commerce: has_shareholder, no % given",,
+P-IDBI-13117-01,IDBI-13117-01,1,NATURASOL_REG,PRIVATE_PERSON_2,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Same registry record; 2 natural-person shareholders, no corporate or offshore layer seen",,
+P-IDBI-13882-01,IDBI-13882-01,1,NATURASOL_REG,PRIVATE_PERSON_1,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Mexico Public Registries of Commerce: has_shareholder, no % given",,
+P-IDBI-13882-01,IDBI-13882-01,1,NATURASOL_REG,PRIVATE_PERSON_2,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Same registry record; 2 natural-person shareholders, no corporate or offshore layer seen",,
+P-IDBI-14926-01,IDBI-14926-01,1,NATURASOL_REG,PRIVATE_PERSON_1,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Mexico Public Registries of Commerce: has_shareholder, no % given",,
+P-IDBI-14926-01,IDBI-14926-01,1,NATURASOL_REG,PRIVATE_PERSON_2,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Same registry record; 2 natural-person shareholders, no corporate or offshore layer seen",,
+P-IFC-48923,IFC-48923,1,NATURASOL_REG,PRIVATE_PERSON_1,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Mexico Public Registries of Commerce: has_shareholder, no % given",,
+P-IFC-48923,IFC-48923,1,NATURASOL_REG,PRIVATE_PERSON_2,person_private,,2026 (registry snapshot),MEX,N,sayari_registry,,B,high,"Same registry record; 2 natural-person shareholders, no corporate or offshore layer seen",,

@@ -1,0 +1,2 @@
+litigant_row_id,lawsuit_id,country,plaintiff_as_recorded,litigant_entity_key,litigant_ultimate_parent,funded_entity_key,path_hops,path_type(equity/franchise_label_only/none_found),path_summary,lawsuit_filed,funding_years,funding_before_lawsuit(Y/N/both),thesis_group_t1_usd_m,match_confidence,evidence_grade,notes,source_url,retrieved_date
+L5-A1,,Egypt;Saudi Arabia,none in lawsuits.json,,,ALMARAI_SA;BEYTI,,none_found,lawsuits.json has no rows for EGY or SAU and no Almarai plaintiff,,2017;2018;2019,,252.1,high,B,n_lawsuits 0 in firms.json,,2026-12-02

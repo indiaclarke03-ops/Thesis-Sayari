@@ -1,0 +1,5 @@
+group,brand,trademark_owner_name,owner_country,registry,filing_or_reg_year,owner_in_group(Y/N/unclear),match_confidence,evidence_grade,source_url,retrieved_date,notes
+Wow Nutrition Industria E Comercio,SUFRESH,WOW INDUSTRIA E COMERCIO LTDA.,BRA,IMPI MARCIA (MEX) RM200200542543 / reg 746174,2002,Y,medium,B,,2026-12-02,Owner name is an earlier form of the borrower name (Ltda.); same-entity not confirmed by CNPJ
+Wow Nutrition Industria E Comercio,SUFRESH,not retrieved,,USPTO serial 76388831; CIPO 1129871,,unclear,low,C,,2026-12-02,"IP nodes found, owner not pulled"
+Wow Nutrition Industria E Comercio,FEEL GOOD,not found in the sources searched,,,,unclear,low,C,,2026-12-02,
+Wow Nutrition Industria E Comercio,GOLD / ASSUGRIN / SOYOS / AKOKO / DOCE MENOR / TAL QUAL,not found in the sources searched,,,,unclear,low,C,https://www.oneequity.com/portfolio/wow-nutrition,2026-12-02,Brand list from One Equity Partners portfolio page

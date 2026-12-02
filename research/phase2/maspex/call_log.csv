@@ -1,0 +1,11 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M2,find_downstream_entities,MASPEX_HOLDING,29,
+2026-12-02,M2-brands,search_entity_facets,Tymbark,382 total,13 intellectual_property entities
+2026-12-02,M2-brands,search_entities,Tymbark | Kubuś | Lubella | ... (OR),100,no IP in first 100; OR query too broad
+2026-12-02,M2-brands,get_investigation_guidance,trademark owner lookup,5,not useful (shared with all groups)
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GRUPA_MASPEX (registry node),0,
+2026-12-02,M2-brands,search_entities,Tymbark,100,13 IP entities
+2026-12-02,M2-brands,get_entity_profile,TM_1936TYMBARK,1,owner GRUPA_MASPEX_IPOWNER
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GRUPA_MASPEX_IPOWNER,22,
+2026-12-02,M2-upgrade,tavily_search,Maspex Holding KRS 0000725647 GMW Partners,6,mirrors
+2026-12-02,M2-upgrade,tavily_extract,KRS API OdpisAktualny 0000725647 + 0000697071,2,official KRS extracts

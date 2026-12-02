@@ -1,0 +1,9 @@
+group,entity_key,name,country_iso3,entity_kind(manufacturing/holding/distribution/other/unknown),relation_to_group(subsidiary/jv/associate),pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+RG Brands,RGB_JSC,AO RG Brands,KAZ,holding,subsidiary,98.05 held by RGBH,2023-12-31,high,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,Group parent of operations; KASE-listed
+RG Brands,RGB_KZ_LLP,TOO RG Brands Kazakhstan,KAZ,manufacturing,subsidiary,100,2022-12-31,high,A,https://kase.kz/files/emitters/RGBK/rgbkp_2022_rus.pdf,2026-12-02,"Three plants as branches: Aksengir (+Aksengir-2, 2024), Tealand, Kosmis"
+RG Brands,RGB_HOLD_ARE,RG Brands Holding Limited,ARE,holding,subsidiary,,2021-11-16 reg,high,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,Top holding of the group per KASE AR (owner of 98.05%)
+RG Brands,AREA_PLUS,Area Plus DMCC,ARE,holding,subsidiary,,current,medium,B,Sayari (no record_id exposed),2026-12-02,"Parent of RGBH; listed as group layer, owner unknown"
+RG Brands,RGB_SOUTH,RG Brands South,UZB,distribution,subsidiary,100,2023-01-30 (sale to RGBH approved),high,A,https://kase.kz/files/emitters/RGBR/rgbrp_2023_rus.pdf,2026-12-02,
+RG Brands,RGB_KGZ,RG Brands Kyrgyzstan,KGZ,unknown,subsidiary,,current,medium,B,Sayari (no record_id exposed),2026-12-02,EBRD N0162 country
+RG Brands,RGB_SEVER,RG Brands Sever,RUS,distribution,subsidiary,100,current,high,B,Sayari (no record_id exposed),2026-12-02,Founded 2016 (KASE AR 2023 history)
+RG Brands,RGB_BV,RG Brands B.V.,NLD,unknown,subsidiary,,,low,C,Sayari (no record_id exposed),2026-12-02,Unconfirmed: name only

@@ -1,0 +1,2 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,FCEPL;FC_WAMCO;FC_VNM,,,2202;1901.10;0402,"dairy drinks, formula, milk powder",,,,unknown,Not run (budget),B,Gap,Sayari (private ref),2026-12-02

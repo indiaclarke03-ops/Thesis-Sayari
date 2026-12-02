@@ -1,0 +1,13 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,Grupo Siro,23,"GSC_SL (BORME H P 4850, LEI); unrelated PAN/GTM/VEN/ARG namesakes"
+2026-12-02,M1,find_beneficial_owners,GSC_SL,0,"Spanish registry gazette gives officers, not shareholders"
+2026-12-02,M1,get_entity_profile,GSC_SL,1,"board/apoderados (private); trademark owner (MEX IMPI, AUS, USPTO); subs 10"
+2026-12-02,M2,find_downstream_entities,GSC_SL depth2,9,"USA, ITA, ESP, MEX, PRT, GBR subs"
+2026-12-02,M1,find_beneficial_owners,GINGER_ACQ (UK),16,chain Cerealto UK <- Siro Foods SA <- GSC_SL; historic LDC/Lloyds paths (not used)
+2026-12-02,M7,search_trade_facets,shipments shipper Cerealto,2983,"Tepeji (MEX) top supplier 912; arrivals USA 1486, MEX 1325"
+2026-12-02,M8,check_watchlist,GSC_SL depth2,0,no sanctions/PEP/regulatory paths
+2026-12-02,M3,tavily_search,Siro 2023 restructuring Platinum SEPI,8,Expansión 2021: Siro asked SEPI FASEE for EUR 90-100m
+2026-12-02,M3,tavily_search,Siro SEPI granted/denied; new shareholder,8,Afendis + Davidson Kempner 75-76% from 2022-07-01; SEPI route not used; Platinum Equity (Biscuit International) lost
+2026-12-02,M10,tavily_search,Siro BEI loan in 2022 restructuring,8,bank haircuts 72-80%; Rabobank claim sold at 83% discount; EIB not mentioned
+2026-12-02,M10,tavily_extract,okdiario x2,2,SEPI would only inject half of EUR 90m; total debt EUR 395m
+2026-12-02,M10,tavily_search,Junta Castilla y León ICE Siro,6,nothing specific found

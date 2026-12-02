@@ -1,0 +1,46 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M10,tavily_extract,GJF parent pages nestle; barilla-holding,2,Nestlé summary USD 339.2m state/local (219 awards); barilla-holding slug not found
+2026-12-02,M10,tavily_extract,GJF company search barilla; frieslandcampina; parent coca-cola,3,Barilla 27 results; FC Ingredients NA 4 NY EZ awards; coca-cola parent slug not found
+2026-12-02,M10,tavily_search,Almarai major shareholders PIF 16.3% annual report 2024,8,"Almarai AR 2024: SALIC 16.3%, govt/quasi-govt 5.6%"
+2026-12-02,M10,tavily_search,Almarai SIDF loans balance 31 Dec 2024 ADF,6,"AR2025/Q1-25 FS: SIDF 612.1m, ADF 366.0m SAR outstanding end-2024"
+2026-12-02,M10,tavily_search,Nordic Investment Bank loan Lantmännen,6,NIB EUR 75m (2015) and EUR 45m (2023); 4 loans EUR 200m since 2006
+2026-12-02,M10,tavily_search,PRAN-RFL loan DEG/FMO/BII/Proparco,6,FMO 5m + Proparco 8m (Mymensingh Agro); CDC 30m; DEG BBML 15m/25m; BII REL 23m
+2026-12-02,M10,tavily_search,CMI Alimentos loan DEG/FMO/Proparco/DFC/CABEI,6,China Co-Financing Fund USD 25m 2020; Proparco USD 40m
+2026-12-02,M10,tavily_search,Müller UK Regional Growth Fund grant,6,none
+2026-12-02,M10,tavily_search,Grupo Siro subvención Junta Castilla y León,6,press: Siro received unspecified Junta aid; no amount
+2026-12-02,M10,tavily_search,Ülker/pladis/Yıldız Türk Eximbank or UKEF,6,none
+2026-12-02,M10,tavily_extract,fmo.nl PRAN news; bii.co.uk CDC-PRAN news,2,confirmed amounts; pages undated
+2026-12-02,M10,tavily_search,Proparco CMI Alimentos USD 40m,5,Proparco page
+2026-12-02,M10,tavily_search,Imlek/Danube Foods subvencija Razvojni fond,6,none
+2026-12-02,M10,tavily_search,Maspex BGK/PFR/pomoc publiczna/SSE,6,none
+2026-12-02,M10,tavily_search,Coca-Cola Icecek/CCBPL ADB/DEG/OPIC/Proparco,6,only IFC (thesis lender)
+2026-12-02,M10,tavily_search,Barilla Registro nazionale aiuti di Stato,6,none direct (used TAM instead)
+2026-12-02,M10,tavily_search,FrieslandCampina subsidie SDE++/RVO/Invest-NL,6,none direct (TAM used)
+2026-12-02,M10,tavily_search,Nestlé loan ADB/AfDB/Proparco/DEG/FMO,6,none
+2026-12-02,M10,tavily_search,Atlantic Grupa HBOR kredit,6,none (bond issues only)
+2026-12-02,M10,tavily_search,Ülker Bisküvi yatırım teşvik belgesi KAP,6,KAP FR 2023: 5 certificates; TL 158.6m tax reduction used; TL 210.3m incentives 2023
+2026-12-02,M10,tavily_search,Coca-Cola İçecek yatırım teşvik belgesi,6,"Aug 2023 certificate, TL 591m investment; govt statement"
+2026-12-02,M10,tavily_search,Kervan Gıda yatırım teşvik belgesi KAP,6,none with amount
+2026-12-02,M10,tavily_search,Alquería Bancóldex/Finagro/Findeter,6,none
+2026-12-02,M10,tavily_search,Naturasol Mielmex FIRA/NAFIN/Bancomext,6,none
+2026-12-02,M10,tavily_search,pladis/United Biscuits UK government grant,6,none (own GBP 68m investment only)
+2026-12-02,M10,tavily_search,Lantmännen Industriklivet Energimyndigheten,6,none naming Lantmännen
+2026-12-02,M10,tavily_search,Uludağ İçecek/Doğuş Çay teşvik belgesi,6,"no incentive; Doğuş IFC EUR 100m 2026 (thesis lender, post-window)"
+2026-12-02,M10,tavily_search,Alquería PAE school feeding contract,6,none
+2026-12-02,M10,tavily_search,RG Brands subsidies/Damu/Baiterek/goszakup,6,Kazinform: DBK USD 10m (2009); safedeal: 3 Samruk-Kazyna contracts
+2026-12-02,M10,tavily_search,Coca-Cola HBC Nigeria/Egypt DEG/FMO/Proparco/AFC/AfDB,6,CCHBC Egypt: EBRD USD 130m + GEF grant USD 0.75m
+2026-12-02,M10,tavily_search,Maspex SSE zezwolenie Tymbark,6,none
+2026-12-02,M10,tavily_search,Bambi/Imlek/Knjaz Miloš državna pomoć,6,Knjaz Miloš got state subsidy (post-Danube ownership); no amount
+2026-12-02,M10,tavily_search,Siro incentivos económicos regionales,6,none
+2026-12-02,M10,tavily_search,Kervan Gıda devlet teşvik faaliyet raporu,6,policy text only; no amount
+2026-12-02,M10,tavily_search,Müller Wiseman Scottish Enterprise RSA grant,6,none
+2026-12-02,M10,tavily_search,Wow Nutrition incentivo fiscal estadual,6,"none (SP ICMS tax debt R$89m, not a subsidy)"
+2026-12-02,M10,tavily_extract,Ülker KAP FR 2023 PDF (ulkerbiskuviyatirimciiliskileri.com),1,confirmed incentive figures (grade A)
+2026-12-02,M10,tavily_extract,proparco.fr CMI Alimentos news,1,published 2025-12-11
+2026-12-02,M10,curl_api,nbim.no investments init.json + 2024-12-31.json (+2025-12-31.json for check),10210,"NBIM full holdings list 31 Dec 2024; field a.e = USD, a.n = NOK, o = ownership %"
+2026-12-02,M9,curl_api,api.usaspending.gov spending_by_category/recipient x 24 name queries,0,"Nestlé, Coca-Cola, FrieslandCampina, Barilla, Almarai, Müller, Lantmännen, PepsiCo(context), Barilla America, Lantmannen Unibake, Muller Quaker, Godiva, United Biscuits, Gerber, KOF, Arca, CCHBC, Atlantic, CCSWB"
+2026-12-02,M9,curl_api,api.usaspending.gov recipient profiles + awarding agency/subagency breakdowns,0,"DeCA dominant for Nestlé USA, Dreyer's, FC, TCCC"
+2026-12-02,M10,curl,subsidytracker.goodjobsfirst.org parent pages,0,HTTP 403; switched to tavily_extract
+2026-12-02,M10,curl_form,EU State Aid TAM public search (all MS) x 22 beneficiary-name queries,0,"Barilla, FrieslandCampina, Müller (broad, capped), Molkerei Alois, Sachsenmilch, Theo Müller, Lantmännen, Siro, Cerealto, Siro Foods/Aguilar/Venta, Maspex, Atlantic (broad), Atlantic Grupa/Štark/Trade/Droga, Nestl, Coca-Cola, Coca Cola, pladis, Godiva, Ülker"
+2026-12-02,M10,curl,dadosabertos.bndes.gov.br operações não automáticas CSV (20 MB),0,"matched Pandurata, Spal, Nestlé Brasil, Vonpar; no Wow Nutrition"
+2026-12-02,M9,curl_api,api.ted.europa.eu v3 notices/search winner-name x 11 (+1 currency check),0,"Nestle 91, FrieslandCampina 16, Coca-Cola HBC 44, Lantmännen 28; Barilla, Sachsenmilch, Molkerei Alois, Maspex, Atlantic 0"

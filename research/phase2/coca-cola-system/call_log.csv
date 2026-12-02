@@ -1,0 +1,19 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M2,find_downstream_entities,CCI (main node),4,2 subsidiaries + 2 branches only
+2026-12-02,M2,find_downstream_entities,AG_ANADOLU,50,"first page; continue available, not fetched; mostly non-food"
+2026-12-02,M2,find_downstream_entities,CCI_KAP,19,"KAP subsidiary list incl. CCBPL, TKM, TJK, CCI Holland"
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),CCI (main node),0,
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),TONICORP,0,
+2026-12-02,M2-brands,search_entities,DAMLA,60,no IP entity
+2026-12-02,M2-brands,search_entities,CAPPY,40,no IP entity; wasted call
+2026-12-02,DQ-check,"traverse_network(subsidiary_of/has_shareholder, full)",CCBPL,2,subsidiary_of CCI_KAP and TCCC; no %/dates
+2026-12-02,M2-upgrade,tavily_search,CCI annual report shareholding / CCBPL 99.34,8,"CCI 2024 IAR, Anadolu Efes 2024 IAR, CCI Q1 2025 FS"
+2026-12-02,M2-upgrade,tavily_search,AG Anadolu Grubu Holding Anadolu Efes 43.05%,8,"KAP filing, AGH AR 2023/2024"
+2026-12-02,M2-upgrade,tavily_search,EBRD MCS Coca-Cola MCS Holding,6,EBRD 2015 press release; FMO 54023
+2026-12-02,M2-upgrade,tavily_search,Syed Babar Ali caretaker finance minister CCBPL,8,secondary profiles
+2026-12-02,M2-upgrade,tavily_search,Finance ministers list Babar Ali 1993,6,secondary lists
+2026-12-02,M2-upgrade,tavily_search,Babar Ali (cabinet.gov.pk etc. domains),5,Cabinet Division PDF
+2026-12-02,M2-upgrade,tavily_search,Arca Continental Tonicorp 2014,6,Arca press release; Arca 1Q15
+2026-12-02,M2-upgrade,tavily_search,BIESS Holding Tonicorp,8,BIESS 2025 report; El Telégrafo
+2026-12-02,M2-upgrade,tavily_extract,BIESS 2025 accountability report,1,USD 34.16m Tonicorp holding
+2026-12-02,M2-upgrade,tavily_extract,Supercias 2015 Tonicorp shareholders' meeting,0,failed to fetch

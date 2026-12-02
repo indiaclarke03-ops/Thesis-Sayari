@@ -1,0 +1,2 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,CEREALTO_TEPEJI,Cerealto Group LLC / Cerealto Seguin LLC and other US suppliers (product origin USA 852 rows),USA,,inputs (not broken down),2001,2026-11,1339 (rows with Tepeji as buyer),not screened,Mexico import data,C,Name-filter facet; intra-group US->MEX flows likely. Not drilled down,Sayari (private ref),2026-12-02

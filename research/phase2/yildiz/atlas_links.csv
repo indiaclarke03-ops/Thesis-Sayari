@@ -1,0 +1,109 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+yildiz,YLD_001,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_002,YILDIZ,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_003,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_004,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_005,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_006,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_007,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_008,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_009,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_010,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_011,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_012,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_013,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_014,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_015,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_016,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_017,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_018,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_019,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_020,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_021,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_022,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_023,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_024,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_025,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_026,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_027,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_028,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_029,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: BIZIM TOPTAN SATIS MAGAZALARI ANONIM SIRKETI
+yildiz,YLD_030,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_031,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_032,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_033,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_034,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_035,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_036,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_037,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_038,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_039,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_040,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_041,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_042,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_043,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_044,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_045,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_046,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_047,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_048,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_049,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_050,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_051,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_052,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_053,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_054,YILDIZ,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_055,YILDIZ,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_056,YILDIZ,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_057,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_058,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_059,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_060,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_061,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_062,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_063,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_064,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_065,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_066,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_067,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_068,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_069,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_070,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_071,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_072,YILDIZ,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: GODIVA CHOCOLATIER INC.
+yildiz,YLD_073,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_074,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BISKÜVI SANAYI A.Ş.
+yildiz,YLD_075,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ ANONİM ŞİRKETİ
+yildiz,YLD_076,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ÜLKER BİSKÜVİ SANAYİ A.Ş.
+yildiz,YLD_077,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_078,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_079,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_080,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_081,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_082,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_083,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_084,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_085,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_086,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_087,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_088,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_089,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_090,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_091,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_092,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_093,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_094,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_095,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_096,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_097,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_098,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_099,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_100,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_101,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_102,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_103,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_104,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_105,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_106,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: Yildiz Holding A.S.
+yildiz,YLD_107,YILDIZ,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: Yıldız Holding A.Ş.
+yildiz,YLD_108,YILDIZ,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: YILDIZ HOLDİNG ANONİM ŞİRKETİ

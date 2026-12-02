@@ -1,0 +1,11 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Muller Group,MAM_KG,UTM_SECS,subsidiary_of,,current,B,Sayari (private ref),2026-12-02,
+Muller Group,SACHSENMILCH_L,UTM_SECS,indirect subsidiary (via Sachsenmilch Anlagen Holding),,current,B,Sayari (private ref),2026-12-02,
+Muller Group,HOMANN,UTM_SECS,indirect subsidiary,,current,B,Sayari (private ref),2026-12-02,
+Muller Group,GRAAL,UTM_SECS,indirect subsidiary,,current,B,Sayari (private ref),2026-12-02,
+Muller Group,UTM_KGAA,MAM_KG,shareholder 89.9% (direction ambiguous),89.9,current,C,Sayari (private ref),2026-12-02,
+Muller Group,UTM_KGAA,TM_DAIRY_FIN,shareholder 10.1% (direction ambiguous),10.1,current,C,Sayari (private ref),2026-12-02,
+Muller Group,MAM_KOMPL,UTM_BEL_FIN,shareholder (GP chain),,current,B,Sayari (private ref),2026-12-02,
+Muller Group,UTM_SECS,UTM_SARL,general partner,,current,A,https://www.muellergroup.com/en/imprint,2026-12-02,
+Muller Group,IFR_CAPITAL,TMG_SECS_OLD,former shareholder 63.49%,63.49,before 2016,B,Sayari (private ref),2026-12-02,
+Muller Group,UTM_SECS,TMG_SECS_OLD,legal successor,,current,B,Sayari (private ref),2026-12-02,

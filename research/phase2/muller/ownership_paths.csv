@@ -1,0 +1,13 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes,source_url,retrieved_date
+P1,EIB-20170053,1,MAM_KG,UTM_SECS,company,,current,LUX,Y,sayari_registry(DE/BE/IE BO registers),,B,high,Sayari subsidiary_of; % not given,Sayari (private ref),2026-12-02
+P1,EIB-20170053,2,UTM_SECS,PRIVATE_PERSON_1,person_private,94,current,CHE (residence of BO),Y,sayari_bo_register,,B,high,"German BO register: ""Anteilseigentum"" 94%; founder resident in Switzerland per DE BO record. CHE flagged as residence, not as a holding layer",Sayari (private ref),2026-12-02
+P1b,EIB-20170053,1,MAM_KG,MAM_KOMPL,company,,current,DEU,N,sayari_registry,,B,high,General partner (no equity %),Sayari (private ref),2026-12-02
+P1b,EIB-20170053,2,MAM_KOMPL,UTM_BEL_FIN,company,,current,BEL,N,sayari_registry,,B,high,Belgian finance company holds the German general partner; 3 private managers recorded as its BOs,Sayari (private ref),2026-12-02
+P1,EIB-20240746,1,MAM_KG,UTM_SECS,company,,current,LUX,Y,sayari_registry(DE/BE/IE BO registers),,B,high,Sayari subsidiary_of; % not given,Sayari (private ref),2026-12-02
+P1,EIB-20240746,2,UTM_SECS,PRIVATE_PERSON_1,person_private,94,current,CHE (residence of BO),Y,sayari_bo_register,,B,high,"German BO register: ""Anteilseigentum"" 94%; founder resident in Switzerland per DE BO record. CHE flagged as residence, not as a holding layer",Sayari (private ref),2026-12-02
+P1b,EIB-20240746,1,MAM_KG,MAM_KOMPL,company,,current,DEU,N,sayari_registry,,B,high,General partner (no equity %),Sayari (private ref),2026-12-02
+P1b,EIB-20240746,2,MAM_KOMPL,UTM_BEL_FIN,company,,current,BEL,N,sayari_registry,,B,high,Belgian finance company holds the German general partner; 3 private managers recorded as its BOs,Sayari (private ref),2026-12-02
+P2,EIB-20240746,1,UTM_KGAA,MAM_KG,company,89.9,current,DEU,N,validatis_shareholder_list,,C,medium,Direction ambiguous in Sayari (also shown as KGaA holding in LLK Property). Classic 89.9/10.1 split,Sayari (private ref),2026-12-02
+P2,EIB-20240746,1,UTM_KGAA,TM_DAIRY_FIN,company,10.1,current,LUX,Y,validatis_shareholder_list,,C,medium,Luxembourg S.à r.l. holds 10.1%; direction ambiguous,Sayari (private ref),2026-12-02
+P0,,1,UTM_SECS,UTM_SARL,company,,current,LUX,Y,company_imprint+LEI,,A,high,UTM S.à r.l. (B163375) is the personally liable (general) partner of the S.e.c.s. (B163670),https://www.muellergroup.com/en/imprint,2026-12-02
+P3,,1,IFR_CAPITAL,TMG_SECS_OLD,company,63.49,before 2016-03-31,LUX,Y,sayari_infocredit_cyprus,,B,medium,Historic: predecessor LUX holding held 63.49% of a Cyprus PLC (closed 2016). Purpose of IFR Capital not established,Sayari (private ref),2026-12-02

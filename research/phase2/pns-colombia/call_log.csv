@@ -1,0 +1,18 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,"""PNS DE COLOMBIA""",1,"PNS DE COLOMBIA S.A., NIT 901095420, Cajica"
+2026-12-02,M1,get_entity_profile,PNS_COL,1,"investment holding; legal reps, auditors; 14 board nodes; no shareholders (COL registry)"
+2026-12-02,M1,search_entities,"""PRODUCTOS NATURALES DE LA SABANA""",10,Alqueria NIT 860004922 + trade-name variants
+2026-12-02,M1,get_entity_profile,ALQUERIA,1,"dairy; same 1st-alternate legal rep as PNS_COL; no shareholders; trade sent 612 / received 3,845"
+2026-12-02,M4/M8,check_watchlist,PNS_COL depth 2,0,no PEP / sanctions paths
+2026-12-02,M4,traverse_network,PNS_COL has_member_of_the_board,14,"12 distinct persons, none PEP-flagged; 4 share the founding-family surname; 2 identifiable as private-equity fund executives (secondary)"
+2026-12-02,M6,get_upstream_supply_chain,ALQUERIA depth 1,40,compact mode: machinery/packaging suppliers only; no HS detail
+2026-12-02,M6,search_trade_facets,receiver_name PRODUCTOS NATURALES DE LA SABANA,10000,polluted by unrelated Mexican shipments (S005); not used
+2026-12-02,M7,traverse_network,ALQUERIA ships_to,35,"buyers in ABW, CUW, TTO, CHL, VEN, CUB, USA, CAN; McDonald's and KFC franchisees"
+2026-12-02,M7,search_shipments,ALQUERIA -> Empresa Cubana Exportadora,10000,name filters ignored; garbage rows; not used
+2026-12-02,M2,find_downstream_entities,PNS_COL depth 2,0,no ownership edges in Colombian data
+2026-12-02,M2,traverse_network,ALQUERIA ownership relationships,2,only accountant/linked persons
+2026-12-02,M1,tavily_extract,IFC SII 28492 / 39308,2,both 404
+2026-12-02,M1/M3,tavily_search,IFC PNS Alqueria equity shareholders,8,IFC SPI 28492; CAO report; Semana; LAVCA; Preqin; Halcones y Palomas; EWS
+2026-12-02,M8,tavily_extract,CAO Conclusion Report Alqueria (Mar 2023),1,2013 complaint by neighbouring farm owners; dispute resolution; closed
+2026-12-02,M1,tavily_extract,IFC SPI 28492 and 39308,2,28492 read (100% founding family; US$15m A-loan + US$5m preferred shares); 39308 404
+2026-12-02,M9,tavily_search,Alqueria ICBF PAE SECOP contract,8,no contract record found

@@ -1,0 +1,3 @@
+flag_id,entity_key,flag_id_sayari,flag_category,flag_definition_quoted,flag_date,source,group_level(Y/N),evidence_grade,notes,source_url,retrieved_date
+F1,ULUDAG_ICECEK,basel_aml;cpi_score,country_context,Basel AML Index (0 lowest - 10 highest); TI CPI (0 highly corrupt - 100 very clean),,Sayari,Y,B,Country context only,,
+F2,ULUDAG_ICECEK,exports_ilab_child_labor (search-row level),forced_child_labour_trade,"""The entity exported a shipment with an HS code and country of origin covered by the U.S. Department of Labor List of Products Produced by Child Labor.""",,Sayari (US DOL ILAB list),N,B,"Shown on the search row, not on the full profile risk list; trade-derived flag about a shipment HS/origin, not a finding about the company",,

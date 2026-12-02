@@ -1,0 +1,7 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Lantmannen,LU_ROU,LU_HOLD,shareholder,99.9997,current,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LU_ROU,LU_SWE,shareholder,0.0003,current,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LU_HOLD,LM_COOP,subsidiary_of,,current,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LM_AXA,LM_VARGARDA,shareholder,,current,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LM_VARGARDA,LM_COOP,beneficial_owner,,current,B,Sayari (no record_id exposed),2026-12-02,
+Lantmannen,LU_RUS,LU_DNK_R,shareholder,,Sayari,C,Sayari (no record_id exposed),2026-12-02,

@@ -1,0 +1,20 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL,"CMI ALIMENTOS GLOBAL, S.L.",ESP,holding,subsidiary,,2026,high,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Borrower of IDBI-14030-01 / 14509-01; Panama branch exists
+CMI (Corporacion Multi Inversiones),CMI_HISPANIA,CORPORACION MULTI-INVERSIONES HISPANIA SL,ESP,holding,subsidiary,,2022,high,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Corporate administrator of CMI Spanish holdings
+CMI (Corporacion Multi Inversiones),IPAH,INDUSTRIA PECUARIA ANDINA HOLDING SL,ESP,holding,subsidiary,"100 (wholly owned, art. 49.1 merger)",2022,high,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Absorbed 2022; was Pronaca shareholder
+CMI (Corporacion Multi Inversiones),OPMM,OPERACIONES MOLINERAS MM HOLDING SL,ESP,holding,subsidiary,,2010,high,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2011-22-28,2026-12-02,"Constituted 13.10.2010, socio unico PF ISA; later absorbed by CMI_ALIM_GLOBAL"
+CMI (Corporacion Multi Inversiones),DIV_MOLINOS_ES,DIVISION MOLINOS MODERNOS HOLDING SL,ESP,holding,subsidiary,,,medium,B,,,H M 512247 (adjacent registry sheet to 512246)
+CMI (Corporacion Multi Inversiones),CORPORATIVO_CMI,CORPORATIVO CMI SL,ESP,holding,subsidiary,,2026,medium,A,https://www.boe.es/borme/dias/2026/08/17/pdfs/BORME-A-2026-157-28.pdf,2026-12-02,H M 512245; auditor EY
+CMI (Corporacion Multi Inversiones),IREKS_CMI,IREKS CMI SL,ESP,other,subsidiary,100 (socio unico),2026-11-23,high,A,https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-229-28,2026-12-02,Sole shareholder changed to CMI Alimentos Global SL (BORME 30 Nov 2026); name suggests venture with IREKS (bakery ingredients) - not confirmed
+CMI (Corporacion Multi Inversiones),LA_ESTANCIA,LA ESTANCIA INVESTMENT HOLDING SL,ESP,holding,subsidiary,,2022,medium,A,https://www.boe.es/diario_borme/txt.php?id=BORME-C-2022-7876,2026-12-02,Administrator of IPAH; Pronaca BO record
+CMI (Corporacion Multi Inversiones),CMI_IP,CMI IP HOLDING (S.L.; Lux RCS B191600),LUX,holding,subsidiary,,2026,high,B,https://www.boe.es/borme/dias/2026/05/06/pdfs/BORME-A-2026-85-28.pdf,2026-12-02,Trademark owner; Lux address 20 rue Eugene Ruppert / 46a av. J.F. Kennedy
+CMI (Corporacion Multi Inversiones),CMI_ALIM_GLOBAL_PAN,"CMI ALIMENTOS GLOBAL, S.L., SUCURSAL EN PANAMA",PAN,other,subsidiary,branch,,high,B,,,Branch of the Spanish borrower
+CMI (Corporacion Multi Inversiones),PRONACA,PROCESADORA NACIONAL DE ALIMENTOS C.A. PRONACA,ECU,manufacturing,jv,50,2017,high,B,https://www.revistalideres.ec/lideres/grupo-guatemala-acciones-pronaca-empresa.html,2026-12-02,50/50 with founding family; Ecuador binding FOP 2014
+CMI (Corporacion Multi Inversiones),PRONACA_ECU_HOLD,PRONACA-ECU HOLDING S.A.S.,ECU,holding,associate,,,medium,B,,,Shareholder record of Pronaca; owners not resolved
+CMI (Corporacion Multi Inversiones),MOLINOS_GTM,MOLINOS MODERNOS SA,GTM,manufacturing,subsidiary,,,high,B,,,Flour/pasta; trade node
+CMI (Corporacion Multi Inversiones),MOLINOS_HND,MOLINOS MODERNOS DE HONDURAS SA DE CV,HND,manufacturing,subsidiary,,,medium,B,,,Name + country; not profiled
+CMI (Corporacion Multi Inversiones),MOLINOS_COL,MOLINOS MODERNOS COLOMBIA S.A.S.,COL,unknown,subsidiary,,,low,C,,,Name only
+CMI (Corporacion Multi Inversiones),MOLINOS_PAN,MOLINOS MODERNOS S.A.,PAN,unknown,subsidiary,,,low,C,,,Name only; controlled_by_mass_business_registration flag
+CMI (Corporacion Multi Inversiones),FHCA_CRI,FABRICA DE HARINAS DE CENTRO AMERICA S.A.,CRI,manufacturing,subsidiary,,,medium,B,,,Search + trade link
+CMI (Corporacion Multi Inversiones),CMI_ALIM_CRI,CMI ALIMENTOS S.A.,CRI,unknown,subsidiary,,,medium,B,,,CRI importer/exporter ids
+CMI (Corporacion Multi Inversiones),CMI_ALIM_GTM,"CMI ALIMENTOS, SOCIEDAD ANONIMA",GTM,other,subsidiary,,,high,B,,,RGAE state-supplier registry entry

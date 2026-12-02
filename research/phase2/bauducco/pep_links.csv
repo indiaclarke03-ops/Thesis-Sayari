@@ -1,0 +1,2 @@
+link_id,entity_key,pep_name_if_public_office,office,office_dates,role_at_firm,role_dates,food_policy_relevant(Y/N),revolving_door(Y/N),which_first,record_id,evidence_grade,match_confidence,private_individuals_count_note,source_url,retrieved_date
+L1,PAND_ALIM;PAND_PART,,None found,,,,N,N,n/a,,B,high,"check_watchlist depth 2 returned 0; no officer flagged pep. 2 legal representatives, 19 officers, 5 family shareholders counted, not named. Brazil CGU PEP list is in Sayari coverage",,2026-12-02

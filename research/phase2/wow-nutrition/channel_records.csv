@@ -1,0 +1,3 @@
+record_id_local,group,recipient_entity,public_body,public_body_country,channel,amount,currency,amount_type,price_basis,date,source_url,retrieved_date,evidence_grade,match_confidence,notes
+C1,Wow Nutrition Industria E Comercio,BSC_EMP,IFC,USA,state_equity,25,USD,equity_investment,nominal,2016-09,https://www.bevnet.com/news/2016/ifc-announces-40-million-investment-wow-nutrition,2026-12-02,B,high,Equity part of the IFC-37070 package (thesis treats the whole as one deal; not re-added here)
+C2,Wow Nutrition Industria E Comercio,BSC_EMP,IFC,USA,dfi_other,15,USD,loan_commitment,nominal,2016-09,https://www.bevnet.com/news/2016/ifc-announces-40-million-investment-wow-nutrition,2026-12-02,B,high,5-year loan part

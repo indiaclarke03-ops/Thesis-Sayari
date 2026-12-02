@@ -1,0 +1,20 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,Barilla Holding Società per Azioni,0,
+2026-12-02,M1,search_entity_facets,Barilla Holding,19,LUX 2; IP data 2
+2026-12-02,M1,search_entities,Barilla Holding,19,"BARILLA_HOLDING (ITA), BARILLA_INTL_BV (NLD), BARILLA_LUX (LUX B39953); namesakes"
+2026-12-02,M1,get_entity_profile,BARILLA_HOLDING,1,socio unico 100% = family S.a.p.A.; 85% of Barilla Iniziative
+2026-12-02,M1,search_entities,"""Barilla G. e R. Fratelli""",77,"BGR_SPA (CF 01654010345, LEI)"
+2026-12-02,M1,find_beneficial_owners,BGR_SPA depth5,15,BIBV (NLD) shareholder; Barilla Iniziative <- Gafina BV + Barilla Holding <- family S.a.p.A. <- 7 private family members + 2 fiduciary cos
+2026-12-02,M1,traverse_network,BGR_SPA shareholder/subsidiary_of depth2,3,no % in Sayari
+2026-12-02,M5,search_entities,Barilla México S.A. de C.V.,3,BARILLA_MEX (RFC BME970701R11)
+2026-12-02,M2,get_entity_profile,BARILLA_MEX,1,"37 IMPI trademarks (Yemina, Vesta...); Herdez HQ address; 4,901 shipments received"
+2026-12-02,M1,get_entity_profile,BARILLA_LUX,1,Memorial C only; no relationships
+2026-12-02,M2,find_downstream_entities,BGR_SPA depth2,40,more available
+2026-12-02,M7,search_trade_facets,shipments shipper Barilla G e R Fratelli,10000,"name filter loose; BGR-matched supplier rows 3,756"
+2026-12-02,M4,check_watchlist,BGR_SPA pep depth2,20,1 direct linked PEP; 11 via investee boards; rest trade noise
+2026-12-02,M8,lookup_risk_factors,12 ids (shared),12,definitions used in all four groups
+2026-12-02,M8,check_watchlist,GSC_SL (logged under grupo-siro),0,(see grupo-siro)
+2026-12-02,M1,tavily_extract,EIB 20110264,1,"promoter Barilla G. e R. Fratelli SpA; RDI in ITA, FRA, SWE"
+2026-12-02,M1,tavily_search,Barilla International BV socio unico,6,Barilla AR2025/FR: BGR 100% Barilla International BV since 2024 reorg; BIBV 85% Barilla Holding
+2026-12-02,M1,tavily_extract,Barilla AR2025,1,NCI = 15% minority holders + 50% local partner in Barilla Mexico
+2026-12-02,M5,tavily_search,Grupo Herdez Barilla México 50%,6,"Herdez audited FS 2024/2025: Barilla México 50%, consolidated by Herdez; JV since 2002"

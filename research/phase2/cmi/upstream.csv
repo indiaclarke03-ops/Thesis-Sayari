@@ -1,0 +1,6 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U1,MOLINOS_GTM,Griffith Foods SA,COL;BEL,2103;2106;1901,sauces/seasonings; food preparations; mixes,2024-09-11,2026-07-28,,eu_high_risk_third; exports_eudr_shipment_cocoa; mass_address_usage,Exporter-country data (COL etc.); Guatemalan imports not in Sayari,B,,,
+U2,MOLINOS_GTM,Stern Ingredients SA de CV,MEX,3507;2106;2916;2927;3824,"enzymes, food preparations, additives",2024-02-29,2026-09-25,,none shown,Mexican export data,B,Flour-improver type inputs,,
+U3,MOLINOS_GTM,Alimentos Ligeros Centro America S.A.,CRI,1905,bakery products/biscuits,2024-09-06,2026-07-07,,none shown,,B,Possibly intra-regional,,
+U4,MOLINOS_GTM,Sinotrans Changjiang Company Limited,CHN,2102,yeasts,2024-10-29,2024-12-22,,chinese_state_owned; export_to_sanctioned; exports_ilab_child_labor; exports_ilab_forced_labor,Chinese export data,B,Logistics SOE as shipper of record; supplier-level flags only,,
+U5,MOLINOS_GTM,"wheat (1001), sugar (1701), palm oil (1511)",,1001;1701;1511,key inputs,,,0,,Guatemala import data not covered by Sayari; US export rows not surfaced,B,"Searched, not found in the sources searched",,

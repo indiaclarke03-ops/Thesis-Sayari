@@ -1,0 +1,25 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entities,"""RG Brands"" Kazakhstan",64,Sayari; main LLP + branches; output to file
+2026-12-02,M1,get_entity_profile,RGB_KZ_LLP,1,Sayari; no shareholders; KZ 3rd-party data
+2026-12-02,M1,find_beneficial_owners,RGB_KZ_LLP,0,Sayari
+2026-12-02,M1,search_entity_facets,"""RG Brands"" -Kazakhstan",46,Sayari; KAZ15 KGZ6 USA5 UZB5 RUS4
+2026-12-02,M1,search_entities,"""RG Brands"" -Kazakhstan",46,"Sayari; JSC, DIFC holding, BV, KGZ, UZB, RUS nodes"
+2026-12-02,M1,get_entity_profile,RGB_JSC,1,Sayari; no shareholders; owns RG Brands Sever 100%
+2026-12-02,M1,get_entity_profile,RGB_HOLD_ARE,1,Sayari; DIFC reg 2021-11-16; shareholder Area Plus DMCC; owns UZB 100% + KGZ
+2026-12-02,M1,find_beneficial_owners,RGB_HOLD_ARE,2,Sayari; Area Plus DMCC (2 nodes); chain ends
+2026-12-02,M1,get_entity_profile,AREA_PLUS,1,Sayari; LEI-only node; no owner
+2026-12-02,M8,get_entity_summary,RGB_JSC_ACURIS,1,Sayari; regulatory_action flag (Acuris); content not shown
+2026-12-02,M4/M8,check_watchlist,RGB_JSC,50,Sayari; all hits 3-4 hops via trade/ownership hubs; noise
+2026-12-02,M4/M8,check_watchlist,RGB_JSC (max_depth 2),0,Sayari
+2026-12-02,M4/M8,check_watchlist,RGB_KZ_LLP (max_depth 2),15,Sayari; all 2-hop trade adjacency to sanctioned RUS firms; no PEP
+2026-12-02,M7,traverse_network,RGB_KZ_LLP ships_to depth1,29,Sayari; buyers list without products
+2026-12-02,M7,search_trade_facets,shipments shipper RG Brands Kazakhstan dep KAZ,38290,"Sayari; top supplier bucket = RGB_KZ_LLP id; UZB 34,968"
+2026-12-02,M6,get_upstream_supply_chain,RGB_KZ_LLP (product filter ignored),20,"Sayari; Pepsi Cola Intl Cork, Tetra Pak, Great Giant Pineapple..."
+2026-12-02,M1,find_beneficial_owners,RGB_KGZ,1,Sayari; KGZ registry: shareholder AO RG Brands
+2026-12-02,M1,tavily_search,RG Brands shareholders [founder surname] Resmi PepsiCo,8,"Tavily; Forbes KZ, eldala, kursiv"
+2026-12-02,M1,tavily_search,RG Brands annual report shareholders RG Brands Holding Limited kase,8,Tavily; KASE AR 2023
+2026-12-02,M1,tavily_extract,KASE AR 2023 RGBR,1,Tavily; 98.05% RGBH; DIFC holding 2022; UZB sale to RGBH
+2026-12-02,M3,tavily_search,RG Brands Damu/Baiterek/Samruk,8,Tavily; Egemen DBK article
+2026-12-02,M3,tavily_extract,egemen.kz DBK article,1,Tavily
+2026-12-02,M3,tavily_search,DBK RG Brands syndicated loan 26.5bn,6,Tavily; kdb.kz project pages
+2026-12-02,M3,tavily_extract,"kdb.kz projects 13870, 14607",2,Tavily; final beneficiary named; National Fund / republican budget sources

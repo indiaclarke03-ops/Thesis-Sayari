@@ -1,0 +1,16 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
+GSC_SL,"Grupo Siro Corporativo, S.L.",ESP,borrower,,high,name+BORME H P 4850+LEI; consolidating company per Cinco Días (Registro Mercantil accounts),EIB-20130110,holding,"Venta de Baños (Palencia); trades as Cerealto Siro Foods; former names Proyectos Aradia SL, Cerealto Global SL. Borrower of EIB-20130110 assumed (project title ""Grupo Siro""), not confirmed"
+SIRO_FOODS_SA,"Siro Foods, S.A.",ESP,intermediate_holding,,medium,UK PSC chain to Cerealto UK,,holding,
+CEREALTO_IND_SPAIN,Cerealto Industrial Spain SA,ESP,subsidiary,,high,100% per Sayari (BORME),,operator,
+CEREALTO_VB1,"Cerealto VB1, S.L.",ESP,subsidiary,,medium,downstream link; Venta de Baños,,operator,Venta de Baños biscuit plant
+PASTAS_CAROLINA,Pastas de La Carolina SL,ESP,subsidiary,,high,BORME+LEI,,operator,Pasta
+CEREALTO_TEPEJI,Cerealto Tepeji S de RL de CV,MEX,subsidiary,,high,"RFC+LEI; Tepeji del Río, Hidalgo",,operator,Cereal/biscuit plant; top exporter in group trade rows
+CEREALTO_SINTRA,Cerealto Sintra Foods SA,PRT,subsidiary,,high,LEI,,operator,
+CEREALTO_UK,Cerealto UK Limited,GBR,subsidiary,,high,UK PSC,,operator,Ashton-under-Lyne; reported for sale (Cinco Días)
+GINGER_ACQ,Ginger Acquisition Company Limited,GBR,subsidiary,,high,UK co. no. 10442691,,holding,UK acquisition vehicle
+CEREALTO_SEGUIN,"Cerealto Seguin, LLC",USA,subsidiary,,high,TX file no.+LEI,,operator,
+CEREALTO_ITALIA,Cerealto Foods Italia S.r.l. in liquidazione,ITA,subsidiary,,high,VAT+LEI,,operator,In liquidation
+PASTIFICIO_MED,Pastificio Mediterranea Srl,ITA,subsidiary,,medium,downstream link,,operator,Pasta
+AFENDIS_DK,Afendis Capital Management + Davidson Kempner Capital Management LP (investment vehicle not identified),USA;GBR,ultimate_parent,,medium,named in company statements and Cinco Días (Registro Mercantil accounts),EIB-20130110,holding,~75-76% since 2022-07-01. Holding vehicle and its jurisdiction NOT found in the sources searched
+PRIVATE_PERSON_1,(private individual - founder),ESP,ultimate_parent,,high,press: founder and principal shareholder until 2022,EIB-20130110,unknown,"Counted, not named; minority (~24-25%) after 2022"
+SEPI,Sociedad Estatal de Participaciones Industriales (FASEE fund),ESP,public_body,,high,press,,unknown,"Applied to, not used"

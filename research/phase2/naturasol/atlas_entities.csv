@@ -1,0 +1,4 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Naturasol,NATURASOL_REG,"NATURASOL, S.A. DE C.V.",MEX,manufacturing,subsidiary,,2026,high,B,,,"Operating company (snacks, nuts, honey); group apex is 2 natural persons"
+Naturasol,MIELMEX,"MIELMEX, S.A. DE C.V.",MEX,manufacturing,subsidiary,,2024,medium,A,https://idbinvest.org/en/projects/naturasol-expansion,2026-12-02,Co-borrower named by IDB Invest; registry ownership not in Sayari; establishments in Tepotzotlan (MEX) and Tekax (Yucatan)
+Naturasol,NATURASOL_USA,NATURASOL USA LLC,USA,distribution,subsidiary,,2025-03-06,medium,B,,,Ownership not stated; common managers + intra-group shipments; relation inferred

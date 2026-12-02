@@ -1,4 +1,7 @@
 # M8: integrity screen (pilot)
+
+> **Phase 2 update (2 Dec 2026):** this module now covers all 22 Tier A groups (plus all 60 Tier B groups for M1, M3, M4 and M8, and all company litigants for M5). The combined data are in `research/all_*.csv` (M5: `research/m5_litigant_links_all.csv`). The ranked results are in `research/FINDINGS.md`. The pilot text below is kept for the record. Per S007, thesis figures are no longer recomputed.
+
 **Not found in the sources searched:** any current or former World Bank, EBRD or IDB debarment flag on any matched entity in the 5 groups.
 
 **Flags found (definitions quoted in each group's `flags.csv`):**

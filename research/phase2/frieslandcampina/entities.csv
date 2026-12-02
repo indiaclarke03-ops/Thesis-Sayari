@@ -1,0 +1,17 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
+ZFC_UA,Zuivelcoöperatie FrieslandCampina U.A.,NLD,ultimate_parent,,high,name+country; Sayari BO link above KFC_NV,EIB-20150801,holding,Dairy cooperative (U.A. = excluded liability) owned by member dairy farmers; no single controlling person
+KFC_NV,Koninklijke FrieslandCampina N.V.,NLD,borrower,,high,KvK 11057544+LEI; EIB project title names Royal FrieslandCampina N.V.,EIB-20150801;EIB-20210039;IFC-38150;IFC-47498,holding,Group head company (Amersfoort); also contracting party in IFC Pakistan deals per deals.json
+FC_PAK_HOLD,FrieslandCampina Pakistan Holding(s) B.V.,NLD,intermediate_holding,,high,named 51% holder in FCEPL annual reports; Sayari downstream of KFC_NV,IFC-38150;IFC-47498,holding,Dutch country-holding
+FCEPL,FrieslandCampina Engro Pakistan Limited,PAK,subsidiary,,high,LEI+PSX listing; AR2025,IFC-38150;IFC-47498,operator,Listed on PSX (FCEPL); plants Sukkur and Sahiwal; formerly Engro Foods
+ENGRO_CORP,Engro Corporation Limited,PAK,subsidiary,,high,named 39.93% holder in FCEPL AR; Engro AR2024,,holding,Minority partner (39.93%); Dawood group; wholly owned by Engro Holdings Ltd (ex-Dawood Hercules Corp) from 2025-01-01
+STATE_LIFE_PK,State Life Insurance Corporation of Pakistan,PAK,public_body,,high,named ≥5% holder in Engro AR2024,,unknown,State-owned life insurer (ownership by Government of Pakistan per public sources; not retrieved here)
+FC_VNM,"FrieslandCampina Vietnam Co., Ltd.",VNM,subsidiary,,high,enterprise code 3700229344; Protrade AR2025,,operator,Dutch Lady brand; plants Binh Duong and Ha Nam
+FC_VNM_HOLD,FrieslandCampina Vietnam Holding B.V.,NLD,intermediate_holding,,high,Sayari downstream; vnbis 70% holder,,holding,
+PROTRADE,"Binh Duong Producing and Trading Corporation (Protrade, PRT)",VNM,public_body,,high,own annual report 2025,,holding,30% JV partner in FC_VNM; 60.98% held by a state shareholder
+BDPIM,"Binh Duong Project Investment and Management Co., Ltd.",VNM,public_body,,high,"named ""State Shareholder"" in Protrade AR2025",,holding,State capital representative
+FC_NGA_HOLD,FrieslandCampina Nigeria Holding B.V.,NLD,intermediate_holding,,high,WAMCO AR2015; Sayari downstream,,holding,
+FC_WAMCO,FrieslandCampina WAMCO Nigeria PLC,NGA,subsidiary,,high,RC 11330; AR2015,,operator,"Peak, Three Crowns brands"
+BOI_NGA,Bank of Industry Limited (Nigeria),NGA,public_body,,medium,named in WAMCO AR2015,,unknown,Nigerian state development bank (state ownership not retrieved here)
+DUTCH_LADY_MY,Dutch Lady Milk Industries Berhad,MYS,subsidiary,,high,Sayari downstream of KFC_NV; Bursa-listed,,operator,Subsidiary named in thesis COI evidence (SSB-excise engagement)
+FRISIAN_FLAG_ID,PT Frisian Flag Indonesia,IDN,subsidiary,,high,Sayari downstream,,operator,Also buyer from Müller Leppersdorf plant (ships_to)
+SACHSENMILCH_L,Sachsenmilch Leppersdorf GmbH (Müller group),DEU,supplier,,high,see research/phase2/muller,,operator,EIB-financed site (EIB-20240746)

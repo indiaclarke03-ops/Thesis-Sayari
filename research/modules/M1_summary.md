@@ -1,5 +1,8 @@
 # M1: re-tracing borrowers to their real owners (pilot: 5 groups, 42 Tier 1 deals)
 
+> **Phase 2 update (2 Dec 2026):** this module now covers all 22 Tier A groups (plus all 60 Tier B groups for M1, M3, M4 and M8, and all company litigants for M5). The combined data are in `research/all_*.csv` (M5: `research/m5_litigant_links_all.csv`). The ranked results are in `research/FINDINGS.md`. The pilot text below is kept for the record. Per S007, thesis figures are no longer recomputed.
+
+
 **What was done:** each borrower was matched in Sayari (search, then profile, owners, traversal), checked against lender disclosures and company filings, and its ownership path recorded hop by hop. Files: `research/pilot/<group>/ownership_paths.csv` and `disclosure_retrace.csv`.
 **Coverage:** 40 of 42 deals were re-traced at medium or high confidence. Two Yıldız borrowers are unresolved (Ülker Gums, Ülker Biskot). One Tonicorp deal is low confidence.
 **Evidence grade:** every link is grade B (S003). No record IDs could be retrieved.

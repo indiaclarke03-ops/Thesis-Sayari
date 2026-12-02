@@ -1,0 +1,12 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+Almarai,BEYTI,IDJ_EGY,shareholder,,current,B,,2026-12-02,
+Almarai,IDJ_EGY,ALM_INV_HOLD_BHR,shareholder,100,current,B,,2026-12-02,
+Almarai,IDJ_EGY,ALMARAI_SA,shareholder (former),52,2009-2023,B,,2026-12-02,
+Almarai,IDJ_EGY,PEPSICO,shareholder (former),48,2009/2012-2023,A,https://disclosures.ifc.org/project-detail/ESRS/38323/almarai-project,2026-12-02,IFC ESRS 52:48
+Almarai,IDJ_BMU,ALMARAI_SA,shareholder (former),52,,B,,2026-12-02,
+Almarai,ALMARAI_SA,SULTAN_HOLDING,shareholder,23.7,2024-12-31,A,https://annualreport.almarai.com/assets/img/pdfs/Share%20price%20and%20shareholder%20information.pdf,2026-12-02,
+Almarai,ALMARAI_SA,SALIC,shareholder,16.3,2024-12-31,A,https://annualreport.almarai.com/assets/img/pdfs/Share%20price%20and%20shareholder%20information.pdf,2026-12-02,state
+Almarai,SALIC,PIF,shareholder,100,2021-03-25,A,https://www.pif.gov.sa/en/news-and-insights/press-releases/2021/salic,2026-12-02,
+Almarai,ALMARAI_SA,SAVOLA,shareholder (former),36.5 -> 34.52 -> 0,2017-03 -> Dec 2024,A,https://disclosures.ifc.org/project-detail/SII/38323/almarai-project,2026-12-02,Distribution to Savola shareholders Dec 2024 is B (SMM)
+Almarai,MODERN_FOOD,WESTERN_BAKERY,beneficial_owner,,,B,,2026-12-02,
+Almarai,ALM_DRINKS_ARE,ALMARAI_SA,beneficial_owner (via Almarai Emirates),,,B,,2026-12-02,

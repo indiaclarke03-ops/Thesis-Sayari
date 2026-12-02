@@ -39,3 +39,772 @@ MEX,taxpayer_data,1,,,2026-12-02,
 MEX,intellectual_property_data,1,,,2026-12-02,brand-to-owner (M2)
 MEX,land_&_property_data,2,,,2026-12-02,
 MEX,sanctions_lists,0,,,2026-12-02,
+AGO,company_data,1,Y,Y,2026-12-02,formation/modification announcements since 2020
+AGO,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+AGO,regulatory_enforcement_data,0,,,2026-12-02,
+AGO,trade_data,0,,,2026-12-02,
+AGO,taxpayer_data,0,,,2026-12-02,
+AGO,intellectual_property_data,0,,,2026-12-02,
+AGO,land_&_property_data,0,,,2026-12-02,
+AGO,sanctions_lists,0,,,2026-12-02,
+ALB,company_data,3,Y,Y,2026-12-02,beneficial ownership; historical filing notices; ownership/management in linked documents; managers and shareholders
+ALB,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current members only
+ALB,regulatory_enforcement_data,0,,,2026-12-02,
+ALB,trade_data,0,,,2026-12-02,
+ALB,taxpayer_data,0,,,2026-12-02,
+ALB,intellectual_property_data,0,,,2026-12-02,
+ALB,land_&_property_data,0,,,2026-12-02,
+ALB,sanctions_lists,0,,,2026-12-02,
+ARG,company_data,2,Y,Y,2026-12-02,partial ownership/directors; registrations or changes since 2017; formation/modification announcements; partial ownership
+ARG,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current and recent; members (period unspecified)
+ARG,regulatory_enforcement_data,0,,,2026-12-02,
+ARG,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air"
+ARG,taxpayer_data,1,,,2026-12-02,active taxpayers
+ARG,intellectual_property_data,0,,,2026-12-02,
+ARG,land_&_property_data,0,,,2026-12-02,
+ARG,sanctions_lists,1,,,2026-12-02,
+ARM,company_data,2,Y,N,2026-12-02,founders only; undated snapshots; beneficial owners and founders
+ARM,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current and historical; public officials and family members
+ARM,regulatory_enforcement_data,0,,,2026-12-02,
+ARM,trade_data,0,,,2026-12-02,
+ARM,taxpayer_data,0,,,2026-12-02,
+ARM,intellectual_property_data,0,,,2026-12-02,
+ARM,land_&_property_data,0,,,2026-12-02,
+ARM,sanctions_lists,0,,,2026-12-02,
+AUT,company_data,2,Y,Y,2026-12-02,active entities only; beneficial owners with stake
+AUT,"pep,_politician_&_public_servant_data",2,,,2026-12-02,politicians and officials (period unspecified); current and historical
+AUT,regulatory_enforcement_data,0,,,2026-12-02,
+AUT,trade_data,1,,,2026-12-02,Jan 2023 - present; sea and land
+AUT,taxpayer_data,0,,,2026-12-02,
+AUT,intellectual_property_data,0,,,2026-12-02,
+AUT,land_&_property_data,0,,,2026-12-02,
+AUT,sanctions_lists,1,,,2026-12-02,
+AZE,company_data,1,N,Y,2026-12-02,managers/directors only; third-party data
+AZE,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+AZE,regulatory_enforcement_data,0,,,2026-12-02,
+AZE,trade_data,0,,,2026-12-02,
+AZE,taxpayer_data,0,,,2026-12-02,
+AZE,intellectual_property_data,0,,,2026-12-02,
+AZE,land_&_property_data,0,,,2026-12-02,
+AZE,sanctions_lists,0,,,2026-12-02,
+BEL,company_data,5,Y,Y,2026-12-02,UBO register; filings with shareholders; directors and officers; listed cos; major shareholdings; active entities; basic info
+BEL,"pep,_politician_&_public_servant_data",4,,,2026-12-02,current members only; current and recent; members (period unspecified)
+BEL,regulatory_enforcement_data,0,,,2026-12-02,
+BEL,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+BEL,taxpayer_data,0,,,2026-12-02,
+BEL,intellectual_property_data,0,,,2026-12-02,
+BEL,land_&_property_data,0,,,2026-12-02,
+BEL,sanctions_lists,1,,,2026-12-02,
+BIH,company_data,1,Y,Y,2026-12-02,"shareholders, founders, directors, subsidiaries"
+BIH,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+BIH,regulatory_enforcement_data,0,,,2026-12-02,
+BIH,trade_data,0,,,2026-12-02,
+BIH,taxpayer_data,0,,,2026-12-02,
+BIH,intellectual_property_data,0,,,2026-12-02,
+BIH,land_&_property_data,0,,,2026-12-02,
+BIH,sanctions_lists,0,,,2026-12-02,
+BLR,company_data,2,N,Y,2026-12-02,modification/liquidation announcements; legal reps only; partial basic info only
+BLR,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+BLR,regulatory_enforcement_data,0,,,2026-12-02,
+BLR,trade_data,0,,,2026-12-02,
+BLR,taxpayer_data,0,,,2026-12-02,
+BLR,intellectual_property_data,0,,,2026-12-02,
+BLR,land_&_property_data,0,,,2026-12-02,
+BLR,sanctions_lists,0,,,2026-12-02,
+BLZ,company_data,2,N,N,2026-12-02,basic info only; IBCs; basic info only
+BLZ,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+BLZ,regulatory_enforcement_data,0,,,2026-12-02,
+BLZ,trade_data,0,,,2026-12-02,
+BLZ,taxpayer_data,0,,,2026-12-02,
+BLZ,intellectual_property_data,0,,,2026-12-02,
+BLZ,land_&_property_data,0,,,2026-12-02,
+BLZ,sanctions_lists,0,,,2026-12-02,
+BOL,company_data,1,N,N,2026-12-02,basic info only
+BOL,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+BOL,regulatory_enforcement_data,0,,,2026-12-02,
+BOL,trade_data,1,,,2026-12-02,"Jun 2024 - present; sea, land, air"
+BOL,taxpayer_data,0,,,2026-12-02,
+BOL,intellectual_property_data,0,,,2026-12-02,
+BOL,land_&_property_data,0,,,2026-12-02,
+BOL,sanctions_lists,0,,,2026-12-02,
+BRA,company_data,3,Y,Y,2026-12-02,"listed cos; shareholders, subsidiaries; 6 states only; shareholdings; all entities; partial ownership (QSA), IDs redacted"
+BRA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,PEPs in prior five years (historic to 5y)
+BRA,regulatory_enforcement_data,5,,,2026-12-02,procurement debarment (TCU); forced-labour employer list; procurement debarment (CEIS); central bank
+BRA,trade_data,1,,,2026-12-02,Jul 2022 - present; SEA ONLY
+BRA,taxpayer_data,0,,,2026-12-02,
+BRA,intellectual_property_data,0,,,2026-12-02,
+BRA,land_&_property_data,0,,,2026-12-02,
+BRA,sanctions_lists,0,,,2026-12-02,
+BRA,litigation_data,7,,,2026-12-02,federal court case extracts; state court; superior court; federal appeals
+CHE,company_data,3,Y,Y,2026-12-02,SOGC announcements; partial ownership; directors/officers; listed cos; significant shareholders
+CHE,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and recent
+CHE,regulatory_enforcement_data,1,,,2026-12-02,
+CHE,trade_data,0,,,2026-12-02,
+CHE,taxpayer_data,0,,,2026-12-02,
+CHE,intellectual_property_data,0,,,2026-12-02,
+CHE,land_&_property_data,2,,,2026-12-02,Geneva canton; Vaud canton
+CHE,sanctions_lists,2,,,2026-12-02,foreign PEP asset freezes
+CHL,company_data,2,Y,Y,2026-12-02,"formation/modification announcements since 2011; partial ownership; shareholders, legal reps, officers"
+CHL,"pep,_politician_&_public_servant_data",3,,,2026-12-02,members (period unspecified); asset and interest declarations (InfoProbidad)
+CHL,regulatory_enforcement_data,0,,,2026-12-02,
+CHL,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air"
+CHL,taxpayer_data,0,,,2026-12-02,
+CHL,intellectual_property_data,0,,,2026-12-02,
+CHL,land_&_property_data,0,,,2026-12-02,
+CHL,sanctions_lists,0,,,2026-12-02,
+CHL,government_procurement_data,1,,,2026-12-02,recipients of state fund transfers; legal reps
+CHN,company_data,26,Y,Y,2026-12-02,listed cos; top shareholders; partial; web crawled; legal reps only; web crawled; basic info only; newly incorporated cos; foreign shareholders only; Liaoning traders; basic info; basic info; overseas subsidiaries of Chinese cos; NEEQ listed cos; credit/penalty; legal reps; ...
+CHN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,14th NPC deputies (current)
+CHN,regulatory_enforcement_data,0,,,2026-12-02,
+CHN,trade_data,1,,,2026-12-02,Jul 2022 - present; SEA ONLY
+CHN,taxpayer_data,0,,,2026-12-02,
+CHN,intellectual_property_data,2,,,2026-12-02,algorithm filings; trademark owners (CNIPA)
+CHN,land_&_property_data,0,,,2026-12-02,
+CHN,sanctions_lists,1,,,2026-12-02,"counter-sanctions, UEL, export control lists"
+CHN,government_procurement_data,3,,,2026-12-02,authorised government contractors; procurement contract announcements; XPCC construction contractors
+CIV,company_data,2,N,Y,2026-12-02,formation/modification announcements; managers; formation announcements; directors
+CIV,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+CIV,regulatory_enforcement_data,0,,,2026-12-02,
+CIV,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+CIV,taxpayer_data,0,,,2026-12-02,
+CIV,intellectual_property_data,0,,,2026-12-02,
+CIV,land_&_property_data,0,,,2026-12-02,
+CIV,sanctions_lists,0,,,2026-12-02,
+CMR,company_data,0,N,N,2026-12-02,
+CMR,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+CMR,regulatory_enforcement_data,0,,,2026-12-02,
+CMR,trade_data,1,,,2026-12-02,Jan 2024 - present; mode unspecified
+CMR,taxpayer_data,0,,,2026-12-02,
+CMR,intellectual_property_data,0,,,2026-12-02,
+CMR,land_&_property_data,0,,,2026-12-02,
+CMR,sanctions_lists,0,,,2026-12-02,
+COL,company_data,2,Y,Y,2026-12-02,"5 city chambers only; directors, officers, auditors"
+COL,"pep,_politician_&_public_servant_data",2,,,2026-12-02,Directorio Legislativo PEP project (period unspecified); PEP status declarations of public servants
+COL,regulatory_enforcement_data,0,,,2026-12-02,
+COL,trade_data,1,,,2026-12-02,2001 - present; official customs (DIAN); mode unspecified
+COL,taxpayer_data,0,,,2026-12-02,
+COL,intellectual_property_data,0,,,2026-12-02,
+COL,land_&_property_data,0,,,2026-12-02,
+COL,sanctions_lists,0,,,2026-12-02,
+CRI,company_data,1,N,N,2026-12-02,SMEs; basic info only
+CRI,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+CRI,regulatory_enforcement_data,0,,,2026-12-02,
+CRI,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air"
+CRI,taxpayer_data,0,,,2026-12-02,
+CRI,intellectual_property_data,0,,,2026-12-02,
+CRI,land_&_property_data,0,,,2026-12-02,
+CRI,sanctions_lists,0,,,2026-12-02,
+DEU,company_data,4,Y,N,2026-12-02,listed cos; major holdings; transparency register; stake; modification announcements; basic info; active GmbH/KG/UG >10 employees
+DEU,"pep,_politician_&_public_servant_data",3,,,2026-12-02,federal and state legislators (period unspecified); current members only; current and recent
+DEU,regulatory_enforcement_data,1,,,2026-12-02,
+DEU,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+DEU,taxpayer_data,0,,,2026-12-02,
+DEU,intellectual_property_data,0,,,2026-12-02,
+DEU,land_&_property_data,0,,,2026-12-02,
+DEU,sanctions_lists,0,,,2026-12-02,
+DEU,government_procurement_data,1,,,2026-12-02,below-EU-threshold contract awards; added 2026-10-26
+DNK,company_data,2,Y,Y,2026-12-02,"stake; CVR; BOs, shareholders, directors"
+DNK,"pep,_politician_&_public_servant_data",1,,,2026-12-02,official FSA PEP list (period unspecified)
+DNK,regulatory_enforcement_data,0,,,2026-12-02,
+DNK,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+DNK,taxpayer_data,0,,,2026-12-02,
+DNK,intellectual_property_data,0,,,2026-12-02,
+DNK,land_&_property_data,0,,,2026-12-02,
+DNK,sanctions_lists,0,,,2026-12-02,
+ECU,company_data,2,Y,Y,2026-12-02,"Supercias; BOs, shareholders, directors; legal reps only"
+ECU,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+ECU,regulatory_enforcement_data,0,,,2026-12-02,
+ECU,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air"
+ECU,taxpayer_data,1,,,2026-12-02,individuals only
+ECU,intellectual_property_data,0,,,2026-12-02,
+ECU,land_&_property_data,0,,,2026-12-02,
+ECU,sanctions_lists,0,,,2026-12-02,
+EGY,company_data,1,Y,Y,2026-12-02,third-party data
+EGY,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+EGY,regulatory_enforcement_data,1,,,2026-12-02,
+EGY,trade_data,0,,,2026-12-02,
+EGY,taxpayer_data,0,,,2026-12-02,
+EGY,intellectual_property_data,0,,,2026-12-02,
+EGY,land_&_property_data,0,,,2026-12-02,
+EGY,sanctions_lists,0,,,2026-12-02,
+ESP,company_data,5,Y,Y,2026-12-02,directors/officers; payment agents; listed cos annual reports; listed cos; significant holdings; BORME 2001-present (entities from 2009); partial ownership
+ESP,"pep,_politician_&_public_servant_data",2,,,2026-12-02,municipal officials (period unspecified); current members only
+ESP,regulatory_enforcement_data,1,,,2026-12-02,
+ESP,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+ESP,taxpayer_data,0,,,2026-12-02,
+ESP,intellectual_property_data,0,,,2026-12-02,
+ESP,land_&_property_data,0,,,2026-12-02,
+ESP,sanctions_lists,0,,,2026-12-02,
+EST,company_data,4,Y,Y,2026-12-02,"shareholders, financials; beneficial owners; legal reps; notices since 2001; board members"
+EST,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and historical
+EST,regulatory_enforcement_data,0,,,2026-12-02,
+EST,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+EST,taxpayer_data,0,,,2026-12-02,
+EST,intellectual_property_data,0,,,2026-12-02,
+EST,land_&_property_data,0,,,2026-12-02,
+EST,sanctions_lists,1,,,2026-12-02,
+ETH,company_data,0,N,N,2026-12-02,
+ETH,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+ETH,regulatory_enforcement_data,0,,,2026-12-02,
+ETH,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+ETH,taxpayer_data,0,,,2026-12-02,
+ETH,intellectual_property_data,0,,,2026-12-02,
+ETH,land_&_property_data,0,,,2026-12-02,
+ETH,sanctions_lists,0,,,2026-12-02,
+FIN,company_data,3,N,Y,2026-12-02,formation/modification announcements; board/directors; directors; basic info
+FIN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current members only
+FIN,regulatory_enforcement_data,0,,,2026-12-02,
+FIN,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+FIN,taxpayer_data,0,,,2026-12-02,
+FIN,intellectual_property_data,0,,,2026-12-02,
+FIN,land_&_property_data,0,,,2026-12-02,
+FIN,sanctions_lists,0,,,2026-12-02,
+FRA,company_data,6,Y,Y,2026-12-02,"listed cos annual reports; announcements 2008-present; partial shareholding; active cos; BOs where reported; associations/foundations; basic info; officers, directors, BOs; partial shareholding"
+FRA,"pep,_politician_&_public_servant_data",4,,,2026-12-02,interest and asset declarations; mayors (period unspecified); current and recent
+FRA,regulatory_enforcement_data,2,,,2026-12-02,illegal-work convictions
+FRA,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+FRA,taxpayer_data,0,,,2026-12-02,
+FRA,intellectual_property_data,0,,,2026-12-02,
+FRA,land_&_property_data,1,,,2026-12-02,property owned by legal entities
+FRA,sanctions_lists,1,,,2026-12-02,
+GAB,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+GAB,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+GAB,regulatory_enforcement_data,0,,,2026-12-02,
+GAB,trade_data,0,,,2026-12-02,
+GAB,taxpayer_data,0,,,2026-12-02,
+GAB,intellectual_property_data,0,,,2026-12-02,
+GAB,land_&_property_data,0,,,2026-12-02,
+GAB,sanctions_lists,0,,,2026-12-02,
+GEO,company_data,1,Y,Y,2026-12-02,"shareholders, directors"
+GEO,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified); asset/property declarations
+GEO,regulatory_enforcement_data,0,,,2026-12-02,
+GEO,trade_data,0,,,2026-12-02,
+GEO,taxpayer_data,0,,,2026-12-02,
+GEO,intellectual_property_data,0,,,2026-12-02,
+GEO,land_&_property_data,0,,,2026-12-02,
+GEO,sanctions_lists,0,,,2026-12-02,
+GHA,company_data,0,N,N,2026-12-02,
+GHA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+GHA,regulatory_enforcement_data,0,,,2026-12-02,
+GHA,trade_data,1,,,2026-12-02,"Jan 2023 - present; IMPORTS ONLY; sea, land, air"
+GHA,taxpayer_data,0,,,2026-12-02,
+GHA,intellectual_property_data,0,,,2026-12-02,
+GHA,land_&_property_data,0,,,2026-12-02,
+GHA,sanctions_lists,0,,,2026-12-02,
+GIN,company_data,1,N,Y,2026-12-02,RCCM key personnel; added 2026-11-12
+GIN,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+GIN,regulatory_enforcement_data,0,,,2026-12-02,
+GIN,trade_data,0,,,2026-12-02,
+GIN,taxpayer_data,0,,,2026-12-02,
+GIN,intellectual_property_data,0,,,2026-12-02,
+GIN,land_&_property_data,0,,,2026-12-02,
+GIN,sanctions_lists,0,,,2026-12-02,
+GRC,company_data,1,N,Y,2026-12-02,GEMI; directors/officers
+GRC,"pep,_politician_&_public_servant_data",1,,,2026-12-02,MPs since Metapolitefsi (historic)
+GRC,regulatory_enforcement_data,0,,,2026-12-02,
+GRC,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+GRC,taxpayer_data,0,,,2026-12-02,
+GRC,intellectual_property_data,0,,,2026-12-02,
+GRC,land_&_property_data,0,,,2026-12-02,
+GRC,sanctions_lists,0,,,2026-12-02,
+GTM,company_data,1,N,N,2026-12-02,RGAE government supplier/taxpayer registry; basic info
+GTM,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+GTM,regulatory_enforcement_data,0,,,2026-12-02,
+GTM,trade_data,0,,,2026-12-02,
+GTM,taxpayer_data,0,,,2026-12-02,
+GTM,intellectual_property_data,0,,,2026-12-02,
+GTM,land_&_property_data,0,,,2026-12-02,
+GTM,sanctions_lists,0,,,2026-12-02,
+GUY,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+GUY,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+GUY,regulatory_enforcement_data,0,,,2026-12-02,
+GUY,trade_data,0,,,2026-12-02,
+GUY,taxpayer_data,0,,,2026-12-02,
+GUY,intellectual_property_data,0,,,2026-12-02,
+GUY,land_&_property_data,0,,,2026-12-02,
+GUY,sanctions_lists,0,,,2026-12-02,
+HTI,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+HTI,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+HTI,regulatory_enforcement_data,0,,,2026-12-02,
+HTI,trade_data,0,,,2026-12-02,
+HTI,taxpayer_data,0,,,2026-12-02,
+HTI,intellectual_property_data,0,,,2026-12-02,
+HTI,land_&_property_data,0,,,2026-12-02,
+HTI,sanctions_lists,0,,,2026-12-02,
+HUN,company_data,2,Y,Y,2026-12-02,"BOs, shareholders, managers; BSE listed cos"
+HUN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+HUN,regulatory_enforcement_data,0,,,2026-12-02,
+HUN,trade_data,1,,,2026-12-02,Jan 2023 - present; sea and land
+HUN,taxpayer_data,0,,,2026-12-02,
+HUN,intellectual_property_data,0,,,2026-12-02,
+HUN,land_&_property_data,0,,,2026-12-02,
+HUN,sanctions_lists,0,,,2026-12-02,
+IDN,company_data,3,Y,Y,2026-12-02,formation/modification announcements; basic info only; IDX listed cos; subsidiaries; active cos; beneficial owners
+IDN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,upper chamber only (period unspecified)
+IDN,regulatory_enforcement_data,0,,,2026-12-02,
+IDN,trade_data,1,,,2026-12-02,Jan 2019 - present; mode unspecified
+IDN,taxpayer_data,0,,,2026-12-02,
+IDN,intellectual_property_data,0,,,2026-12-02,
+IDN,land_&_property_data,0,,,2026-12-02,
+IDN,sanctions_lists,1,,,2026-12-02,
+IND,company_data,6,Y,Y,2026-12-02,listed issuers; directors; NGO Darpan enrolled entities; Hyderabad trade licences; owners; directors only; NSE listed issuers; BOs; active cos
+IND,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and historical
+IND,regulatory_enforcement_data,1,,,2026-12-02,SEBI debarment
+IND,trade_data,1,,,2026-12-02,"Jan 2023 - Feb 2026 (ENDED); sea, land, air"
+IND,taxpayer_data,0,,,2026-12-02,
+IND,intellectual_property_data,1,,,2026-12-02,trademark owners
+IND,land_&_property_data,0,,,2026-12-02,
+IND,sanctions_lists,1,,,2026-12-02,
+IRL,company_data,3,Y,Y,2026-12-02,"stake; CRO; owners, directors, secretaries; charity boards"
+IRL,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and recent
+IRL,regulatory_enforcement_data,1,,,2026-12-02,
+IRL,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+IRL,taxpayer_data,0,,,2026-12-02,
+IRL,intellectual_property_data,0,,,2026-12-02,
+IRL,land_&_property_data,0,,,2026-12-02,
+IRL,sanctions_lists,0,,,2026-12-02,
+IRQ,company_data,5,Y,Y,2026-12-02,listed cos; current and historical shareholders; basic info; founders and key personnel; excludes Kurdistan governorates; board members; ownership in PDFs
+IRQ,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+IRQ,regulatory_enforcement_data,0,,,2026-12-02,
+IRQ,trade_data,0,,,2026-12-02,
+IRQ,taxpayer_data,0,,,2026-12-02,
+IRQ,intellectual_property_data,0,,,2026-12-02,
+IRQ,land_&_property_data,0,,,2026-12-02,
+IRQ,sanctions_lists,1,,,2026-12-02,
+ITA,company_data,3,Y,Y,2026-12-02,"directors, shareholders; listed cos; BOs"
+ITA,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current and recent
+ITA,regulatory_enforcement_data,0,,,2026-12-02,
+ITA,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+ITA,taxpayer_data,0,,,2026-12-02,
+ITA,intellectual_property_data,0,,,2026-12-02,
+ITA,land_&_property_data,0,,,2026-12-02,
+ITA,sanctions_lists,0,,,2026-12-02,
+JAM,company_data,1,N,Y,2026-12-02,officers only
+JAM,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+JAM,regulatory_enforcement_data,0,,,2026-12-02,
+JAM,trade_data,0,,,2026-12-02,
+JAM,taxpayer_data,0,,,2026-12-02,
+JAM,intellectual_property_data,0,,,2026-12-02,
+JAM,land_&_property_data,0,,,2026-12-02,
+JAM,sanctions_lists,0,,,2026-12-02,
+JOR,company_data,2,Y,Y,2026-12-02,all private cos; sole proprietors; owner
+JOR,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+JOR,regulatory_enforcement_data,0,,,2026-12-02,
+JOR,trade_data,0,,,2026-12-02,
+JOR,taxpayer_data,0,,,2026-12-02,
+JOR,intellectual_property_data,0,,,2026-12-02,
+JOR,land_&_property_data,0,,,2026-12-02,
+JOR,sanctions_lists,1,,,2026-12-02,
+KAZ,company_data,4,Y,Y,2026-12-02,directors; ownership for sole proprietors only; financial/JSC/subsoil/SOE subset; key personnel; entities with state participation; owners; head of business only
+KAZ,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+KAZ,regulatory_enforcement_data,0,,,2026-12-02,
+KAZ,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+KAZ,taxpayer_data,0,,,2026-12-02,
+KAZ,intellectual_property_data,0,,,2026-12-02,
+KAZ,land_&_property_data,0,,,2026-12-02,
+KAZ,sanctions_lists,0,,,2026-12-02,
+KEN,company_data,0,N,N,2026-12-02,
+KEN,"pep,_politician_&_public_servant_data",3,,,2026-12-02,current judges; members (period unspecified)
+KEN,regulatory_enforcement_data,0,,,2026-12-02,
+KEN,trade_data,1,,,2026-12-02,Jan 2024 - present; IMPORTS ONLY
+KEN,taxpayer_data,0,,,2026-12-02,
+KEN,intellectual_property_data,0,,,2026-12-02,
+KEN,land_&_property_data,0,,,2026-12-02,
+KEN,sanctions_lists,0,,,2026-12-02,
+KEN,litigation_data,1,,,2026-12-02,case judgments
+KGZ,company_data,1,Y,Y,2026-12-02,"shareholders, directors"
+KGZ,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+KGZ,regulatory_enforcement_data,0,,,2026-12-02,
+KGZ,trade_data,0,,,2026-12-02,
+KGZ,taxpayer_data,0,,,2026-12-02,
+KGZ,intellectual_property_data,0,,,2026-12-02,
+KGZ,land_&_property_data,0,,,2026-12-02,
+KGZ,sanctions_lists,0,,,2026-12-02,
+LBR,company_data,0,N,N,2026-12-02,
+LBR,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+LBR,regulatory_enforcement_data,0,,,2026-12-02,
+LBR,trade_data,1,,,2026-12-02,Jan 2024 - present; mode unspecified; ONLY Liberia source
+LBR,taxpayer_data,0,,,2026-12-02,
+LBR,intellectual_property_data,0,,,2026-12-02,
+LBR,land_&_property_data,0,,,2026-12-02,
+LBR,sanctions_lists,0,,,2026-12-02,
+LKA,company_data,0,N,N,2026-12-02,
+LKA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+LKA,regulatory_enforcement_data,0,,,2026-12-02,
+LKA,trade_data,1,,,2026-12-02,"Jan 2023 - present; land, sea, air"
+LKA,taxpayer_data,0,,,2026-12-02,
+LKA,intellectual_property_data,0,,,2026-12-02,
+LKA,land_&_property_data,0,,,2026-12-02,
+LKA,sanctions_lists,0,,,2026-12-02,
+LVA,company_data,3,Y,Y,2026-12-02,"BOs, shareholders, directors; JSC shareholders; formation/modification announcements; key personnel"
+LVA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+LVA,regulatory_enforcement_data,0,,,2026-12-02,
+LVA,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+LVA,taxpayer_data,0,,,2026-12-02,
+LVA,intellectual_property_data,0,,,2026-12-02,
+LVA,land_&_property_data,0,,,2026-12-02,
+LVA,sanctions_lists,2,,,2026-12-02,
+MAR,company_data,1,N,N,2026-12-02,basic info only
+MAR,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified); 11th legislature 2021-2026
+MAR,regulatory_enforcement_data,0,,,2026-12-02,
+MAR,trade_data,0,,,2026-12-02,
+MAR,taxpayer_data,0,,,2026-12-02,
+MAR,intellectual_property_data,0,,,2026-12-02,
+MAR,land_&_property_data,0,,,2026-12-02,
+MAR,sanctions_lists,0,,,2026-12-02,
+MDA,company_data,1,Y,Y,2026-12-02,founders (not current shareholders) and directors
+MDA,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified); journalistic database
+MDA,regulatory_enforcement_data,1,,,2026-12-02,procurement debarment
+MDA,trade_data,1,,,2026-12-02,"Jan 2023 - May 2023 ONLY (5 months); land, sea, air"
+MDA,taxpayer_data,0,,,2026-12-02,
+MDA,intellectual_property_data,0,,,2026-12-02,
+MDA,land_&_property_data,0,,,2026-12-02,
+MDA,sanctions_lists,0,,,2026-12-02,
+MKD,company_data,1,N,N,2026-12-02,basic info only
+MKD,"pep,_politician_&_public_servant_data",1,,,2026-12-02,asset declarations of officials
+MKD,regulatory_enforcement_data,0,,,2026-12-02,
+MKD,trade_data,0,,,2026-12-02,
+MKD,taxpayer_data,0,,,2026-12-02,
+MKD,intellectual_property_data,0,,,2026-12-02,
+MKD,land_&_property_data,0,,,2026-12-02,
+MKD,sanctions_lists,0,,,2026-12-02,
+MLI,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+MLI,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+MLI,regulatory_enforcement_data,0,,,2026-12-02,
+MLI,trade_data,0,,,2026-12-02,
+MLI,taxpayer_data,0,,,2026-12-02,
+MLI,intellectual_property_data,0,,,2026-12-02,
+MLI,land_&_property_data,0,,,2026-12-02,
+MLI,sanctions_lists,0,,,2026-12-02,
+MNE,company_data,1,Y,Y,2026-12-02,"shareholders, directors"
+MNE,"pep,_politician_&_public_servant_data",2,,,2026-12-02,income and asset declarations; current convocation incl. former members of it
+MNE,regulatory_enforcement_data,0,,,2026-12-02,
+MNE,trade_data,0,,,2026-12-02,
+MNE,taxpayer_data,0,,,2026-12-02,
+MNE,intellectual_property_data,0,,,2026-12-02,
+MNE,land_&_property_data,1,,,2026-12-02,land ownership
+MNE,sanctions_lists,0,,,2026-12-02,
+MNG,company_data,1,Y,Y,2026-12-02,"shareholders, directors/managers"
+MNG,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+MNG,regulatory_enforcement_data,0,,,2026-12-02,
+MNG,trade_data,0,,,2026-12-02,
+MNG,taxpayer_data,0,,,2026-12-02,
+MNG,intellectual_property_data,0,,,2026-12-02,
+MNG,land_&_property_data,0,,,2026-12-02,
+MNG,sanctions_lists,0,,,2026-12-02,
+MOZ,company_data,1,Y,Y,2026-12-02,formation/modification announcements; ONLY Mozambique source
+MOZ,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+MOZ,regulatory_enforcement_data,0,,,2026-12-02,
+MOZ,trade_data,0,,,2026-12-02,
+MOZ,taxpayer_data,0,,,2026-12-02,
+MOZ,intellectual_property_data,0,,,2026-12-02,
+MOZ,land_&_property_data,0,,,2026-12-02,
+MOZ,sanctions_lists,0,,,2026-12-02,
+MWI,company_data,0,N,N,2026-12-02,
+MWI,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+MWI,regulatory_enforcement_data,0,,,2026-12-02,
+MWI,trade_data,1,,,2026-12-02,Jan 2024 - present; mode unspecified; ONLY Malawi source
+MWI,taxpayer_data,0,,,2026-12-02,
+MWI,intellectual_property_data,0,,,2026-12-02,
+MWI,land_&_property_data,0,,,2026-12-02,
+MWI,sanctions_lists,0,,,2026-12-02,
+NGA,company_data,3,Y,Y,2026-12-02,"partial ownership; PSC/BO register; CAC; directors, shareholders, PSCs"
+NGA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,PEPs and relatives (Directorio Legislativo)
+NGA,regulatory_enforcement_data,0,,,2026-12-02,
+NGA,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+NGA,taxpayer_data,0,,,2026-12-02,
+NGA,intellectual_property_data,0,,,2026-12-02,
+NGA,land_&_property_data,0,,,2026-12-02,
+NGA,sanctions_lists,1,,,2026-12-02,
+NIC,company_data,1,N,N,2026-12-02,basic info only
+NIC,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+NIC,regulatory_enforcement_data,0,,,2026-12-02,
+NIC,trade_data,1,,,2026-12-02,Jan 2024 - Dec 2025 (ENDED); mode unspecified
+NIC,taxpayer_data,0,,,2026-12-02,
+NIC,intellectual_property_data,0,,,2026-12-02,
+NIC,land_&_property_data,0,,,2026-12-02,
+NIC,sanctions_lists,0,,,2026-12-02,
+NLD,company_data,5,Y,Y,2026-12-02,"listed issuers annual reports; listed cos; substantial holdings; stake; basic info; partial; officers, legal reps"
+NLD,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+NLD,regulatory_enforcement_data,1,,,2026-12-02,
+NLD,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+NLD,taxpayer_data,0,,,2026-12-02,
+NLD,intellectual_property_data,0,,,2026-12-02,
+NLD,land_&_property_data,0,,,2026-12-02,
+NLD,sanctions_lists,1,,,2026-12-02,
+NPL,company_data,1,N,N,2026-12-02,basic info only
+NPL,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and former
+NPL,regulatory_enforcement_data,0,,,2026-12-02,
+NPL,trade_data,0,,,2026-12-02,
+NPL,taxpayer_data,0,,,2026-12-02,
+NPL,intellectual_property_data,0,,,2026-12-02,
+NPL,land_&_property_data,0,,,2026-12-02,
+NPL,sanctions_lists,0,,,2026-12-02,
+PAK,company_data,3,Y,Y,2026-12-02,NPO directors; NPOs; basic info; owners for some company types only
+PAK,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified); current members only
+PAK,regulatory_enforcement_data,0,,,2026-12-02,
+PAK,trade_data,2,,,2026-12-02,"Jan 2023 - present; sea, land, air; 2011-2021 IMPORTS ONLY; official customs (FBR IGM); historic window"
+PAK,taxpayer_data,1,,,2026-12-02,active taxpayers
+PAK,intellectual_property_data,0,,,2026-12-02,
+PAK,land_&_property_data,0,,,2026-12-02,
+PAK,sanctions_lists,0,,,2026-12-02,
+PER,company_data,1,Y,Y,2026-12-02,registered government contractors (procurement-linked)
+PER,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+PER,regulatory_enforcement_data,0,,,2026-12-02,
+PER,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+PER,taxpayer_data,1,,,2026-12-02,RUC; legal reps
+PER,intellectual_property_data,0,,,2026-12-02,
+PER,land_&_property_data,0,,,2026-12-02,
+PER,sanctions_lists,0,,,2026-12-02,
+PNG,company_data,1,N,N,2026-12-02,basic info only
+PNG,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current members only
+PNG,regulatory_enforcement_data,0,,,2026-12-02,
+PNG,trade_data,0,,,2026-12-02,
+PNG,taxpayer_data,0,,,2026-12-02,
+PNG,intellectual_property_data,0,,,2026-12-02,
+PNG,land_&_property_data,0,,,2026-12-02,
+PNG,sanctions_lists,0,,,2026-12-02,
+PRT,company_data,1,Y,Y,2026-12-02,"directors, officers, shareholders"
+PRT,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and historical
+PRT,regulatory_enforcement_data,0,,,2026-12-02,
+PRT,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+PRT,taxpayer_data,0,,,2026-12-02,
+PRT,intellectual_property_data,0,,,2026-12-02,
+PRT,land_&_property_data,0,,,2026-12-02,
+PRT,sanctions_lists,0,,,2026-12-02,
+ROU,company_data,2,Y,Y,2026-12-02,"announcements 2001-2008 only; shareholders, directors"
+ROU,"pep,_politician_&_public_servant_data",3,,,2026-12-02,FIU officials; asset/interest declarations page; members (period unspecified)
+ROU,regulatory_enforcement_data,0,,,2026-12-02,
+ROU,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+ROU,taxpayer_data,1,,,2026-12-02,
+ROU,intellectual_property_data,0,,,2026-12-02,
+ROU,land_&_property_data,0,,,2026-12-02,
+ROU,sanctions_lists,1,,,2026-12-02,
+RUS,company_data,9,Y,Y,2026-12-02,financial institutions; BOs; basic info; EGRUL-derived; issuer related-party disclosures; partial ownership; foreign branch representatives; EGRUL all entities from 2019; EGRUL snapshot as of 2018; financials
+RUS,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+RUS,regulatory_enforcement_data,2,,,2026-12-02,
+RUS,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air; 2024 maritime partial"
+RUS,taxpayer_data,0,,,2026-12-02,
+RUS,intellectual_property_data,0,,,2026-12-02,
+RUS,land_&_property_data,1,,,2026-12-02,tourist site ownership
+RUS,sanctions_lists,0,,,2026-12-02,
+RUS,government_procurement_data,2,,,2026-12-02,government contracts attached to supplier profiles; not searchable; 44-FZ/94-FZ contracts; added 2026-10-08
+RWA,company_data,0,N,N,2026-12-02,
+RWA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified); ONLY Rwanda source
+RWA,regulatory_enforcement_data,0,,,2026-12-02,
+RWA,trade_data,0,,,2026-12-02,
+RWA,taxpayer_data,0,,,2026-12-02,
+RWA,intellectual_property_data,0,,,2026-12-02,
+RWA,land_&_property_data,0,,,2026-12-02,
+RWA,sanctions_lists,0,,,2026-12-02,
+SEN,company_data,1,N,Y,2026-12-02,formation announcements; directors
+SEN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+SEN,regulatory_enforcement_data,0,,,2026-12-02,
+SEN,trade_data,0,,,2026-12-02,
+SEN,taxpayer_data,0,,,2026-12-02,
+SEN,intellectual_property_data,0,,,2026-12-02,
+SEN,land_&_property_data,0,,,2026-12-02,
+SEN,sanctions_lists,0,,,2026-12-02,
+SLE,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+SLE,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+SLE,regulatory_enforcement_data,0,,,2026-12-02,
+SLE,trade_data,0,,,2026-12-02,
+SLE,taxpayer_data,0,,,2026-12-02,
+SLE,intellectual_property_data,0,,,2026-12-02,
+SLE,land_&_property_data,0,,,2026-12-02,
+SLE,sanctions_lists,0,,,2026-12-02,
+SLV,company_data,1,N,Y,2026-12-02,announcements; legal reps
+SLV,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+SLV,regulatory_enforcement_data,0,,,2026-12-02,
+SLV,trade_data,0,,,2026-12-02,
+SLV,taxpayer_data,0,,,2026-12-02,
+SLV,intellectual_property_data,0,,,2026-12-02,
+SLV,land_&_property_data,0,,,2026-12-02,
+SLV,sanctions_lists,0,,,2026-12-02,
+SRB,company_data,3,Y,N,2026-12-02,active entities; shareholders; securities issuers; top shareholders; active cos; BOs
+SRB,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current convocation
+SRB,regulatory_enforcement_data,0,,,2026-12-02,
+SRB,trade_data,0,,,2026-12-02,
+SRB,taxpayer_data,0,,,2026-12-02,
+SRB,intellectual_property_data,0,,,2026-12-02,
+SRB,land_&_property_data,0,,,2026-12-02,
+SRB,sanctions_lists,0,,,2026-12-02,
+SVK,company_data,2,Y,Y,2026-12-02,"ORSR; shareholders, directors; BOs, directors"
+SVK,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified); public officials (period unspecified)
+SVK,regulatory_enforcement_data,0,,,2026-12-02,
+SVK,trade_data,1,,,2026-12-02,Jan 2023 - present; sea and land
+SVK,taxpayer_data,0,,,2026-12-02,
+SVK,intellectual_property_data,0,,,2026-12-02,
+SVK,land_&_property_data,0,,,2026-12-02,
+SVK,sanctions_lists,0,,,2026-12-02,
+SVN,company_data,3,Y,Y,2026-12-02,"shareholders, directors; basic info; BOs"
+SVN,"pep,_politician_&_public_servant_data",2,,,2026-12-02,conflict-of-interest business restrictions on officials; current members only
+SVN,regulatory_enforcement_data,0,,,2026-12-02,
+SVN,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+SVN,taxpayer_data,0,,,2026-12-02,
+SVN,intellectual_property_data,0,,,2026-12-02,
+SVN,land_&_property_data,0,,,2026-12-02,
+SVN,sanctions_lists,0,,,2026-12-02,
+SWE,company_data,5,Y,Y,2026-12-02,"stake; officers, board, partners; basic info; listed cos; major shareholdings; SOE board chairs, members, CEOs"
+SWE,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and recent
+SWE,regulatory_enforcement_data,0,,,2026-12-02,
+SWE,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+SWE,taxpayer_data,0,,,2026-12-02,
+SWE,intellectual_property_data,0,,,2026-12-02,
+SWE,land_&_property_data,0,,,2026-12-02,
+SWE,sanctions_lists,0,,,2026-12-02,
+TJK,company_data,1,Y,Y,2026-12-02,"managers, shareholders; third-party"
+TJK,"pep,_politician_&_public_servant_data",1,,,2026-12-02,upper chamber only
+TJK,regulatory_enforcement_data,0,,,2026-12-02,
+TJK,trade_data,0,,,2026-12-02,
+TJK,taxpayer_data,0,,,2026-12-02,
+TJK,intellectual_property_data,0,,,2026-12-02,
+TJK,land_&_property_data,0,,,2026-12-02,
+TJK,sanctions_lists,0,,,2026-12-02,
+TKM,company_data,0,N,N,2026-12-02,
+TKM,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified); ONLY Turkmenistan source
+TKM,regulatory_enforcement_data,0,,,2026-12-02,
+TKM,trade_data,0,,,2026-12-02,
+TKM,taxpayer_data,0,,,2026-12-02,
+TKM,intellectual_property_data,0,,,2026-12-02,
+TKM,land_&_property_data,0,,,2026-12-02,
+TKM,sanctions_lists,0,,,2026-12-02,
+TUN,company_data,1,N,N,2026-12-02,basic info only
+TUN,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current (2022 constitution) chamber
+TUN,regulatory_enforcement_data,0,,,2026-12-02,
+TUN,trade_data,0,,,2026-12-02,
+TUN,taxpayer_data,0,,,2026-12-02,
+TUN,intellectual_property_data,0,,,2026-12-02,
+TUN,land_&_property_data,0,,,2026-12-02,
+TUN,sanctions_lists,0,,,2026-12-02,
+TZA,company_data,1,N,N,2026-12-02,BRELA; basic info only
+TZA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+TZA,regulatory_enforcement_data,0,,,2026-12-02,
+TZA,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+TZA,taxpayer_data,0,,,2026-12-02,
+TZA,intellectual_property_data,0,,,2026-12-02,
+TZA,land_&_property_data,0,,,2026-12-02,
+TZA,sanctions_lists,0,,,2026-12-02,
+UGA,company_data,0,N,N,2026-12-02,
+UGA,"pep,_politician_&_public_servant_data",1,,,2026-12-02,members (period unspecified)
+UGA,regulatory_enforcement_data,0,,,2026-12-02,
+UGA,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+UGA,taxpayer_data,0,,,2026-12-02,
+UGA,intellectual_property_data,0,,,2026-12-02,
+UGA,land_&_property_data,0,,,2026-12-02,
+UGA,sanctions_lists,0,,,2026-12-02,
+UKR,company_data,4,Y,Y,2026-12-02,"directors, financials; all entities; BO/shareholder partly free text; JSC issuers; >=5% holders; directors, shareholders"
+UKR,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current and historical
+UKR,regulatory_enforcement_data,0,,,2026-12-02,
+UKR,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+UKR,taxpayer_data,0,,,2026-12-02,
+UKR,intellectual_property_data,0,,,2026-12-02,
+UKR,land_&_property_data,0,,,2026-12-02,
+UKR,sanctions_lists,2,,,2026-12-02,NSDC
+URY,company_data,1,Y,Y,2026-12-02,announcements; partial ownership
+URY,"pep,_politician_&_public_servant_data",1,,,2026-12-02,official SENACLAFT PEP list (period unspecified)
+URY,regulatory_enforcement_data,0,,,2026-12-02,
+URY,trade_data,1,,,2026-12-02,"Jan 2023 - present; sea, land, air"
+URY,taxpayer_data,0,,,2026-12-02,
+URY,intellectual_property_data,0,,,2026-12-02,
+URY,land_&_property_data,0,,,2026-12-02,
+URY,sanctions_lists,0,,,2026-12-02,
+UZB,company_data,2,Y,Y,2026-12-02,"managers, directors, shareholders; founding shareholders, managers"
+UZB,"pep,_politician_&_public_servant_data",2,,,2026-12-02,members (period unspecified)
+UZB,regulatory_enforcement_data,0,,,2026-12-02,
+UZB,trade_data,1,,,2026-12-02,"Jan 2022 - present; sea, land, air"
+UZB,taxpayer_data,0,,,2026-12-02,
+UZB,intellectual_property_data,0,,,2026-12-02,
+UZB,land_&_property_data,0,,,2026-12-02,
+UZB,sanctions_lists,0,,,2026-12-02,
+VNM,company_data,2,N,Y,2026-12-02,formation/modification announcements; directors; one legal rep only
+VNM,"pep,_politician_&_public_servant_data",1,,,2026-12-02,15th legislature deputies (current)
+VNM,regulatory_enforcement_data,0,,,2026-12-02,
+VNM,trade_data,1,,,2026-12-02,"Jan 2019 - present; sea, land, air"
+VNM,taxpayer_data,0,,,2026-12-02,
+VNM,intellectual_property_data,0,,,2026-12-02,
+VNM,land_&_property_data,0,,,2026-12-02,
+VNM,sanctions_lists,0,,,2026-12-02,
+XKX,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+XKX,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+XKX,regulatory_enforcement_data,0,,,2026-12-02,
+XKX,trade_data,0,,,2026-12-02,
+XKX,taxpayer_data,0,,,2026-12-02,
+XKX,intellectual_property_data,0,,,2026-12-02,
+XKX,land_&_property_data,0,,,2026-12-02,
+XKX,sanctions_lists,0,,,2026-12-02,
+YEM,company_data,3,Y,Y,2026-12-02,third-party data; chamber members; partial ownership; announcements incl. trademark notifications; partial ownership
+YEM,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+YEM,regulatory_enforcement_data,0,,,2026-12-02,
+YEM,trade_data,0,,,2026-12-02,
+YEM,taxpayer_data,0,,,2026-12-02,
+YEM,intellectual_property_data,0,,,2026-12-02,
+YEM,land_&_property_data,0,,,2026-12-02,
+YEM,sanctions_lists,0,,,2026-12-02,
+ZAF,company_data,1,Y,Y,2026-12-02,"partial ownership, directors"
+ZAF,"pep,_politician_&_public_servant_data",2,,,2026-12-02,mayors and municipal managers; current members only
+ZAF,regulatory_enforcement_data,1,,,2026-12-02,
+ZAF,trade_data,0,,,2026-12-02,
+ZAF,taxpayer_data,0,,,2026-12-02,
+ZAF,intellectual_property_data,0,,,2026-12-02,
+ZAF,land_&_property_data,0,,,2026-12-02,
+ZAF,sanctions_lists,0,,,2026-12-02,
+ZMB,company_data,0,N,N,2026-12-02,NO country-specific sources returned
+ZMB,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+ZMB,regulatory_enforcement_data,0,,,2026-12-02,
+ZMB,trade_data,0,,,2026-12-02,
+ZMB,taxpayer_data,0,,,2026-12-02,
+ZMB,intellectual_property_data,0,,,2026-12-02,
+ZMB,land_&_property_data,0,,,2026-12-02,
+ZMB,sanctions_lists,0,,,2026-12-02,
+GBR,company_data,10,Y,Y,2026-12-02,"charity trustees; Companies House; directors; shareholders, BOs; listed cos annual reports; payment firms; agents; listed cos; major holdings; AML-supervised businesses; PSC register; shareholders; sanctions press releases (typed company_data)"
+GBR,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current and historical
+GBR,regulatory_enforcement_data,5,,,2026-12-02,Environment Agency
+GBR,trade_data,2,,,2026-12-02,HMRC trader list with commodity codes (no shipments); labelled Jan 2023 - present but described as Jan-Dec 2023; SEA ONLY
+GBR,taxpayer_data,0,,,2026-12-02,
+GBR,intellectual_property_data,1,,,2026-12-02,trademark applications/owners
+GBR,land_&_property_data,2,,,2026-12-02,UK-company-owned property; overseas-company-owned property
+GBR,sanctions_lists,4,,,2026-12-02,
+GBR,government_procurement_data,2,,,2026-12-02,grant awards 2013-2021; high-value contract awards 2021-present
+USA,company_data,82,Y,Y,2026-12-02,mostly state Secretary of State registries (officers/agents; few shareholders); SEC 10-K/13D-G/Form 3-4/ADV; SAM.gov registrations
+USA,"pep,_politician_&_public_servant_data",5,,,2026-12-02,foreign cabinet members worldwide (current); state legislators; current and recent; federal political appointees; State Dept senior officials
+USA,regulatory_enforcement_data,26,,,2026-12-02,
+USA,trade_data,1,,,2026-12-02,2021 - present; IMPORTS ONLY; SEA ONLY; official source
+USA,taxpayer_data,1,,,2026-12-02,
+USA,intellectual_property_data,1,,,2026-12-02,USPTO trademark applications/owners
+USA,land_&_property_data,10,,,2026-12-02,
+USA,sanctions_lists,8,,,2026-12-02,
+USA,government_procurement_data,2,,,2026-12-02,SBA small-business procurement profiles; federal contract awards 2009-present
+SAU,company_data,3,Y,Y,2026-12-02,third-party data; basic info only; Tadawul listed cos; board and executives
+SAU,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+SAU,regulatory_enforcement_data,0,,,2026-12-02,
+SAU,trade_data,0,,,2026-12-02,
+SAU,taxpayer_data,0,,,2026-12-02,
+SAU,intellectual_property_data,0,,,2026-12-02,
+SAU,land_&_property_data,0,,,2026-12-02,
+SAU,sanctions_lists,1,,,2026-12-02,
+ARE,company_data,6,Y,Y,2026-12-02,ADGM; current and former shareholders/directors; ADX annual reports; third-party data; managers; contact person only; current and former shareholders/directors
+ARE,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+ARE,regulatory_enforcement_data,1,,,2026-12-02,
+ARE,trade_data,0,,,2026-12-02,
+ARE,taxpayer_data,0,,,2026-12-02,
+ARE,intellectual_property_data,0,,,2026-12-02,
+ARE,land_&_property_data,1,,,2026-12-02,subset of UAE properties
+ARE,sanctions_lists,1,,,2026-12-02,
+ARE,litigation_data,2,,,2026-12-02,Dubai courts since 2010
+LUX,company_data,4,Y,Y,2026-12-02,stake; RESA announcements 2016-present; Memorial C announcements 1996-2016; RBE beneficial owners
+LUX,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current and recent; current (since 2023 communal elections)
+LUX,regulatory_enforcement_data,1,,,2026-12-02,CSSF; not exhaustive
+LUX,trade_data,1,,,2026-12-02,Jan 2023 - present; sea and land
+LUX,taxpayer_data,0,,,2026-12-02,
+LUX,intellectual_property_data,0,,,2026-12-02,
+LUX,land_&_property_data,0,,,2026-12-02,
+LUX,sanctions_lists,0,,,2026-12-02,
+CYP,company_data,2,Y,Y,2026-12-02,"directors, officers, partners; 200k+ shareholder relationships"
+CYP,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current members only
+CYP,regulatory_enforcement_data,0,,,2026-12-02,
+CYP,trade_data,1,,,2026-12-02,Feb 2023 - present; SEA ONLY
+CYP,taxpayer_data,0,,,2026-12-02,
+CYP,intellectual_property_data,0,,,2026-12-02,
+CYP,land_&_property_data,0,,,2026-12-02,
+CYP,sanctions_lists,0,,,2026-12-02,

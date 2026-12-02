@@ -1,0 +1,16 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+kervan,HISAR_DAGITIM,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,RUZGAR_DAGITIM,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,KERVAN_USA,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,KERVAN_UK,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,ERTI_FOOD,KERVAN_GIDA,owns,55,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,KERVAN_RS,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,KERVAN_INTL_AB,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,MAVI_YILDIZ,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,HAPPY_LIFE,KERVAN_GIDA,owns,100,2026,A,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,TORNELLON,KERVAN_INTL_AB,owns (indirect per KAP; intermediate parent inferred),100,2026,B,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,"KAP gives Tornellon as indirect; Kervan International AB described as ""foreign holding"""
+kervan,ZPC_OTMUCHOW,TORNELLON,owns (inferred chain),67,2026,B,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,Effective 67%; acquired 2021
+kervan,PWC_ODRA,ZPC_OTMUCHOW,owns (inferred: PWC Odra is an affiliate of ZPC Otmuchów),74.8,2026,B,https://yonetim.kervangida.com/uploads/surdurulebilirlik_raporu_2024_dad7ab4c4f.pdf,2026-12-02,
+kervan,MCC_EGYPT,KERVAN_INTL_AB,owns (per 2024 sustainability report: established by decision of Kervan International AB),75,2024,B,https://yonetim.kervangida.com/uploads/surdurulebilirlik_raporu_2024_dad7ab4c4f.pdf,2026-12-02,
+kervan,KERVAN_UK_TRADING,KERVAN_UK,owns (inferred),100,2026,C,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,
+kervan,KERVAN_FRANCE,KERVAN_INTL_AB,owns (parent not stated),100,2026,C,https://kap.org.tr/tr/sirket-bilgileri/genel/3456-kervan-gida-sanayi-ve-ticaret-a-s,2026-12-02,intermediate parent unknown

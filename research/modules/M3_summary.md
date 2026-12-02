@@ -1,4 +1,7 @@
 # M3: the state inside the industry (pilot)
+
+> **Phase 2 update (2 Dec 2026):** this module now covers all 22 Tier A groups (plus all 60 Tier B groups for M1, M3, M4 and M8, and all company litigants for M5). The combined data are in `research/all_*.csv` (M5: `research/m5_litigant_links_all.csv`). The ranked results are in `research/FINDINGS.md`. The pilot text below is kept for the record. Per S007, thesis figures are no longer recomputed.
+
 **Done:** looked for state-owned flags, `soe_adjacent` flags, and state, sovereign or public-pension shareholders across all matched entities in the 5 groups (about 10 Sayari calls, part of each group's budget).
 
 **Findings**

@@ -1,0 +1,20 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Unternehmensgruppe Theo Müller,10,DEU5 LUX4 CHE3 BEL2; regulatory_action bucket 1; political_exposure 0
+2026-12-02,M1,search_entities,Unternehmensgruppe Theo Müller,10,"UTM_SECS (LUX), UTM_KGAA (DEU, inactive 2011), Swiss service AGs (Zürich)"
+2026-12-02,M1,find_beneficial_owners,UTM_SECS,2,BO PRIVATE_PERSON_1 (94% per German BO register); BEL general proxy PRIVATE_PERSON_2
+2026-12-02,M1,get_entity_profile,UTM_SECS,1,reg 2011-09-30; legal successor of TMG_SECS_OLD (CYP/LUX tags); 18 subs
+2026-12-02,M1,get_entity_profile,TMG_SECS_OLD,1,former 63.49% shareholder of IFR_CAPITAL (CYP)
+2026-12-02,M2,find_downstream_entities,UTM_SECS depth3 p1,50,more available
+2026-12-02,M1,get_entity_profile,UTM_KGAA,1,shareholders MAM_KG 89.9% / TM_DAIRY_FIN (LUX) 10.1% (direction ambiguous); GP UTM_BEL_FIN
+2026-12-02,M1,find_beneficial_owners,MAM_KG (borrower),9,BO PRIVATE_PERSON_1; subsidiary_of UTM_SECS; GP via UTM_BEL_FIN (BEL); 3 private BOs of UTM_BEL_FIN
+2026-12-02,M8,check_watchlist,UTM_SECS depth3,17,all sanctioned hits are trade-partner-of-trade-partner paths; none via ownership/officers
+2026-12-02,M7,traverse_network,SACHSENMILCH_L ships_to depth1,40,"buyers incl. FCE_PAK, Frisian Flag Indonesia, Nestlé units, infant-formula makers"
+2026-12-02,M7,search_trade_facets,shipments shipper Sachsenmilch Leppersdorf,4169,3283 rows with matched entity as supplier; lactose dominant
+2026-12-02,M7,search_shipments,shipper Sachsenmilch Leppersdorf arrival PAK,80,"15 returned; lactose to FCE_PAK, NESTLE_PAK, others"
+2026-12-02,M4,check_watchlist,MAM_KG pep depth2,0,no PEP paths
+2026-12-02,M1,get_entity_profile,IFR_CAPITAL,1,CYP HE 185534; 2006-2016 closed; 12 shareholders; directors private
+2026-12-02,M2,lookup_data_sources,IP data DEU NLD ITA ESP SWE LUX CHE PAK NGA VNM IDN,0,no IP sources for these countries (shared call for all 4 groups)
+2026-12-02,M2,find_downstream_entities,UTM_SECS depth3 p2,50,more available; atlas not exhaustive
+2026-12-02,M1,tavily_extract,EIB 20170053 + 20240746 pages,2,"promoter name not in text; 2025 project covers Germany and Poland, dairy + dressing + fish RDI"
+2026-12-02,M1,tavily_search,EIB Mueller RDI borrower,8,EWS: borrower Molkerei Alois Mueller GmbH & Co. KG / UTM GmbH & Co. KG
+2026-12-02,M1,tavily_search,UTM Luxembourg S.e.c.s. holding,6,"company imprint (LUX B163670, GP UTM S.à r.l. B163375); LEI record; de.wikipedia 2011 holding"

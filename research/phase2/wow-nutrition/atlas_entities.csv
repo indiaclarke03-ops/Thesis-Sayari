@@ -1,0 +1,7 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Wow Nutrition Industria E Comercio,BSC_EMP,BS&C EMPREENDIMENTOS E PARTICIPACOES S.A.,BRA,holding,subsidiary,,2026-09-28,high,A,https://disclosures.ifc.org/project-detail/ESRS/37070/wow-nutrition,2026-12-02,Group holding; IFC investee
+Wow Nutrition Industria E Comercio,WOW_SA,WOW NUTRITION INDUSTRIA E COMERCIO S.A.,BRA,manufacturing,subsidiary,,2026-09-28,high,A,https://brasiltrustee.com.br/wp-content/uploads/recuperacoes-judiciais/wow/WOW-RMA-04-2025.pdf,2026-12-02,Operating company; 12 branches
+Wow Nutrition Industria E Comercio,GOLD_NUTR,GOLD NUTRITION ALIMENTOS INDUSTRIA E COMERCIO LTDA,BRA,manufacturing,subsidiary,100,2026-09-28,high,A,https://brasiltrustee.com.br/wp-content/uploads/recuperacoes-judiciais/wow/WOW-RMA-04-2025.pdf,2026-12-02,Held by BSC_EMP (Receita); WOW_SA also listed as socio
+Wow Nutrition Industria E Comercio,BRASFANTA_AM,BRASFANTA INDUSTRIA E COMERCIO DA AMAZONIA LTDA.,BRA,manufacturing,subsidiary,100,2026-09-28,high,A,https://brasiltrustee.com.br/wp-content/uploads/recuperacoes-judiciais/wow/WOW-RMA-04-2025.pdf,2026-12-02,
+Wow Nutrition Industria E Comercio,COCO_VERDE,COCO VERDE AGROINDUSTRIAL LTDA,BRA,manufacturing,subsidiary,100,2026-09-28,medium,B,,2026-12-02,Held by WOW_SA
+Wow Nutrition Industria E Comercio,ABSN,ABSN - ALIMENTOS E BEBIDAS SAUDAVEIS DO NORDESTE,BRA,unknown,subsidiary,,former,medium,B,,2026-12-02,Former holding

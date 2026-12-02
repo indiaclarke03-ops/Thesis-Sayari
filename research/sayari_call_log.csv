@@ -1,10 +1,1010 @@
-timestamp,module,tool,query_or_entity,result_count,notes
-2026-12-02T10:55:00-05:00,M_setup,search_entity_facets,"Coca-Cola Icecek",43,"Phase 0 connectivity test; 18 TUR, 21 company / 22 person; raw summary in research/private/phase0/"
-2026-12-02T11:05:00-05:00,M0,lookup_data_sources,country=TUR,14,"9 company_data; KAP + Trade Registry Gazette carry shareholders/directors; trade Jan2019-Sep2024"
-2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=BGD,1,"trade data only (Jan 2023-present); no registry or PEP source"
-2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=POL,9,"KRS/CEIDG + WSE carry shareholders; trade sea-only from Jan 2023"
-2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=HRV,4,"court registry announcements (founders, key personnel); trade waterborne only; 2 PEP sources"
-2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=MEX,22,"widest: PSM/RPC shareholders, DeclaraNet, MARCIA, SAT 69/69-B, contractors"
-2026-12-02T11:40:00-05:00,M_method,get_record,"entity id passed as test",0,"rejected: record IDs must be 'source/hash'"
-2026-12-02T11:40:00-05:00,M_method,lookup_ontology,source_types,18,"includes government_procurement_data, litigation_data, supply_chain_screening_data"
-2026-12-02T11:41:00-05:00,M_method,traverse_network,"Atlantic founder holding, depth 1, full",3,"full mode exposes entity IDs, identifiers, addresses but NO record IDs (people only; not transcribed)"
+timestamp,module,tool,query_or_entity,result_count,notes,source_folder
+2026-12-02T10:55:00-05:00,M_setup,search_entity_facets,Coca-Cola Icecek,43,"Phase 0 connectivity test; 18 TUR, 21 company / 22 person; raw summary in research/private/phase0/",lead
+2026-12-02T11:05:00-05:00,M0,lookup_data_sources,country=TUR,14,9 company_data; KAP + Trade Registry Gazette carry shareholders/directors; trade Jan2019-Sep2024,lead
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=BGD,1,trade data only (Jan 2023-present); no registry or PEP source,lead
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=POL,9,KRS/CEIDG + WSE carry shareholders; trade sea-only from Jan 2023,lead
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=HRV,4,"court registry announcements (founders, key personnel); trade waterborne only; 2 PEP sources",lead
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=MEX,22,"widest: PSM/RPC shareholders, DeclaraNet, MARCIA, SAT 69/69-B, contractors",lead
+2026-12-02T11:40:00-05:00,M_method,get_record,entity id passed as test,0,rejected: record IDs must be 'source/hash',lead
+2026-12-02T11:40:00-05:00,M_method,lookup_ontology,source_types,18,"includes government_procurement_data, litigation_data, supply_chain_screening_data",lead
+2026-12-02T11:41:00-05:00,M_method,traverse_network,"Atlantic founder holding, depth 1, full",3,"full mode exposes entity IDs, identifiers, addresses but NO record IDs (people only; not transcribed)",lead
+2026-12-02T12:00:00-05:00,M0,lookup_data_sources,country=AGO,1,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T12:01:00-05:00,M0,lookup_data_sources,country=ALB,4,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:02:00-05:00,M0,lookup_data_sources,country=ARG,7,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2022 - present)",lead
+2026-12-02T12:03:00-05:00,M0,lookup_data_sources,country=ARM,5,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:04:00-05:00,M0,lookup_data_sources,country=AUT,6,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:05:00-05:00,M0,lookup_data_sources,country=AZE,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:06:00-05:00,M0,lookup_data_sources,country=BEL,11,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:07:00-05:00,M0,lookup_data_sources,country=BIH,2,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:08:00-05:00,M0,lookup_data_sources,country=BLR,4,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:09:00-05:00,M0,lookup_data_sources,country=BLZ,3,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:10:00-05:00,M0,lookup_data_sources,country=BOL,4,"tier medium; shareholders N, PEP Y, trade Y (Jun 2024 - present)",lead
+2026-12-02T12:11:00-05:00,M0,lookup_data_sources,country=BRA,17,"tier deep; shareholders Y, PEP Y, trade Y (Jul 2022 - present [sea only])",lead
+2026-12-02T12:12:00-05:00,M0,lookup_data_sources,country=CHE,9,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:13:00-05:00,M0,lookup_data_sources,country=CHL,7,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2022 - present)",lead
+2026-12-02T12:14:00-05:00,M0,lookup_data_sources,country=CHN,36,"tier deep; shareholders Y, PEP Y, trade Y (Jul 2022 - present [sea only])",lead
+2026-12-02T12:15:00-05:00,M0,lookup_data_sources,country=CIV,5,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:16:00-05:00,M0,lookup_data_sources,country=CMR,3,"tier medium; shareholders N, PEP Y, trade Y (Jan 2024 - present)",lead
+2026-12-02T12:17:00-05:00,M0,lookup_data_sources,country=COL,5,"tier deep; shareholders Y, PEP Y, trade Y (2001 - present)",lead
+2026-12-02T12:18:00-05:00,M0,lookup_data_sources,country=CRI,4,"tier medium; shareholders N, PEP Y, trade Y (Jan 2022 - present)",lead
+2026-12-02T12:19:00-05:00,M0,lookup_data_sources,country=DEU,11,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:20:00-05:00,M0,lookup_data_sources,country=DNK,4,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:21:00-05:00,M0,lookup_data_sources,country=ECU,4,"tier medium; shareholders Y, PEP N, trade Y (Jan 2022 - present)",lead
+2026-12-02T12:22:00-05:00,M0,lookup_data_sources,country=EGY,3,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:23:00-05:00,M0,lookup_data_sources,country=ESP,9,"tier deep; shareholders Y, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02T12:24:00-05:00,M0,lookup_data_sources,country=EST,7,"tier deep; shareholders Y, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02T12:25:00-05:00,M0,lookup_data_sources,country=ETH,2,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:26:00-05:00,M0,lookup_data_sources,country=FIN,5,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:27:00-05:00,M0,lookup_data_sources,country=FRA,15,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:28:00-05:00,M0,lookup_data_sources,country=GAB,0,0 country-specific sources,lead
+2026-12-02T12:29:00-05:00,M0,lookup_data_sources,country=GEO,3,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:30:00-05:00,M0,lookup_data_sources,country=GHA,2,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present [imports only])",lead
+2026-12-02T12:31:00-05:00,M0,lookup_data_sources,country=GIN,1,"tier none; shareholders N, PEP N, trade N",lead
+2026-12-02T12:32:00-05:00,M0,lookup_data_sources,country=GRC,3,"tier medium; shareholders N, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02T12:33:00-05:00,M0,lookup_data_sources,country=GTM,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:34:00-05:00,M0,lookup_data_sources,country=GUY,0,0 country-specific sources,lead
+2026-12-02T12:35:00-05:00,M0,lookup_data_sources,country=HTI,0,0 country-specific sources,lead
+2026-12-02T12:36:00-05:00,M0,lookup_data_sources,country=HUN,4,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:37:00-05:00,M0,lookup_data_sources,country=IDN,6,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2019 - present)",lead
+2026-12-02T12:38:00-05:00,M0,lookup_data_sources,country=IND,11,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - Feb 2026 (ENDED) [ended])",lead
+2026-12-02T12:39:00-05:00,M0,lookup_data_sources,country=IRL,6,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:40:00-05:00,M0,lookup_data_sources,country=IRQ,7,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T12:41:00-05:00,M0,lookup_data_sources,country=ITA,6,"tier deep; shareholders Y, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02T12:42:00-05:00,M0,lookup_data_sources,country=JAM,1,"tier none; shareholders N, PEP N, trade N",lead
+2026-12-02T12:43:00-05:00,M0,lookup_data_sources,country=JOR,6,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T12:44:00-05:00,M0,lookup_data_sources,country=KAZ,7,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:45:00-05:00,M0,lookup_data_sources,country=KEN,7,"tier medium; shareholders N, PEP Y, trade Y (Jan 2024 - present [imports only])",lead
+2026-12-02T12:46:00-05:00,M0,lookup_data_sources,country=KGZ,4,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:47:00-05:00,M0,lookup_data_sources,country=LBR,1,"tier thin; shareholders N, PEP N, trade Y (Jan 2024 - present)",lead
+2026-12-02T12:48:00-05:00,M0,lookup_data_sources,country=LKA,2,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:49:00-05:00,M0,lookup_data_sources,country=LVA,7,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T12:50:00-05:00,M0,lookup_data_sources,country=MAR,3,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:51:00-05:00,M0,lookup_data_sources,country=MDA,6,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - May 2023 ONLY (5 months))",lead
+2026-12-02T12:52:00-05:00,M0,lookup_data_sources,country=MKD,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T12:53:00-05:00,M0,lookup_data_sources,country=MLI,0,0 country-specific sources,lead
+2026-12-02T12:54:00-05:00,M0,lookup_data_sources,country=MNE,4,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:55:00-05:00,M0,lookup_data_sources,country=MNG,2,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T12:56:00-05:00,M0,lookup_data_sources,country=MOZ,1,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T12:57:00-05:00,M0,lookup_data_sources,country=MWI,1,"tier thin; shareholders N, PEP N, trade Y (Jan 2024 - present)",lead
+2026-12-02T12:58:00-05:00,M0,lookup_data_sources,country=NGA,6,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T12:59:00-05:00,M0,lookup_data_sources,country=NIC,3,"tier medium; shareholders N, PEP Y, trade Y (Jan 2024 - Dec 2025 (ENDED) [ended])",lead
+2026-12-02T13:00:00-05:00,M0,lookup_data_sources,country=NLD,10,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T13:01:00-05:00,M0,lookup_data_sources,country=NPL,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:02:00-05:00,M0,lookup_data_sources,country=PAK,9,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present + 2011-2021 IMPORTS ONLY [imports only])",lead
+2026-12-02T13:03:00-05:00,M0,lookup_data_sources,country=PER,5,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:04:00-05:00,M0,lookup_data_sources,country=PNG,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:05:00-05:00,M0,lookup_data_sources,country=PRT,3,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T13:06:00-05:00,M0,lookup_data_sources,country=ROU,8,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T13:07:00-05:00,M0,lookup_data_sources,country=RUS,19,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2022 - present)",lead
+2026-12-02T13:08:00-05:00,M0,lookup_data_sources,country=RWA,1,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:09:00-05:00,M0,lookup_data_sources,country=SEN,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:10:00-05:00,M0,lookup_data_sources,country=SLE,0,0 country-specific sources,lead
+2026-12-02T13:11:00-05:00,M0,lookup_data_sources,country=SLV,2,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:12:00-05:00,M0,lookup_data_sources,country=SRB,5,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T13:13:00-05:00,M0,lookup_data_sources,country=SVK,5,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:14:00-05:00,M0,lookup_data_sources,country=SVN,6,"tier deep; shareholders Y, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02T13:15:00-05:00,M0,lookup_data_sources,country=SWE,7,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present [sea only])",lead
+2026-12-02T13:16:00-05:00,M0,lookup_data_sources,country=TJK,2,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T13:17:00-05:00,M0,lookup_data_sources,country=TKM,1,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:18:00-05:00,M0,lookup_data_sources,country=TUN,3,"tier thin; shareholders N, PEP Y, trade N",lead
+2026-12-02T13:19:00-05:00,M0,lookup_data_sources,country=TZA,3,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:20:00-05:00,M0,lookup_data_sources,country=UGA,2,"tier medium; shareholders N, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:21:00-05:00,M0,lookup_data_sources,country=UKR,9,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:22:00-05:00,M0,lookup_data_sources,country=URY,3,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:23:00-05:00,M0,lookup_data_sources,country=UZB,5,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2022 - present)",lead
+2026-12-02T13:24:00-05:00,M0,lookup_data_sources,country=VNM,4,"tier medium; shareholders N, PEP Y, trade Y (Jan 2019 - present)",lead
+2026-12-02T13:25:00-05:00,M0,lookup_data_sources,country=XKX,0,0 country-specific sources,lead
+2026-12-02T13:26:00-05:00,M0,lookup_data_sources,country=YEM,3,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T13:27:00-05:00,M0,lookup_data_sources,country=ZAF,5,"tier medium; shareholders Y, PEP Y, trade N",lead
+2026-12-02T13:28:00-05:00,M0,lookup_data_sources,country=ZMB,0,0 country-specific sources,lead
+2026-12-02T13:29:00-05:00,M0,lookup_data_sources,country=GBR,30,"tier deep; shareholders Y, PEP Y, trade Y (Jan-Dec 2023 (sea) + HMRC traders list [sea only])",lead
+2026-12-02T13:30:00-05:00,M0,lookup_data_sources,country=USA,147,"tier deep; shareholders Y, PEP Y, trade Y (2021 - present [sea only, imports only]); response >100k chars, parsed from saved tool output",lead
+2026-12-02T13:31:00-05:00,M0,lookup_data_sources,country=SAU,5,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T13:32:00-05:00,M0,lookup_data_sources,country=ARE,12,"tier thin; shareholders Y, PEP N, trade N",lead
+2026-12-02T13:33:00-05:00,M0,lookup_data_sources,country=LUX,8,"tier deep; shareholders Y, PEP Y, trade Y (Jan 2023 - present)",lead
+2026-12-02T13:34:00-05:00,M0,lookup_data_sources,country=CYP,4,"tier deep; shareholders Y, PEP Y, trade Y (Feb 2023 - present [sea only])",lead
+2026-12-02,M1,search_entity_facets,Atlantic Grupa,20,HRV 3 hits; no risk-category buckets,pilot/atlantic-grupa
+2026-12-02,M1,search_entities,"""Atlantic Grupa""",9,target [sayari-id] (OIB/LEI/MBS),pilot/atlantic-grupa
+2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Grupa d.d.,1,"subs, parent Myberg, no d.d. shareholder list",pilot/atlantic-grupa
+2026-12-02,M1,find_beneficial_owners,[sayari-id],1,"Myberg d.o.o. only, no %",pilot/atlantic-grupa
+2026-12-02,M1,get_entity_profile,[sayari-id] Myberg d.o.o.,1,1 private founder; former legal rep PEP-flagged,pilot/atlantic-grupa
+2026-12-02,M1,traverse_network,[sayari-id] owner rels depth1 full,1,no record_id fields returned,pilot/atlantic-grupa
+2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Trade d.o.o.,1,operator; parent AG d.d.; 403 shipments sent,pilot/atlantic-grupa
+2026-12-02,M4,get_entity_summary,PEP_3 (Myberg former legal rep),1,pep true (Acuris),pilot/atlantic-grupa
+2026-12-02,M4,get_entity_profile,PEP_3,1,SOE supervisory board seat; no govt office in record,pilot/atlantic-grupa
+2026-12-02,M8,check_watchlist,[sayari-id] depth2,0,no sanctions/regulatory paths,pilot/atlantic-grupa
+2026-12-02,M4,check_watchlist,[sayari-id] depth2 pep=true,5,2 PEP board members; ADK; 2 SVN assoc.,pilot/atlantic-grupa
+2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Droga Kolinska,1,SVN operator; parent Atlantic Trade; 2659 shipments sent,pilot/atlantic-grupa
+2026-12-02,M4,get_entity_profile,PEP_1 (AG supervisory board),1,Acuris PEP; SOE boards,pilot/atlantic-grupa
+2026-12-02,M4,get_entity_profile,PEP_2 (AG former supervisory board),1,Acuris PEP; SOE boards,pilot/atlantic-grupa
+2026-12-02,M8,lookup_risk_factors,"pep_adjacent,soe_adjacent,reputational_risk_other(+historic),state_owned,owned_by_soe,controlled_by_mass_business_registration,eu_high_risk_third",8,definitions recorded,pilot/atlantic-grupa
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic"" shipper ADK",10000,FAILED: generic name match; unusable,pilot/atlantic-grupa
+2026-12-02,M7,search_buyers,Atlantic Droga Kolinska,17,Russia affiliates dominate,pilot/atlantic-grupa
+2026-12-02,M7,search_buyers,Atlantic Trade departure HRV,4,Podravka USA hit = low confidence (name noise),pilot/atlantic-grupa
+2026-12-02,M7,search_shipments,shipper Atlantic Trade receiver Podravka USA,4,FAILED: name filters not applied; unusable,pilot/atlantic-grupa
+2026-12-02,M1,search_entities,"""Atlantic Štark"" OR ""Atlantic Stark""",0,OR/phrase returns 0,pilot/atlantic-grupa
+2026-12-02,M1,search_entities,Atlantic Stark Beograd,9,registry node [sayari-id],pilot/atlantic-grupa
+2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Štark d.o.o.,1,100% ADK; UBO 1 person 50.2% (Serbia UBO registry),pilot/atlantic-grupa
+2026-12-02,M1,traverse_network,[sayari-id] export,2,no record_id,pilot/atlantic-grupa
+2026-12-02,M1,get_investigation_guidance,record_id for get_record,3,no method to surface record ids,pilot/atlantic-grupa
+2026-12-02,M6,get_upstream_supply_chain,[sayari-id] depth1,0,no imports recorded for ADK,pilot/atlantic-grupa
+2026-12-02,M6,search_trade_facets,"suppliers ""Atlantic Stark"" arrival SRB",8,mostly TUR suppliers,pilot/atlantic-grupa
+2026-12-02,M6,search_suppliers,"""Atlantic Stark"" arrival SRB",8,cocoa butter from Altinmarka (TUR),pilot/atlantic-grupa
+2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 compact",8,8 rows 2020-10..2021-07,pilot/atlantic-grupa
+2026-12-02,M7,search_suppliers,"""Droga Kolinska""",23,ADK export nodes; Atlantic Stark export node found,pilot/atlantic-grupa
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic Stark"" departure SRB",86,all to RUS 2022-02..2024-11; chocolate 1806.32,pilot/atlantic-grupa
+2026-12-02,M7,search_buyers,"""Atlantic Stark"" departure SRB",5,5 Russian buyers,pilot/atlantic-grupa
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic Cedevita"" OR ""Cedevita d.o.o.""",0,OR syntax unsupported,pilot/atlantic-grupa
+2026-12-02,M7,search_trade_facets,shipments Cedevita hs2106,47,VNM/RUS/USA arrivals 2019-2026,pilot/atlantic-grupa
+2026-12-02,M6,lookup_risk_factors,"exports_ilab_child_labor,meu_list_contractors,export_controls_adjacent,sanctioned_adjacent,psa_pep,forced_labor_xinjiang_origin_direct,imports_bis_high_priority_items",7,definitions recorded,pilot/atlantic-grupa
+2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 full limit1",1,shipment_id for get_record test,pilot/atlantic-grupa
+2026-12-02,M6,get_record,[sayari-id],0,ERROR invalid record_id format (needs source/hash),pilot/atlantic-grupa
+2026-12-02,M6,search_suppliers,OR query hs1801,0,OR syntax unsupported,pilot/atlantic-grupa
+2026-12-02,M6,search_trade_facets,suppliers OR query,0,OR syntax unsupported,pilot/atlantic-grupa
+2026-12-02,M3,search_entities,DEG - Deutsche Investitions- und Entwicklungsgesellschaft,53,DEG flagged state_owned (Acuris),pilot/atlantic-grupa
+2026-12-02T11:00:00-05:00,M1,get_investigation_guidance,franchise bottler system ubo_tracing,5,Sayari; generic guidance only; no bottler-specific entry,pilot/coca-cola-system
+2026-12-02T11:02:00-05:00,M1,search_entities,"""Coca-Cola Icecek"" Anonim Sirketi",25,Sayari; CCI main node chosen by TUR tax id + LEI,pilot/coca-cola-system
+2026-12-02T11:04:00-05:00,M1,find_beneficial_owners,CCI (WStpc),9,"Sayari; hop1 Anadolu Efes; deeper paths via PSA node, partial; no %",pilot/coca-cola-system
+2026-12-02T11:06:00-05:00,M1,get_entity_profile,CCI (WStpc),1,Sayari; operator; 20 directors/48 officers; no shareholders shown; no record ids,pilot/coca-cola-system
+2026-12-02T11:08:00-05:00,M1,traverse_network,CCI (WStpc) ownership rels depth1,1,Sayari; only subsidiary_of Anadolu Efes,pilot/coca-cola-system
+2026-12-02T11:10:00-05:00,M1,get_entity_profile,Anadolu Efes (IoFx),1,Sayari; brewer; NL BVs below; no upstream owner shown,pilot/coca-cola-system
+2026-12-02T11:12:00-05:00,M1,search_entities,"""Coca Cola Beverages Pakistan""",14,"Sayari; SECP node + trade nodes; flags soe_adjacent, psa_owned_by_regulatory_action_entity",pilot/coca-cola-system
+2026-12-02T11:14:00-05:00,M1,get_entity_profile,CCBPL SECP node (WXJ),1,"Sayari; Pakistan SECP; 6 directors (1 PEP by public office, Sayari pep=false); no shareholders",pilot/coca-cola-system
+2026-12-02T11:16:00-05:00,M1,find_beneficial_owners,CCBPL corpwatch node (LGVo4),25,Sayari; oversized; all TCCC US insiders via PSA; not used,pilot/coca-cola-system
+2026-12-02T11:18:00-05:00,M1,traverse_network,CCBPL (ySSX) ownership+PSA depth1,2,Sayari; subsidiary_of CCI (KAP node) and of TCCC; no %,pilot/coca-cola-system
+2026-12-02T11:20:00-05:00,M1,find_downstream_entities,CCI KAP node (81dKL) depth3,19,"Sayari; 18 subsidiaries incl Turkmenistan x2, Tajikistan, CCBPL, CCI International Holland BV",pilot/coca-cola-system
+2026-12-02T11:22:00-05:00,M1,get_entity_profile,CCI KAP node (81dKL),1,"Sayari; Turkey KAP: Anadolu Efes 40.12, TCCEC 20.09; CCBPL 99.34; CCI Holland 100",pilot/coca-cola-system
+2026-12-02T11:24:00-05:00,M1,traverse_network,CCI KAP node shareholders/subsidiaries depth1,22,Sayari; 3rd shareholder = Efpa,pilot/coca-cola-system
+2026-12-02T11:26:00-05:00,M1,get_entity_profile,Turkmenistan Coca-Cola Bottlers Ltd (MxbUN),1,"Sayari; KAP: CCI 59.5%, current",pilot/coca-cola-system
+2026-12-02T11:28:00-05:00,M1,get_entity_profile,Coca-Cola Beverages Tajikistan LLC (JwQF),1,Sayari; KAP: CCI 100%,pilot/coca-cola-system
+2026-12-02T11:30:00-05:00,M1,get_entity_profile,Turkmenistan Coca-Cola Bottlers (Zpgt),1,"Sayari; KAP: CCI 59.5%, former=true (older filing)",pilot/coca-cola-system
+2026-12-02T11:32:00-05:00,M1,get_entity_profile,Anadolu Efes KAP stub (rsl7),1,Sayari; shareholder_of CCI 40.12,pilot/coca-cola-system
+2026-12-02T11:34:00-05:00,M1,get_entity_profile,Efpa KAP stub (5xC9),1,Sayari; shareholder_of CCI 10.14,pilot/coca-cola-system
+2026-12-02T11:36:00-05:00,M1,search_entities,"""AG Anadolu Grubu Holding""",9,Sayari; 4 nodes; registry + LEI,pilot/coca-cola-system
+2026-12-02T11:38:00-05:00,M1,find_shortest_path,CCI -> AG Anadolu Grubu Holding,1,Sayari; only via shared auditor PwC; no ownership path in graph,pilot/coca-cola-system
+2026-12-02T11:40:00-05:00,M1,traverse_network,AG Anadolu KAP node (a4cm) depth2,5,Sayari; automotive subsidiaries only; no Anadolu Efes edge,pilot/coca-cola-system
+2026-12-02T11:42:00-05:00,M1,search_entities,"""Coca-Cola HBC Egypt"" OR ""...of Egypt""",0,Sayari; quoted OR syntax returned nothing,pilot/coca-cola-system
+2026-12-02T11:44:00-05:00,M1,search_entities,Coca-Cola HBC Egypt,18,Sayari; chose SItW (LEI + CR 327487),pilot/coca-cola-system
+2026-12-02T11:46:00-05:00,M1,find_beneficial_owners,CCHBC Egypt (SItW) companies,25,"Sayari; oversized; hop1 Coca-Cola HBC AG (CHE); hop2 Kar-Tess Holding (LUX), TCCC",pilot/coca-cola-system
+2026-12-02T11:48:00-05:00,M1,traverse_network,Coca-Cola HBC AG ownership depth1,2,"Sayari; Kar-Tess Holding, TCCC as beneficial owners; no %",pilot/coca-cola-system
+2026-12-02T11:50:00-05:00,M1,search_entities,Tonicorp,12,Sayari; Holding Tonicorp RUC 0992724919001,pilot/coca-cola-system
+2026-12-02T11:52:00-05:00,M1,get_entity_profile,Holding Tonicorp (WgC1),1,Sayari; Ecuador registry; holding co; 100 shareholders/901 BOs; private persons counted,pilot/coca-cola-system
+2026-12-02T11:54:00-05:00,M1;M3,find_beneficial_owners,Holding Tonicorp companies depth4,15,Sayari; BIESS (state_owned) shareholder; JV TONI S.L. beneficial owner,pilot/coca-cola-system
+2026-12-02T11:56:00-05:00,M1,get_entity_profile,JV TONI S.L. (T0Xu),1,Sayari; beneficial_owner_of Tonicorp; no % no parent,pilot/coca-cola-system
+2026-12-02T11:58:00-05:00,M1,search_entities,Equatorial Coca-Cola Bottling Company,35,"Sayari; ESP SL, CIF B61518064, LEI",pilot/coca-cola-system
+2026-12-02T12:00:00-05:00,M1,get_entity_profile,ECBC (Sd95),1,Sayari; Spain BORME; holding co; no shareholders in source,pilot/coca-cola-system
+2026-12-02T12:02:00-05:00,M1,search_entities,MCS Coca-Cola Mongolia,0,Sayari; ,pilot/coca-cola-system
+2026-12-02T12:04:00-05:00,M1,search_entity_facets,MCS Coca Cola,7,Sayari; trade + IP data only; no MNG registry,pilot/coca-cola-system
+2026-12-02T12:06:00-05:00,M1,search_entities,MCS Coca Cola,7,Sayari; MCS COCA-COLA LLC trade node,pilot/coca-cola-system
+2026-12-02T12:08:00-05:00,M4,check_watchlist,CCBPL SECP node pep depth2,0,Sayari; ,pilot/coca-cola-system
+2026-12-02T12:10:00-05:00,M4,check_watchlist,CCI pep depth2,24,Sayari; oversized; 23 sanctioned entities via trade links; 1 PEP via TCCC trade/manager path,pilot/coca-cola-system
+2026-12-02T12:12:00-05:00,M4,check_watchlist,Holding Tonicorp pep depth2,4,"Sayari; 4 PEPs = BIESS officers/directors, 2 hops",pilot/coca-cola-system
+2026-12-02T12:14:00-05:00,M4,check_watchlist,CCHBC Egypt pep depth2,0,Sayari; ,pilot/coca-cola-system
+2026-12-02T12:16:00-05:00,M4,check_watchlist,MCS Coca-Cola pep depth2,10,Sayari; oversized; sanctioned entities via trade (Mitsui); 0 PEP,pilot/coca-cola-system
+2026-12-02T12:18:00-05:00,M4,check_watchlist,ECBC pep depth2,0,Sayari; ,pilot/coca-cola-system
+2026-12-02T12:20:00-05:00,M8,lookup_risk_factors,"ids: soe_adjacent, owned_by_regulatory_action_entity, state_owned, pep_adjacent, ...",9,Sayari; debarred_* ids do not exist,pilot/coca-cola-system
+2026-12-02T12:22:00-05:00,M8,lookup_risk_factors,(all),738,Sayari; oversized; found sanctioned_xxx_world_bank/ebrd/iabd ids,pilot/coca-cola-system
+2026-12-02T12:24:00-05:00,M8,get_entity_summary,THE COCA-COLA COMPANY (VS1B),1,"Sayari; node conflated (Malaysia SDN BHD, Hostess); regulatory_action, law_enforcement_action flags",pilot/coca-cola-system
+2026-12-02T12:26:00-05:00,M1;M3,get_entity_profile,Holding Tonicorp relationships_limit 400,1,Sayari; BIESS % / dates not returned,pilot/coca-cola-system
+2026-12-02T10:00:00Z,M5,search_entities,Embotelladora del Fuerte,43,fragmented MEX nodes; picked RFC/LEI node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:02:00Z,M5,search_entities,Yoli de Acapulco,10,picked RFC node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:04:00Z,M5,search_entities,Embotelladora del Nayar,17,picked RFC/LEI node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:06:00Z,M5,search_entities,Propimex,405,output overflow; parsed from file,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:08:00Z,M5,search_entities,The Coca-Cola Company,500,picked LEI/SEC CIK node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:10:00Z,M5,search_entities,Bepensa Bebidas,111,picked RFC/LEI node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:12:00Z,M5,search_entities,Promotora de Marcas Nacionales,10,picked SIGER node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:14:00Z,M5,search_entities,Corporacion del Fuerte,25,picked SIGER/RNIE node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:16:00Z,M5,search_entities,Coca-Cola Icecek,42,picked tax id/LEI node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:18:00Z,M5,search_entities,Coca Cola Beverages Pakistan,14,picked NTN node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:20:00Z,M5,search_entities,Holding Tonicorp,4,picked RUC node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:22:00Z,M5,search_entities,Coca-Cola HBC AG,6,picked LEI/CHE UID node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:24:00Z,M5,search_entities,MCS Coca-Cola,7,picked MCS COCA-COLA LLC,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:26:00Z,M5,search_entities,Equatorial Coca-Cola Bottling,35,picked BORME/LEI node,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:28:00Z,M5,find_shortest_path,TCCC -> CCI,1,"1 edge ships_to (trade, not equity)",pilot/coca-cola-system-m5m6m7
+2026-12-02T10:30:00Z,M5,find_shortest_path,TCCC -> CCHBC AG,1,1 edge beneficial_owner_of,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:32:00Z,M5,find_shortest_path,TCCC -> Equatorial CC Bottling,0,HTTP 408 timeout,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:34:00Z,M5,find_shortest_path,TCCC -> CCBPL,1,1 edge ships_to (trade),pilot/coca-cola-system-m5m6m7
+2026-12-02T10:36:00Z,M5,find_shortest_path,TCCC -> Holding Tonicorp,0,HTTP 408 timeout,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:38:00Z,M5,find_shortest_path,TCCC -> MCS Coca-Cola LLC,0,HTTP 408 timeout,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:40:00Z,M5,find_beneficial_owners,CCI,1,Anadolu Efes only; TCCEC stake not in graph,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:42:00Z,M5,find_beneficial_owners,Holding Tonicorp,15,15 private persons only; no corporate parent,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:44:00Z,M5,find_beneficial_owners,CCBPL,15,subsidiary_of TCCC then 15 private insiders; output overflow,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:46:00Z,M5,find_beneficial_owners,Equatorial CC Bottling,0,none,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:48:00Z,M5,traverse_network,CCBPL ownership rels,0,invalid request (relationship names),pilot/coca-cola-system-m5m6m7
+2026-12-02T10:50:00Z,M5,find_beneficial_owners,Propimex,2,Coca-Cola FEMSA + FEMSA via possibly_same_as (partial_path),pilot/coca-cola-system-m5m6m7
+2026-12-02T10:52:00Z,M5,find_beneficial_owners,Bepensa Bebidas,1,Bepensa SA de CV subsidiary_of,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:54:00Z,M5,find_beneficial_owners,Embotelladora del Nayar,0,none,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:56:00Z,M5,find_beneficial_owners,Yoli de Acapulco,0,none,pilot/coca-cola-system-m5m6m7
+2026-12-02T10:58:00Z,M5,find_beneficial_owners,Cia Embotelladora del Fuerte,0,none,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:00:00Z,M5,find_beneficial_owners,Promotora de Marcas Nacionales,0,none,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:02:00Z,M5,find_shortest_path,Coca-Cola FEMSA -> TCCC,1,3-node path via shared person (director/registered agent); not equity,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:04:00Z,M5,get_entity_profile,CCHBC AG,1,no record_ids exposed; get_record not possible,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:16:00Z,M6,lookup_hs_codes,"1701,1702,3923,7612,2202",34,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:18:00Z,M6,lookup_risk_factors,8 ids,8,definitions quoted in flags.csv,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:20:00Z,M6,search_trade_facets,suppliers receiver CCI,181,no HS facet,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:22:00Z,M6,search_trade_facets,suppliers receiver CCBPL,371,no HS facet,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:24:00Z,M6,search_suppliers,receiver CCBPL hs3923,29,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:26:00Z,M6,search_suppliers,receiver CCBPL hs1702,4,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:28:00Z,M6,search_suppliers,receiver CCI hs3923,19,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:30:00Z,M6,search_suppliers,receiver CCI hs1702,3,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:32:00Z,M6,search_trade_facets,suppliers receiver Tonicorp,4,name filter fuzzy,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:34:00Z,M6,search_trade_facets,suppliers receiver MCS Coca-Cola,25,name filter fuzzy,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:36:00Z,M6,search_suppliers,receiver CCBPL hs1701,0,none found,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:38:00Z,M6,search_suppliers,receiver CCI hs7612,115,receiver match fuzzy; receiving entity unconfirmed,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:40:00Z,M7,search_trade_facets,buyers shipper CCI hs2202,53,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:42:00Z,M7,search_trade_facets,buyers shipper CCBPL hs2202,2,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:44:00Z,M7,search_trade_facets,buyers shipper Tonicorp,3,no HS filter,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:46:00Z,M7,search_trade_facets,buyers shipper MCS Coca-Cola,10,no HS filter; fuzzy,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:48:00Z,M7,search_buyers,shipper CCI hs2202,53,15 returned; 8 are natural persons,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:50:00Z,M7,search_buyers,shipper CCBPL hs2202,2,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:52:00Z,M7,search_shipments,shipper CCI hs2202,317,15 rows; several have CCI as buyer (fuzzy filter),pilot/coca-cola-system-m5m6m7
+2026-12-02T11:54:00Z,M7,search_buyers,shipper Tonicorp,3,no 2202; operator is Industrias Lacteas Toni,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:56:00Z,M6,search_suppliers,receiver Industrias Lacteas Toni hs17,8,,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:58:00Z,M6,search_suppliers,receiver MCS Coca-Cola hs17,0,none found,pilot/coca-cola-system-m5m6m7
+2026-12-02T11:05:00Z,admin,search_entities,noop,0,"accidental call, output discarded unread; no data used",pilot/coca-cola-system-m5m6m7
+2026-12-02T12:00:00-05:00,M1,search_entity_facets,Maspex,154,"POL 78, ROU 23; 152 companies/2 persons; risk buckets: regulatory_action 3, political_exposure 2",pilot/maspex
+2026-12-02T12:08:00-05:00,M1,search_entities,"""Maspex"" Wadowice",22,"Maspex Wadowice Sp. z o.o. (KRS 0000009227, legacy); Grupa Maspex node conflated (KRS 0000571274 + 0000898248)",pilot/maspex
+2026-12-02T12:12:00-05:00,M1,get_entity_profile,"[sayari-id] (Grupa Maspex, conflated trade node)",1,subsidiary_of GMW Partners; holds Kubus/Lubella/Lowicz trademarks; trade sent 878 / received 10,pilot/maspex
+2026-12-02T12:16:00-05:00,M1,find_beneficial_owners,[sayari-id],25,"paths via Maspex-GMW, Maspex Holding, GMW Partners to private persons; no %, no offshore node",pilot/maspex
+2026-12-02T12:20:00-05:00,M1,get_entity_profile,[sayari-id] (GMW Partners Sp. z o.o.),1,"KRS 0000697071, holding, reg 2017-09-28; 12 shareholders (persons); one at 16.47%",pilot/maspex
+2026-12-02T12:24:00-05:00,M1,traverse_network,GMW Partners has_shareholder depth1,12,"12 private individuals (11 POL, 1 DEU/POL); no pct on edges",pilot/maspex
+2026-12-02T12:28:00-05:00,M2,find_downstream_entities,GMW Partners depth2,36,36 entities POL/ROU/HUN/CZE/SVK/BGR; no offshore subsidiary,pilot/maspex
+2026-12-02T12:32:00-05:00,M1,get_entity_profile,"[sayari-id] (Maspex Holding S.A., fka GMW Holding S.A.)",1,"KRS 0000725647; 100% owned by GMW Partners; owns 99.9997% Grupa Maspex Sp. z o.o., 100% Maspex-GMW, 100% Maspex Food, 80.49% Maspex Romania",pilot/maspex
+2026-12-02T12:36:00-05:00,M1,get_entity_profile,[sayari-id] (Grupa Maspex Sp. z o.o.),1,"KRS 0000898248 reg 2021-04-30; 99.99967% Maspex Holding; 14 BO entries, 14 board",pilot/maspex
+2026-12-02T12:40:00-05:00,M1,traverse_network,Grupa Maspex has_shareholder depth3 export,5,confirms 3-hop chain to private persons,pilot/maspex
+2026-12-02T12:44:00-05:00,M1,get_entity_profile,[sayari-id] (Maspex Wadowice Sp. z o.o.),1,legacy entity KRS 0000009227; trademarks only; no shareholders in Sayari,pilot/maspex
+2026-12-02T12:52:00-05:00,M1,search_entities,"""GMW 3S""",1,"GMW 3S S.C.Sp, LUX RCS B198265, SOPARFI, reg 2015-07-10",pilot/maspex
+2026-12-02T12:56:00-05:00,M1,get_entity_profile,[sayari-id] (GMW 3S SCSp),1,no relationships in Sayari; source Luxembourg RESA,pilot/maspex
+2026-12-02T13:24:00-05:00,M8,lookup_risk_factors,8 ids,8,definitions recorded,pilot/maspex
+2026-12-02T13:28:00-05:00,M4/M8,check_watchlist,Maspex Holding S.A.,25,all hits 3-4 hop trade/forwarder paths; no PEP or sanctioned entity in ownership chain,pilot/maspex
+2026-12-02T13:32:00-05:00,M4,check_watchlist,GMW Partners pep=true depth3,11,only pep=True hit is a conflated pharma node via a trade path; no PEP among shareholders/officers,pilot/maspex
+2026-12-02T13:36:00-05:00,M6,search_trade_facets,shipments receiver_name=Maspex,4661,receiver filter matches either side; mostly Maspex outbound,pilot/maspex
+2026-12-02T13:40:00-05:00,M6,search_suppliers,tomato paste hs2002 receiver Maspex,10880,filter not applied; output unusable,pilot/maspex
+2026-12-02T13:44:00-05:00,M6,get_upstream_supply_chain,[sayari-id] (Maspex Food) depth1,8,Sugal PRT tomato paste 2026-04; Amcor TUR film; Indian/Vietnamese coffee extract; Indonesian cocoa,pilot/maspex
+2026-12-02T13:48:00-05:00,M6,get_upstream_supply_chain,[sayari-id] depth2,4,Federal Metal Printing MYS (tier2) flagged exports_ilab_forced_labor,pilot/maspex
+2026-12-02T13:52:00-05:00,M6,get_upstream_supply_chain,[sayari-id] risk=xinjiang direct,0,Xinjiang subtier entity not surfaced,pilot/maspex
+2026-12-02T13:56:00-05:00,M6,search_shipments,receiver Maspex departure CHN,0,no China-origin shipments to Maspex found,pilot/maspex
+2026-12-02T14:00:00-05:00,M6,search_shipments,receiver Maspex departure TUR,4,packaging films TUR->POL/ROU 2020,pilot/maspex
+2026-12-02T14:04:00-05:00,M6,search_shipments,receiver Maspex hs2009,3,all Maspex outbound (juice exports to UKR/IDN),pilot/maspex
+2026-12-02T14:08:00-05:00,M6,search_shipments,receiver Maspex hs1701,1,Maspex Food Lublin branch export of sugar to MYS 2025-12 (outbound),pilot/maspex
+2026-12-02T14:12:00-05:00,M7,search_trade_facets,shipper Maspex arrival RUS,863,2019-01 to 2025-03; 2202/1905/1704/1806/2101,pilot/maspex
+2026-12-02T14:16:00-05:00,M7,search_trade_facets,shipper Maspex arrival RUS date_from 2022-03-01,863,date filter not applied in facets,pilot/maspex
+2026-12-02T14:20:00-05:00,M7,search_shipments,shipper Maspex arrival RUS date_from 2023,2,"shipper is UAB Profisa (LTU), not a Maspex entity; 2025-03",pilot/maspex
+2026-12-02T14:24:00-05:00,M7,search_trade_facets,shipper GRUPA MASPEX arrival RUS,599,Maspex-named suppliers ~297 rows; third-party UAB Profisa 206,pilot/maspex
+2026-12-02T14:28:00-05:00,M7,search_shipments,shipper GRUPA MASPEX arrival RUS POL from 2022-03 export,3,"all post-2022 rows in sample shipped by UAB Profisa, 2024-08 to 2024-12",pilot/maspex
+2026-12-02T14:32:00-05:00,M7,search_trade_facets,shipper Maspex hs2202,1170,"arrivals UKR 458, RUS 224, GBR 133, MDA 115, USA 83, GHA 59, KAZ 50, TUR 17",pilot/maspex
+2026-12-02T14:36:00-05:00,M7,search_trade_facets,shipper Maspex hs2009,465,"UKR 240, RUS 104, MDA 49, USA 20, GHA 19, ROU 11, VNM 9, KAZ 8",pilot/maspex
+2026-12-02T14:40:00-05:00,M7,search_trade_facets,shipper Maspex hs1905,167,"RUS 97, DZA 23, MDA 21, UKR 21",pilot/maspex
+2026-12-02T14:44:00-05:00,M7,search_trade_facets,shipper Maspex hs2106,369,"TUR 150, UKR 90, VNM 56, UZB 14, RUS 10, COL 9, MDA 8",pilot/maspex
+2026-12-02T14:48:00-05:00,M8,find_downstream_entities,[sayari-id] (Tymbark-MWS Sp. z o.o.),2,Maspex Olympos Kft. (HUN) carries regulatory_action + reputational_risk_financial_crime(_breaking),pilot/maspex
+2026-12-02T14:52:00-05:00,M8,get_entity_profile,[sayari-id] (Maspex Olympos Kft.),1,100% Tymbark-MWS; source Acuris Risk Intelligence,pilot/maspex
+2026-12-02T15:04:00-05:00,M8,lookup_risk_factors,"financial_crime_breaking, basel_aml, cpi_score",3,definitions recorded,pilot/maspex
+2026-12-02T15:12:00-05:00,M6,search_shipments,shipper SUGAL receiver MASPEX full,1,"filter ignored; Sugal Chile -> USA rows, irrelevant",pilot/maspex
+2026-12-02T15:16:00-05:00,M1,get_record,[sayari-id],0,invalid: record_id needs source/hash; no record IDs surfaced by profile/traversal outputs,pilot/maspex
+2026-12-02T15:20:00-05:00,M1,get_entity_summary,[sayari-id],1,no record IDs in summary,pilot/maspex
+2026-12-02T10:00,M0,get_investigation_guidance,Bangladesh RJSC coverage (countries=BGD),0,No BGD-specific tradecraft entries,pilot/pran-rfl
+2026-12-02T10:01,M0,lookup_data_sources,country=BGD,1,Only source: Bangladesh Imports & Exports (Jan 2023-present) trade_data; no BGD company registry / PEP / enforcement source,pilot/pran-rfl
+2026-12-02T10:02,M1,search_entity_facets,PRAN,6088,BGD bucket 87; mostly THA/IND name noise,pilot/pran-rfl
+2026-12-02T10:03,M1,search_entities,"""Pran Dairy"" OR ""Pran Agro"" OR ""Mymensingh Agro"" OR ""PRAN-RFL""",0,Quoted OR syntax returned nothing,pilot/pran-rfl
+2026-12-02T10:04,M0,get_investigation_guidance,ownership tracing with trade-only home country (ubo_tracing),44,Generic: UBO traversal depends on registry completeness; trade data as alternate channel,pilot/pran-rfl
+2026-12-02T10:06,M1,search_entities,Pran Dairy Limited Bangladesh,13,"All PRAN DAIRY hits are trade-data name strings (sparse identifiers, some typed person); no registry node",pilot/pran-rfl
+2026-12-02T10:07,M1,search_entities,Pran Agro Limited,28,"Best node: Pran Agro Limited. (BGD TIN, PRAN RFL Center address, trade only); also SAM-registered node; Pran Habiganj Agro node",pilot/pran-rfl
+2026-12-02T10:08,M1,get_entity_profile,Pran Agro Limited. ([sayari-id]),1,"Only trade relationships (ships_to 260, receives_from 949); trade_count sent 27258 received 7826; no shareholders/officers",pilot/pran-rfl
+2026-12-02T10:09,M1,search_entities,Mymensingh Agro Limited,12,"Best node [sayari-id]: BGD TIN, PRAN RFL Centre + Mulgaon Kaligonj address",pilot/pran-rfl
+2026-12-02T10:10,M1,find_beneficial_owners,Pran Agro Limited. ([sayari-id]),0,No ownership edges in Sayari,pilot/pran-rfl
+2026-12-02T10:11,M1,get_entity_profile,Mymensingh Agro Limited ([sayari-id]),1,"Trade only: ships_to 103, receives_from 365; sent 5147 received 2283; no shareholders",pilot/pran-rfl
+2026-12-02T10:17,M8,lookup_risk_factors,"soe_adjacent, export_controls_adjacent, forced_labor_uflpa_origin_subtier_product_blueprint, forced_labor_xinjiang_origin_subtier, psa_imports_from_usa_bis_entity, exports_ilab_child_labor, psa_exports_ilab_child_labor, state_owned, regulatory_action",9,Definitions recorded,pilot/pran-rfl
+2026-12-02T10:18,M3,search_entities,Agricultural Marketing Company Limited PRAN AMCL,0,Listed group company AMCL (PRAN) not found,pilot/pran-rfl
+2026-12-02T10:19,M1,search_entities,Habiganj Agro Limited,27,"Best node [sayari-id] (BGD TIN, Olipur Shahjibazar Habiganj); flags incl exports_eudr_shipment_wood",pilot/pran-rfl
+2026-12-02T10:20,M7,search_trade_facets,shipments; query PRAN; shipper_name Pran Agro,10000,"Group-wide fuzzy: HS 190531/200989/190540/190590/190219/220299/170490/190410 lead; arrivals IND, SAU, MYS, GBR, USA, AUS, PHL, OMN, ARE, RUS...",pilot/pran-rfl
+2026-12-02T10:21,M7,search_buyers,"shipper Pran Agro Limited, departure BGD",512,"Top buyers: UAE free-zone consignees (Overseas Trading FZC; Emerging World FZC, many name variants), PRAN BEVERAGES (INDIA) PVT LTD, Pinnacle Foods (MYS), Double AA Halal (PHL)",pilot/pran-rfl
+2026-12-02T10:22,M1,get_entity_profile,PRAN BEVERAGES (INDIA) PRIVATE LIMITED ([sayari-id]),1,"India MCA registry node, reg 2010, Kolkata; 6 directors (private, counted), 1 officer; NO shareholder edges; receives 10527 shipments",pilot/pran-rfl
+2026-12-02T10:23,M7,get_entity_profile,OVERSEAS TRADING FZC ([sayari-id]),1,"Trade-only node; received 38604 shipments, sent 0; no registry/ownership; affiliation to PRAN not established in Sayari",pilot/pran-rfl
+2026-12-02T10:25,M7,search_trade_facets,shipments; shipper Habiganj Agro Limited; departure BGD,10000,HAL 23751 shipments; HS 1905/2009/1704/1902/1904; arrivals IND PHL SAU GBR MYS OMN ARE VNM USA...; fuzzy noise (garment HS) from other 'Habiganj' shippers,pilot/pran-rfl
+2026-12-02T10:26,M7,search_trade_facets,shipments; shipper Mymensingh Agro Limited; departure BGD,4932,Clean: MAL 4922; HS 2202 (drinks) + 2009 (juice) dominate; arrivals IND MYS AUS SAU PHL ARE OMN BTN KWT SGP...,pilot/pran-rfl
+2026-12-02T10:27,M7,search_trade_facets,shipments; shipper Pran Agro Limited; departure BGD,10000,"Clean: PAL 26573; HS 1902 noodles, 0910 spices, 1514 oil, 1704, 2001, 1904, 2009, 1905, 1806; arrivals IND SAU GBR AUS MYS USA ITA ARE OMN NLD...",pilot/pran-rfl
+2026-12-02T10:28,M7,search_trade_facets,shipments; shipper Pran Dairy Limited (no departure filter),10000,"Main PDL node [sayari-id] (sent 19162, received 15651); exports 1905/2009/1704/2202; imports incl 3302 flavourings, 4811 packaging",pilot/pran-rfl
+2026-12-02T10:29,M1,get_entity_profile,Pran Dairy Limited ([sayari-id]),1,"BGD TIN, BIN 000622051-0306, Bagpara Ghorasal Palash; flags incl regulatory_action, imports_from_usa_bis_entity, export_to_soe; trade-only relationships; suppliers incl PT Musim Mas-Fuji, Palmtop Sdn Bhd, Tetra Pak SEA",pilot/pran-rfl
+2026-12-02T10:30,M8,check_watchlist,Pran Dairy Limited (HtSJQ),0,"No watchlist paths at depth 1 (regulatory_action is entity-level, source not exposed)",pilot/pran-rfl
+2026-12-02T10:31,M8,get_entity_summary,Pran Dairy Limited (HtSJQ),1,Risk list confirms regulatory_action; no source detail,pilot/pran-rfl
+2026-12-02T10:32,M8,search_entity_facets,"""Pran Dairy Limited""",8,"8 entities; source_types incl risk_intelligence_data 5, adverse_media 4, government_procurement 1",pilot/pran-rfl
+2026-12-02T10:35,M6,search_suppliers,receiver Pran; arrival BGD; HS 1511,59,"Top 10 all Malaysian palm-oil refiners (Southern Edible Oil, Able Perfect, FGV IFFCO, Cargill Palm Products, Ikhasas, Unitata, Delima, Palmtop, KL Kepong Edible Oils, Mac World); all flagged exports_eudr_shipment_palm_oil + exports_ilab_child_labor + exports_ilab_forced_labor",pilot/pran-rfl
+2026-12-02T10:36,M6,search_suppliers,receiver Pran; arrival BGD; HS 0402,102,"Milk powder suppliers DK (BPI A/S), MYS (Promac), DEU, UKR, POL (Kaskat Dairy), LTU (Litamilk); no dairy-specific labour flag",pilot/pran-rfl
+2026-12-02T10:37,M6,search_suppliers,receiver Pran; arrival BGD; HS 1701,66,"Sugar: Indian refiners (Shri Dutt, Shree Renuka, Parry, Godavari, DML) flagged exports_ilab_child_labor (some exports_ilab_forced_labor); Sugar Australia; MSM Johor",pilot/pran-rfl
+2026-12-02T10:38,M6,search_suppliers,receiver Pran; arrival BGD; HS 1507,0,Not found in the sources searched,pilot/pran-rfl
+2026-12-02T10:39,M6,search_suppliers,receiver Pran; arrival BGD; HS 1101,0,Not found in the sources searched,pilot/pran-rfl
+2026-12-02T10:40,M7,search_shipments,"MAL -> MYS, HS 2202 (full, limit 2)",477,"Corridor confirmed: PRAN Lassi (HS 220210) Chattogram->Port Kelang, 2026-02-21, Malaysia customs source; shipment ids only",pilot/pran-rfl
+2026-12-02T10:41,M7,get_record,shipment id [sayari-id],0,Error: shipment ids are not record ids (record ids need 'source/hash'); trade hops cannot reach grade A via this interface,pilot/pran-rfl
+2026-12-02T10:42,M7,traverse_network,"MAL ships_to depth 1 (full, limit 3)",3,No record_id exposed on trade edges,pilot/pran-rfl
+2026-12-02T10:43,M6,lookup_risk_factors,"export_to_soe, exports_eudr_shipment_palm_oil, exports_ilab_forced_labor, owned_by_soe, exports_eudr_shipment_wood, imports_from_usa_bis_entity, eu_high_risk_third, owned_by_tcsp_keyword_risk, imports_ilab_child_labor, basel_aml, cpi_score",10,Definitions recorded (imports_ilab_child_labor not returned),pilot/pran-rfl
+2026-12-02T10:44,M4/M8,check_watchlist,Pran Agro Limited. depth 2,50,All 50 hits are 2-hop via shared suppliers (supplier also trades with listed party); no depth-1 hit; no PEP,pilot/pran-rfl
+2026-12-02T10:45,M4/M8,check_watchlist,Mymensingh Agro Limited depth 2,30,All 2-hop via suppliers; no depth-1; no PEP,pilot/pran-rfl
+2026-12-02T10:46,M4/M8,check_watchlist,Habiganj Agro Limited depth 2,50,All 2-hop via suppliers; no depth-1; no PEP,pilot/pran-rfl
+2026-12-02T10:49,M1,search_entities,Natore Agro Limited,14,[sayari-id] NATORE AGRO LIMITED (BGD) — IFC-named borrower of 31829; medium,pilot/pran-rfl
+2026-12-02T10:50,M1,search_entities,PRAN Agro Business Limited,1,[sayari-id] sparse trade string; low,pilot/pran-rfl
+2026-12-02T10:00,M1,get_investigation_guidance,family holding / TUR listed company (countries=TUR),4,TUR: no public UBO register; KAP/MKK shareholder data for listed cos,pilot/yildiz
+2026-12-02T10:01,M1,search_entities,"""Ülker Bisküvi Sanayi""",17,Primary node matched on TUR tax ID + LEI; 7 branch (Şube) nodes; fragmented duplicates,pilot/yildiz
+2026-12-02T10:02,M1,find_beneficial_owners,Ülker Bisküvi (primary node),2,pladis Foods Ltd (has_shareholder); Yıldız Holding (subsidiary_of),pilot/yildiz
+2026-12-02T10:03,M1,find_beneficial_owners,Ülker Bisküvi (MERSIS registry node),2,Same two parents via possibly_same_as path,pilot/yildiz
+2026-12-02T10:04,M1,get_entity_profile,Ülker Bisküvi (primary node),1,"20 subsidiaries incl. pladis Gulf FZE 100%, Food Manufacturers Co (SAU) 55%; officers counted only",pilot/yildiz
+2026-12-02T10:05,M1,traverse_network,Ülker Bisküvi rel=shareholder/subsidiary_of/BO depth1 full,7,No record_id fields exposed,pilot/yildiz
+2026-12-02T10:06,M1,get_entity_profile,PLADIS FOODS LIMITED (KAP node),1,shareholder_of Ülker Bisküvi 47.23% (source Turkey KAP),pilot/yildiz
+2026-12-02T10:07,M1,find_beneficial_owners,Yıldız Holding A.Ş.,0,No shareholders of Yıldız Holding in Sayari,pilot/yildiz
+2026-12-02T10:08,M1,get_entity_profile,SABOURNE INVESTMENTS LIMITED (UK),1,UK side vehicle; PSC Pladis Foods Ltd 50-75%,pilot/yildiz
+2026-12-02T10:09,M1,get_entity_profile,Pladis Foods Limited (UK 09295357),1,Shareholder UMV Global Food Investments Ltd 100%; PSC = 1 private individual,pilot/yildiz
+2026-12-02T10:10,M1,get_entity_profile,Yıldız Holding A.Ş.,1,Holding co; no shareholder edges; board/officers private (counted),pilot/yildiz
+2026-12-02T10:11,M1,find_beneficial_owners,Pladis Foods Limited (UK),2,1 private individual (PSC) + UMV Global Food Investments Ltd,pilot/yildiz
+2026-12-02T10:12,M1,get_entity_profile,UMV GLOBAL FOOD INVESTMENTS LIMITED,1,"Dead end: no upstream owner, no identifiers",pilot/yildiz
+2026-12-02T10:13,M1,traverse_network,Ülker Bisküvi export mode,2,Testing for record IDs: none,pilot/yildiz
+2026-12-02T10:14,M1,find_shortest_path,Ülker Bisküvi -> Pladis Foods Ltd (UK),1,Path via Sabourne (former PSC); KAP pladis node not merged with UK node,pilot/yildiz
+2026-12-02T10:15,M3,get_entity_profile,"FOOD MANUFACTURERS COMPANY (pladis Arabia, SAU)",1,soe_adjacent; has_shareholder Seaborn Investments Ltd (CYM) 55%,pilot/yildiz
+2026-12-02T10:16,M1,search_entities,Ulker Kazakhstan,0,No hits,pilot/yildiz
+2026-12-02T10:17,M3,traverse_network,Food Manufacturers Co shareholders depth1,6,"Shareholders: Seaborn (CYM), Dallah Al Barakah Holding (private SAU), 2 private persons; Ülker subsidiary_of",pilot/yildiz
+2026-12-02T10:18,M1,search_entity_facets,Ulker Kazakhstan OR ... (Cyrillic),0,OR syntax returned nothing,pilot/yildiz
+2026-12-02T10:19,M1,search_entities,Hamle Company Kazakhstan,6,ТОО ИП Хамле Компани ЛТД BIN 960840002423 + 5 branches,pilot/yildiz
+2026-12-02T10:20,M1,find_beneficial_owners,Hamle Company LLP (KAZ),2,possibly_same_as pladis Kazakhstan -> subsidiary_of Ülker Bisküvi -> pladis Foods / Yıldız,pilot/yildiz
+2026-12-02T10:21,M1,search_entities,"""Biskot Bisküvi Gıda""",10,"Only trade-name nodes, no registry node; low",pilot/yildiz
+2026-12-02T10:22,M1,search_entities,"""Ülker Çikolata Sanayi""",1,"Registry node, tax ID present",pilot/yildiz
+2026-12-02T10:23,M1,find_beneficial_owners,Ülker Çikolata Sanayi A.Ş.,2,subsidiary_of Ülker Bisküvi -> pladis Foods / Yıldız,pilot/yildiz
+2026-12-02T10:24,M8,check_watchlist,Ülker Bisküvi (default),25,All hits = 2-hop trade counterparties of suppliers (sanctioned RUS etc); no ownership/officer hits,pilot/yildiz
+2026-12-02T10:25,M8,check_watchlist,Yıldız Holding (default),25,All hits 2-3 hop trade-network; not attributed,pilot/yildiz
+2026-12-02T10:26,M4,check_watchlist,Ülker Bisküvi pep=true depth2,15,PEP hits only via suppliers' owners/boards (trade links); none among Ülker officers/shareholders,pilot/yildiz
+2026-12-02T10:27,M4,check_watchlist,Yıldız Holding pep=true depth2,2,Only trade-network sanctioned entities; no PEP among officers,pilot/yildiz
+2026-12-02T10:28,M6,search_trade_facets,shipments receiver_name=Ulker Biskuvi,10000,receiver filter fuzzy; mixed import/export,pilot/yildiz
+2026-12-02T10:29,M6,search_suppliers,cocoa receiver=Ulker Biskuvi hs=18,699,"Filters not applied (76,915 total); discarded",pilot/yildiz
+2026-12-02T10:30,M6,get_upstream_supply_chain,"Ülker Bisküvi product=1801-1805,1511,1513,1701,1101 depth1",18,18 direct suppliers; product per supplier not itemised,pilot/yildiz
+2026-12-02T10:31,M6,search_shipments,cocoa receiver=ULKER BISKUVI SANAYI hs=1804 arr=TUR,9,receiver filter not applied (other TUR buyers); discarded,pilot/yildiz
+2026-12-02T10:32,M6,search_shipments,"""ULKER BISKUVI"" hs=1804 arr=TUR",0,Zero,pilot/yildiz
+2026-12-02T10:33,M6,search_shipments,ULKER shipper=ECOM AGROTRADE,7,Shipper filter not applied; showed pladis Kazakhstan label for KAZ node,pilot/yildiz
+2026-12-02T10:34,M7,traverse_network,Ülker Bisküvi ships_to depth1,20,"Group buyers: United Biscuits UK, UB France, Hamle (KAZ); also machinery returns",pilot/yildiz
+2026-12-02T10:35,M7,search_trade_facets,ULKER dep=TUR hs=1905,10000,"Keyword ""ULKER"" (brand) shipments; arrival buckets; 2019-01 to 2026-08",pilot/yildiz
+2026-12-02T10:36,M7,find_beneficial_owners,ISTANBUL GIDA DIS TIC.A.S. (top 1905/1806 shipper),0,No owner in Sayari; group link unconfirmed,pilot/yildiz
+2026-12-02T10:37,M7,search_trade_facets,ULKER dep=TUR hs=1806,10000,Arrival buckets; 2019-01 to 2026-08,pilot/yildiz
+2026-12-02T10:38,M7,search_trade_facets,ULKER dep=TUR hs=1704,2172,Arrival buckets; 2019-01 to 2026-08,pilot/yildiz
+2026-12-02T10:39,M8,lookup_risk_factors,10 flag ids,10,Definitions recorded in flags.csv,pilot/yildiz
+2026-12-02T10:40,M8,get_entity_summary,UNITED BISCUITS UK LIMITED (UK 02506007),1,regulatory_action flag; underlying action not retrieved,pilot/yildiz
+2026-12-02T10:41,M1,get_entity_summary,pladis Gulf FZE,1,"Free-zone company (type FZ), country tag TUR, source KAP; jurisdiction of FZ not stated",pilot/yildiz
+2026-12-02,M1,search_entity_facets,Almarai,987,"political_exposure 21, owned_by_soe 9; JOR/SAU/ARE dominant",phase2/almarai
+2026-12-02,M1,search_entities,"""Almarai Company"" Saudi",12,Plant/consignee nodes only,phase2/almarai
+2026-12-02,M1,search_entities,CR 1010084223,2,"Almarai Co., Ltd. matched on CR + LEI",phase2/almarai
+2026-12-02,M1,get_entity_profile,ALMARAI_SA,1,"has_shareholder Sultan Holding 23.7%; owned_by_soe, former_soe, pep_adjacent, reputational_risk_other_historic; 13 shareholders, 33 subsidiaries",phase2/almarai
+2026-12-02,M3,"traverse_network(has_shareholder,has_beneficial_owner) full depth2",ALMARAI_SA,38,"Hop1: Sultan Holding, Savola (BO), PIF, Al Muhaidib & Sons, individuals; Savola holders incl. GOSI (state_owned), Hassana; no % on edges",phase2/almarai
+2026-12-02,M1,search_entities,"""International Dairy and Juice""",8,"IDJ Ltd (BMU), IDJ (Egypt) Ltd, IDJ Dubai Ltd",phase2/almarai
+2026-12-02,M1,get_entity_profile,IDJ_EGY,1,shareholder ALM_INV_HOLD_BHR 100% (current); ALMARAI_SA 52% (former); parent of BEYTI,phase2/almarai
+2026-12-02,M1,get_entity_profile,IDJ_BMU,1,ALMARAI_SA 52% (former); Cedar Rose,phase2/almarai
+2026-12-02,M4,check_watchlist,ALMARAI_SA depth2,3,"3 OFAC SDN entities reached via SABIC linked_to -> ships_to; spurious path, not a group link",phase2/almarai
+2026-12-02,M7,search_trade_facets(shipments),Beyti,579,Free-text noisy (Turkish namesakes); not used,phase2/almarai
+2026-12-02,M7,"traverse_network(ships_to,receives_from)",BEYTI,0,No trade on registry node,phase2/almarai
+2026-12-02,M7,search_shipments,International Company for Agro Industrial Projects Beyti dep EGY,4,"flavored milk, Beyti/Almarai fruit drinks to GHA, UZB, SWE 2025",phase2/almarai
+2026-12-02,M7,search_trade_facets(shipments),same query dep EGY,90,"GHA 78, SWE 5, UZB 4, BEL 2, NLD 1; 2023-02-11 to 2025-12-04",phase2/almarai
+2026-12-02,M6,traverse_network(receives_from),BEYTI_TRADE,3,"Havero Hoogwegt (NLD), Arshine Food Additives (CHN), Shanghai Dewang Aluminum (CHN)",phase2/almarai
+2026-12-02,M2,find_downstream_entities depth2,ALMARAI_SA,40,"Bahrain holdings, IDJ Bermuda, Fondomonte Argentina, bakeries, UAE, Oman; conflated Zain telecom and Lebanese names",phase2/almarai
+2026-12-02,M3,search_entities,"""Saudi Agricultural and Livestock Investment Company""",4,SALIC flagged state_owned; CR 1010333057,phase2/almarai
+2026-12-02,M8,lookup_risk_factors,11 ids,11,Definitions quoted in flags.csv (shared across 3 groups),phase2/almarai
+2026-12-02,M2,search_entities,ALMARAI trademark,0,,phase2/almarai
+2026-12-02,M2,traverse_network(owner_of),ALMARAI_SA,0,No IP on this node,phase2/almarai
+2026-12-02,M2,search_entities,"""7DAYS"" Chipita",1,MARCIA mark,phase2/almarai
+2026-12-02,M2,get_entity_profile,TM_7DAYS_MEX,1,owner Chipita S.A.,phase2/almarai
+2026-12-02,M2,find_downstream_entities,AG_DD,30,thin: Cedevita direct; ADK/Atlantic Trade only as path nodes; Waterdrop minority,phase2/atlantic-grupa
+2026-12-02,M2-brands,search_entities,Cedevita,31,13 IP entities,phase2/atlantic-grupa
+2026-12-02,M2-brands,get_entity_profile,TM_CEDEVITA_US,1,owner Atlantic Cedevita,phase2/atlantic-grupa
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),AG_DD,2,MELEM,phase2/atlantic-grupa
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ADK,~40,"Argeta, Cockta, Donat, Bebi, Jupi",phase2/atlantic-grupa
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),STARK,0,,phase2/atlantic-grupa
+2026-12-02,M1,search_entities,Barilla Holding Società per Azioni,0,,phase2/barilla
+2026-12-02,M1,search_entity_facets,Barilla Holding,19,LUX 2; IP data 2,phase2/barilla
+2026-12-02,M1,search_entities,Barilla Holding,19,"BARILLA_HOLDING (ITA), BARILLA_INTL_BV (NLD), BARILLA_LUX (LUX B39953); namesakes",phase2/barilla
+2026-12-02,M1,get_entity_profile,BARILLA_HOLDING,1,socio unico 100% = family S.a.p.A.; 85% of Barilla Iniziative,phase2/barilla
+2026-12-02,M1,search_entities,"""Barilla G. e R. Fratelli""",77,"BGR_SPA (CF 01654010345, LEI)",phase2/barilla
+2026-12-02,M1,find_beneficial_owners,BGR_SPA depth5,15,BIBV (NLD) shareholder; Barilla Iniziative <- Gafina BV + Barilla Holding <- family S.a.p.A. <- 7 private family members + 2 fiduciary cos,phase2/barilla
+2026-12-02,M1,traverse_network,BGR_SPA shareholder/subsidiary_of depth2,3,no % in Sayari,phase2/barilla
+2026-12-02,M5,search_entities,Barilla México S.A. de C.V.,3,BARILLA_MEX (RFC BME970701R11),phase2/barilla
+2026-12-02,M2,get_entity_profile,BARILLA_MEX,1,"37 IMPI trademarks (Yemina, Vesta...); Herdez HQ address; 4,901 shipments received",phase2/barilla
+2026-12-02,M1,get_entity_profile,BARILLA_LUX,1,Memorial C only; no relationships,phase2/barilla
+2026-12-02,M2,find_downstream_entities,BGR_SPA depth2,40,more available,phase2/barilla
+2026-12-02,M7,search_trade_facets,shipments shipper Barilla G e R Fratelli,10000,"name filter loose; BGR-matched supplier rows 3,756",phase2/barilla
+2026-12-02,M4,check_watchlist,BGR_SPA pep depth2,20,1 direct linked PEP; 11 via investee boards; rest trade noise,phase2/barilla
+2026-12-02,M8,lookup_risk_factors,12 ids (shared),12,definitions used in all four groups,phase2/barilla
+2026-12-02,M8,check_watchlist,GSC_SL (logged under grupo-siro),0,(see grupo-siro),phase2/barilla
+2026-12-02,M1,search_entities,"""Pandurata Alimentos""",116,Matriz CNPJ 70.940.994/0001-01 + ~98 branches; trade/IP activity sits on branch-0081 node,phase2/bauducco
+2026-12-02,M1,get_entity_profile,PAND_ALIM,1,has_shareholder PAND_PART 99.99%; 2 legal reps; 98 branches; Receita/Equifax,phase2/bauducco
+2026-12-02,M1,find_beneficial_owners,PAND_ALIM,5,5 private persons via PAND_PART and BEDECE,phase2/bauducco
+2026-12-02,M1,get_entity_profile,PAND_PART,1,3 private shareholders 34/33/33%; shareholder_of 6 group cos,phase2/bauducco
+2026-12-02,M2,find_downstream_entities,PAND_PART,50,Dominated by branches; truncated; replaced by traverse shareholder_of,phase2/bauducco
+2026-12-02,M2,traverse_network(shareholder_of),PAND_PART,10,10 Brazilian legal entities (no foreign subsidiaries via Receita),phase2/bauducco
+2026-12-02,M6,traverse_network(receives_from),PAND_ALIM_TRADE,31,"31 suppliers incl. TUR dried fruit, COL veg fats, PRY, USA raisins",phase2/bauducco
+2026-12-02,M6,search_shipments,Pandurata dep TUR,5,"77 rows; raisins 2022, dried apricots 2022, wafer machinery 2024",phase2/bauducco
+2026-12-02,M7,traverse_network(ships_to),PAND_ALIM_TRADE,87,87 buyers in ~30 countries incl. related US entities,phase2/bauducco
+2026-12-02,M7,search_trade_facets(shipments),Pandurata dep BRA,2846,"arrival USA 1157, COL 595, PER 275, PRY 252, BOL 172, ECU 168; HS 1905 dominant; 2004-10 to 2026-11",phase2/bauducco
+2026-12-02,M2,get_entity_profile,BAUD_FOODS_US,1,"Florida inc. 2004, inactive; 1977 received shipments; no shareholder data",phase2/bauducco
+2026-12-02,M4,check_watchlist,PAND_ALIM depth2,0,No sanctions/PEP paths,phase2/bauducco
+2026-12-02,M0,lookup_data_sources,"BRA,EGY,SAU",9,No BRA IP registry; Receita gives partial ownership; CGU PEP list,phase2/bauducco
+2026-12-02,M2,search_entity_facets,Bauducco,644,33 intellectual_property entities; regulatory_action 2,phase2/bauducco
+2026-12-02,M2,search_entities,Bauducco,100,IP nodes in USA/CAN/MEX/CHN/IND,phase2/bauducco
+2026-12-02,M2,get_entity_profile,TM_BAUD_MEX,1,owner PAND_ALIM_TRADE (MARCIA),phase2/bauducco
+2026-12-02,M2,get_entity_profile,TM_BAUD_USA,1,owner PAND_ALIM_TRADE (USPTO),phase2/bauducco
+2026-12-02,M2,traverse_network(owner_of),PAND_ALIM_TRADE,30,"30 marks: Bauducco, Visconti, Chocottone, Casa Bauducco, Gran Natale etc.",phase2/bauducco
+2026-12-02,M7,search_trade_facets(shipments),Pandurata BRA->COL date_from 2023-11-01,595,"date filter not applied by tool (same 595 total, earliest 2004); latest COL row 2025-10-25",phase2/bauducco
+2026-12-02,M1,search_entity_facets,"""CMI Alimentos"" OR ""Corporacion Multi Inversiones"" OR ...",0,OR syntax returns 0 (S005),phase2/cmi
+2026-12-02,M1,search_entity_facets,"""CMI Alimentos""",26,"MEX 11, ESP 6, CRI 4, GTM 2, LUX 1, PAN 1, ECU 1",phase2/cmi
+2026-12-02,M1,search_entities,"""CMI Alimentos""",26,"ESP holding (borrower), PAN branch, LUX node, GTM RGAE node, CRI nodes, unrelated MEX same-names",phase2/cmi
+2026-12-02,M1,get_entity_profile,CMI_ALIM_GLOBAL (Accumin),1,"Madrid, active 2026-11-03; 20 managers (not listed)",phase2/cmi
+2026-12-02,M1,get_entity_profile,CMI_ALIM_GLOBAL_BORME,1,former name Operaciones Pecuarias DIP Holding SL; socio unico PRIVATE FOUNDATION ISA 100%; admin CMI Hispania SL; absorbed IPAH and OPMM,phase2/cmi
+2026-12-02,M1,get_entity_profile,PF_ISA_ES,1,sole shareholder of 3 Madrid holding SLs,phase2/cmi
+2026-12-02,M1,search_entities,foundation ISA variants with OR,0,OR syntax unsupported,phase2/cmi
+2026-12-02,M1,search_entities,"""Private Foundation ISA""",5,4 BORME-derived ESP nodes + 1 Curacao registry node (mass_address_usage),phase2/cmi
+2026-12-02,M1,get_entity_profile,PF_ISA_CUW,1,Curacao Business Registry; Pareraweg 45; no relationships,phase2/cmi
+2026-12-02,M1/M2,get_entity_profile,CMI_HISPANIA,1,"administrator/liquidator of CMI divisional holdings (energy, construction, finance)",phase2/cmi
+2026-12-02,M2,search_entities,"""CMI IP HOLDING""",5,LUX (RCS B191600) and ESP (H M 549246) nodes,phase2/cmi
+2026-12-02,M2,traverse_network,CMI_IP_LUX depth 1,50,"7 beneficial owners (Luxembourg RBE, private) + trademark ownership (IMPI, USPTO, CIPO)",phase2/cmi
+2026-12-02,M2,get_entity_profile,CMI_IP_LUX,1,"IP leasing; owner_of 109 IP records; sources Lux RBE, RESA, IMPI, USPTO, CIPO",phase2/cmi
+2026-12-02,M4,check_watchlist,CMI_IP_LUX depth 2,0,none of 7 beneficial owners PEP-flagged or sanctioned within 2 hops,phase2/cmi
+2026-12-02,M2,search_entities,"""PROCESADORA NACIONAL DE ALIMENTOS""",32,Pronaca RUC 1790319857001,phase2/cmi
+2026-12-02,M2,find_beneficial_owners,PRONACA,8,shareholders: Industria Pecuaria Andina Holding SL; Proteinas y Granos Andinos Holding SL; La Estancia Investment Holding SL; links to CMI Alimentos Global SL,phase2/cmi
+2026-12-02,M2,traverse_network,PRONACA has_shareholder/has_beneficial_owner,4,+ Pronaca-ECU Holding SAS; no %,phase2/cmi
+2026-12-02,M1,get_entity_profile,MX CMI ALIMENTOS DE MEXICO SA DE CV,1,"Guadalajara meat-products co with 3 Mexican individual shareholders: unrelated same-name, excluded",phase2/cmi
+2026-12-02,M0,lookup_data_sources,GTM,2,only RGAE (state-supplier registry) and Congress deputies; no shareholder registry,phase2/cmi
+2026-12-02,M9,get_entity_profile,CMI_ALIM_GTM,1,"CMI Alimentos SA (ex Los Dorados SA), NIT 698827K, CMI HQ address; source RGAE (state-supplier registry)",phase2/cmi
+2026-12-02,M2,search_entities,"""MOLINOS MODERNOS""",23,"GTM trade node (NIT 729329, LEI); ESP divisional holding; HND, COL, PAN entities; MX trademarks",phase2/cmi
+2026-12-02,M6,get_upstream_supply_chain,MOLINOS_GTM depth 1,54,"machinery, flavours, seasonings, enzymes; no wheat rows",phase2/cmi
+2026-12-02,M7,traverse_network,MOLINOS_GTM ships_to,37,"buyers in MEX, PAN (Bimbo), USA/PRI, NIC, French Antilles, CAN; PepsiCo",phase2/cmi
+2026-12-02,M8,check_watchlist,MOLINOS_GTM depth 2,5,"sanctioned RUS/CUB entities only via shared suppliers (Buhler, Sinotrans); discarded",phase2/cmi
+2026-12-02,M8,lookup_risk_factors,5 flag ids,5,definitions recorded (shared with naturasol),phase2/cmi
+2026-12-02,M2,find_downstream_entities,CCI (main node),4,2 subsidiaries + 2 branches only,phase2/coca-cola-system
+2026-12-02,M2,find_downstream_entities,AG_ANADOLU,50,"first page; continue available, not fetched; mostly non-food",phase2/coca-cola-system
+2026-12-02,M2,find_downstream_entities,CCI_KAP,19,"KAP subsidiary list incl. CCBPL, TKM, TJK, CCI Holland",phase2/coca-cola-system
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),CCI (main node),0,,phase2/coca-cola-system
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),TONICORP,0,,phase2/coca-cola-system
+2026-12-02,M2-brands,search_entities,DAMLA,60,no IP entity,phase2/coca-cola-system
+2026-12-02,M2-brands,search_entities,CAPPY,40,no IP entity; wasted call,phase2/coca-cola-system
+2026-12-02,DQ-check,"traverse_network(subsidiary_of/has_shareholder, full)",CCBPL,2,subsidiary_of CCI_KAP and TCCC; no %/dates,phase2/coca-cola-system
+2026-12-02,M1,search_entity_facets,Danube Foods,72,SRB 3; NLD; adverse media 1,phase2/danube-foods
+2026-12-02,M1,search_entities,"""Danube Foods""",7,DANUBE_FOODS_BV (NLD KvK 34180508); Acuris node SRB with reputational_risk_other,phase2/danube-foods
+2026-12-02,M1,get_entity_profile,DANUBE_FOODS_BV,1,NLD holding (reg 2002-10-14); has_shareholder ADRIATIC_LUXCO2 100%; NL UBO register: MEP_IMPULSE_TOPCO; director TMF Management; 14 directors,phase2/danube-foods
+2026-12-02,M1,find_beneficial_owners,DANUBE_FOODS_BV,1,MEP_IMPULSE_TOPCO (LUX) only,phase2/danube-foods
+2026-12-02,M2,find_downstream_entities,DANUBE_FOODS_BV,0,no subsidiaries recorded in Sayari,phase2/danube-foods
+2026-12-02,M1,get_entity_profile,ADRIATIC_LUXCO2,1,LUX Soparfi reg 2015-02-05; shareholder Adriatic Lux MidCo; 100% of DFG BV and (former) 100% Clates Holding BV; legal successor of Adriatic Bidco BV; BO MEP_IMPULSE_TOPCO,phase2/danube-foods
+2026-12-02,M1,get_entity_profile,MEP_IMPULSE_TOPCO,1,"LUX reg 2022-09-19 (fka MEP Shelfco XII); BO of Adriatic Luxco, Adriatic Lux MidCo, Adriatic Luxco 2, MEP Impulse Midco, DFG BV, Clates (former)",phase2/danube-foods
+2026-12-02,M1,search_entities,Imlek Padinska Skela,2,IMLEK_AD matched SRB MB+PIB+ISIN,phase2/danube-foods
+2026-12-02,M1,find_beneficial_owners,IMLEK_AD,3,shareholders ADRIATIC_LUXCO2 (SRB node) and VELATTE_BIDCO; BO 1 private person (SRB UBO register),phase2/danube-foods
+2026-12-02,M1,traverse_network,IMLEK_AD shareholder rels,3,same 3; no %,phase2/danube-foods
+2026-12-02,M1,get_entity_profile,VELATTE_BIDCO,1,Serbia Central Depository: Velatte Bidco holds 100% of Imlek AD (current),phase2/danube-foods
+2026-12-02,M2,search_entities,Bambi Požarevac,9,BAMBI_AD matched MB/PIB/ISIN,phase2/danube-foods
+2026-12-02,M2,search_entities,Knjaz Miloš Aranđelovac,6,KNJAZ_MILOS_AD matched MB/LEI/ISIN,phase2/danube-foods
+2026-12-02,M2,find_beneficial_owners,BAMBI_AD,8,"shareholder Coca-Cola HBC Srbija doo -> CC Beverages Holdings II BV (NLD) -> Kar-Tess Holding (LUX) / TCCC (partial path, possibly_same_as hop); 3 private BO persons",phase2/danube-foods
+2026-12-02,M2,find_beneficial_owners,KNJAZ_MILOS_AD,3,shareholder Knjaz Milos Holdings BV; 2 private BO persons (SRB UBO register),phase2/danube-foods
+2026-12-02,M8,get_entity_summary,DANUBE_FOODS_ACURIS,1,Acuris node 'Danube Foods Group' SRB: reputational_risk_other + _historic; underlying article not exposed,phase2/danube-foods
+2026-12-02,M8,check_watchlist,IMLEK_AD depth2,0,no sanctions/PEP/regulatory paths,phase2/danube-foods
+2026-12-02,M7,traverse_network,IMLEK_AD ships_to/receives_from,0,no trade on registry node,phase2/danube-foods
+2026-12-02,M6,get_upstream_supply_chain,BAMBI_AD,0,no trade on registry node,phase2/danube-foods
+2026-12-02,M7,traverse_network,BAMBI trade-name node ships_to,0,none,phase2/danube-foods
+2026-12-02,M7,traverse_network,KNJAZ_MILOS_AD ships_to/receives_from,10,"ships_to 2 RUS distributors (Omsk; Moscow), 5 USA importers, 1 CAN; receives_from RUS refrigeration-equipment co and TUR metal fabricator; no dates/HS returned",phase2/danube-foods
+2026-12-02,M1,search_entity_facets,Doğuş Çay,42,TUR 24; soe_adjacent 3; political_exposure 3,phase2/dogus
+2026-12-02,M1,search_entities,"""Doğuş Çay""",34,DOGUS_CAY matched on LEI/MERSIS/tax ID; many factory branches (Rize/Ordu/Aksaray),phase2/dogus
+2026-12-02,M1,get_entity_profile,DOGUS_CAY (LEI node),1,LEI-only node; no relationships,phase2/dogus
+2026-12-02,M1,get_entity_profile,DOGUS_CAY_IST,1,Istanbul CoC + Trade Registry Gazette; 8 factory branches; 2 officers (private); soe_adjacent; trade sent 5009 recv 606; no shareholders,phase2/dogus
+2026-12-02,M1,search_entities,"""Karakan Yatırım Holding""",2,KARAKAN_HOLDING matched tax ID; same address as DOGUS_CAY_IST,phase2/dogus
+2026-12-02,M1,get_entity_profile,KARAKAN_HOLDING,1,reg 2011-04-18 holding; 6 former board members (5 share one family surname; private); no shareholding links in Sayari,phase2/dogus
+2026-12-02,M1,search_entities,"""Doğuş Holding Anonim Şirketi""",8,DOGUS_HOLDING (Şahenk conglomerate) for disambiguation,phase2/dogus
+2026-12-02,M1,find_shortest_path,DOGUS_CAY_IST -> DOGUS_HOLDING,0,HTTP 408 timeout; no path tested,phase2/dogus
+2026-12-02,M1,traverse_network,DOGUS_CAY_IST officers/shareholders,2,2 officers (private; same family surname as Karakan Holding board); no shareholders,phase2/dogus
+2026-12-02,M2,search_entities,"""Doğuş Yiyecek ve İçecek""",4,DOGUS_YIYECEK matched tax ID/LEI; same Maltepe address,phase2/dogus
+2026-12-02,M2,get_entity_profile,DOGUS_YIYECEK,1,reg 2013-04-15; former names Kar Gıda / Kardeşler Gıda; chips; LEI status inactive; 6 officers; trade sent 1608,phase2/dogus
+2026-12-02,M4/M8,check_watchlist,DOGUS_CAY_IST depth1,0,no sanctions/PEP/regulatory paths,phase2/dogus
+2026-12-02,M6,get_upstream_supply_chain,DOGUS_CAY_IST product palm/tea/sugar/potato/starch,9,"tea from KEN (Empire Kenya EPZ, LAB International; ILAB child flags), LKA, MWI (Van Rees; ILAB flag); PT Perkebunan Nusantara XII (IDN, state_owned); Thai Sugar Trading Corp (ILAB flag)",phase2/dogus
+2026-12-02,M7,traverse_network,DOGUS_CAY_IST ships_to,40,"40 of 52 buyers: GEO (Georgian Trading, Carrefour Georgia), OMN, ROU (Orkla Foods Romania), DEU/AUT ethnic wholesalers, BGR, SRB/BIH, ITA tomato processors (Antonio Petti), USA",phase2/dogus
+2026-12-02,M1,search_entities,"""Zuivelcoöperatie FrieslandCampina"" OR ""Koninklijke FrieslandCampina""",0,OR/phrase syntax returns 0 (as S005),phase2/frieslandcampina
+2026-12-02,M1,search_entities,Koninklijke FrieslandCampina N.V.,7,"KFC_NV (KvK 11057544, LEI)",phase2/frieslandcampina
+2026-12-02,M1,find_beneficial_owners,KFC_NV,2,via ZFC_UA to 2 private persons (registry artefacts; not used),phase2/frieslandcampina
+2026-12-02,M3,search_entities,FrieslandCampina Engro Pakistan Limited,20,FCEPL registry/LEI node + trade node + fragments,phase2/frieslandcampina
+2026-12-02,M3,find_beneficial_owners,FCEPL,0,PAK shareholder registry not in Sayari,phase2/frieslandcampina
+2026-12-02,M3,search_entities,Engro Corporation Limited Pakistan,41,ENGRO_CORP (Acuris; regulatory_action flag),phase2/frieslandcampina
+2026-12-02,M3,get_entity_profile,ENGRO_CORP,1,Acuris only; 2 private family board members; 1 former officer PEP-flagged,phase2/frieslandcampina
+2026-12-02,M3,search_entities,FrieslandCampina Việt Nam,6,FC_VNM enterprise code 3700229344 + branches,phase2/frieslandcampina
+2026-12-02,M3,find_beneficial_owners,FC_VNM,0,no ownership in Sayari,phase2/frieslandcampina
+2026-12-02,M2,find_downstream_entities,KFC_NV depth2,50,more available; one Dutch holding BV per country,phase2/frieslandcampina
+2026-12-02,M4,check_watchlist,KFC_NV pep depth2,8,7 PEP-flagged directors of DUTCH_LADY_MY; 1 trade-path noise,phase2/frieslandcampina
+2026-12-02,M4,get_entity_profile,PEP_1 (DUTCH_LADY_MY chair),1,board of Khazanah Nasional (state_owned) and other SOEs; no government office in record,phase2/frieslandcampina
+2026-12-02,M1,search_entities,Grupo Siro,23,"GSC_SL (BORME H P 4850, LEI); unrelated PAN/GTM/VEN/ARG namesakes",phase2/grupo-siro
+2026-12-02,M1,find_beneficial_owners,GSC_SL,0,"Spanish registry gazette gives officers, not shareholders",phase2/grupo-siro
+2026-12-02,M1,get_entity_profile,GSC_SL,1,"board/apoderados (private); trademark owner (MEX IMPI, AUS, USPTO); subs 10",phase2/grupo-siro
+2026-12-02,M2,find_downstream_entities,GSC_SL depth2,9,"USA, ITA, ESP, MEX, PRT, GBR subs",phase2/grupo-siro
+2026-12-02,M1,find_beneficial_owners,GINGER_ACQ (UK),16,chain Cerealto UK <- Siro Foods SA <- GSC_SL; historic LDC/Lloyds paths (not used),phase2/grupo-siro
+2026-12-02,M7,search_trade_facets,shipments shipper Cerealto,2983,"Tepeji (MEX) top supplier 912; arrivals USA 1486, MEX 1325",phase2/grupo-siro
+2026-12-02,M8,check_watchlist,GSC_SL depth2,0,no sanctions/PEP/regulatory paths,phase2/grupo-siro
+2026-12-02,M1,search_entity_facets,Kervan Gıda,165,TUR 129; regulatory_action 4; adverse_media 1,phase2/kervan
+2026-12-02,M1,search_entities,"""Kervan Gıda Sanayi""",13,KERVAN_GIDA matched on tax ID+MERSIS+LEI; ticker node XIST:KRVGD separate; Acuris 'Kervan Gida ... Limited Sirketi' (different legal form) flagged reputational,phase2/kervan
+2026-12-02,M1,get_entity_profile,KERVAN_GIDA,1,reg 1994-09-01; regulatory_action flag; owner_of 15 trademarks; issuer of 2 securities; 6 directors/9 officers (private); trade sent 8629 recv 885,phase2/kervan
+2026-12-02,M8,check_watchlist,KERVAN_GIDA depth2 full,14,all 14 hits are 2-hop trade counterparties (sanctioned RUS/UKR-listed entities via machinery/starch suppliers); none attributable to Kervan; source of Kervan's own regulatory_action flag not exposed,phase2/kervan
+2026-12-02,M1,get_entity_profile,KERVAN_GIDA_TICKER,1,KAP annual-report node; no shareholder relationships,phase2/kervan
+2026-12-02,M2,find_downstream_entities,KERVAN_GIDA,2,Kervan International AB (SWE) and ErTi Food Handels GmbH (DEU) via possibly_same_as node only,phase2/kervan
+2026-12-02,M2,traverse_network,KERVAN_GIDA owner_of,15,"trademarks BEBETO (USPTO/IMPI/IP Australia/CIPO), DEXTERS (USPTO/IMPI), KERVAN, TAPZ, BONY VITA, KOOSBY, KOOZBY, COSBY, LE CAFE",phase2/kervan
+2026-12-02,M6,get_upstream_supply_chain,KERVAN_GIDA product sugar/glucose/palm/cocoa/gelatin,24,"gelatin PAK/BRA (NTP, Halal Gelatin, Gelita, Rousselot, Gelnex); sugar Wilmar Sugar (ILAB child+forced flags), Al Khaleej, Cosumar, Tereos, Tate&Lyle; glucose/starch CHN (Qinhuangdao Lihua, Qiqihar Longjiang Fufeng); Matco Foods PAK (ILAB child flag)",phase2/kervan
+2026-12-02,M7,traverse_network,KERVAN_GIDA ships_to,40,"40 of 102 buyers: own subsidiaries (Kervan USA, Kervan Gida UK, MCC Egypt), retailers BIM Maroc, WMB Supermercados do Brasil, ATB-Market (UKR), Zeeman, Cloetta UK; ECU, MYS, THA, LBN, SRB buyers",phase2/kervan
+2026-12-02,M8,lookup_risk_factors,"regulatory_action,soe_adjacent,exports_ilab_child_labor,state_owned,reputational_risk_*,mass_address_usage,owned_by_regulatory_action_entity",10,definitions recorded (shared across the four groups),phase2/kervan
+2026-12-02,M1,search_entities,Lantmannen Unibake Romania,5,Sayari; LU_ROU by CUI/J-number/LEI,phase2/lantmannen
+2026-12-02,M1,get_entity_profile,LU_ROU,1,Sayari; Unibake Holding AB 99.9997%,phase2/lantmannen
+2026-12-02,M1,find_beneficial_owners,LU_ROU,5,Sayari; ends at Lantmannen ek for,phase2/lantmannen
+2026-12-02,M1/M3/M4/M9,get_entity_profile,LM_COOP,1,Sayari; PEP board member; Swedish public-body contracts,phase2/lantmannen
+2026-12-02,M4,get_entity_profile,LM_PEP1,1,"Sayari; Acuris PEP flag, no office in output",phase2/lantmannen
+2026-12-02,M1,search_entities,Lantmannen Ukraine (Latin/Cyrillic),0,Sayari,phase2/lantmannen
+2026-12-02,M2,find_downstream_entities,"LM_COOP countries UKR,ROU,RUS,POL",30,Sayari; Axa (UKR) found at depth 2; ABB noise via possibly_same_as,phase2/lantmannen
+2026-12-02,M1,get_entity_profile,LM_AXA,1,Sayari; EDRPOU 00378537; trade sent 2955,phase2/lantmannen
+2026-12-02,M1,find_beneficial_owners,LM_AXA,2,Sayari; Vargarda Kvarn AB -> Lantmannen ek for,phase2/lantmannen
+2026-12-02,M7,search_trade_facets,"shipments ""Lantmannen Axa"" dep UKR",84,Sayari; free text; HS 1904; UZB 69 TUR 12,phase2/lantmannen
+2026-12-02,M4/M8,check_watchlist,LU_ROU (max_depth 2),0,Sayari,phase2/lantmannen
+2026-12-02,M4/M8,check_watchlist,LM_AXA (max_depth 2),7,Sayari; 2-hop trade adjacency only,phase2/lantmannen
+2026-12-02,M10,curl_api,nbim.no investments init.json + 2024-12-31.json (+2025-12-31.json for check),10210,"NBIM full holdings list 31 Dec 2024; field a.e = USD, a.n = NOK, o = ownership %",phase2/m10-channels
+2026-12-02,M9,curl_api,api.usaspending.gov spending_by_category/recipient x 24 name queries,0,"Nestlé, Coca-Cola, FrieslandCampina, Barilla, Almarai, Müller, Lantmännen, PepsiCo(context), Barilla America, Lantmannen Unibake, Muller Quaker, Godiva, United Biscuits, Gerber, KOF, Arca, CCHBC, Atlantic, CCSWB",phase2/m10-channels
+2026-12-02,M9,curl_api,api.usaspending.gov recipient profiles + awarding agency/subagency breakdowns,0,"DeCA dominant for Nestlé USA, Dreyer's, FC, TCCC",phase2/m10-channels
+2026-12-02,M10,curl,subsidytracker.goodjobsfirst.org parent pages,0,HTTP 403; switched to tavily_extract,phase2/m10-channels
+2026-12-02,M10,curl_form,EU State Aid TAM public search (all MS) x 22 beneficiary-name queries,0,"Barilla, FrieslandCampina, Müller (broad, capped), Molkerei Alois, Sachsenmilch, Theo Müller, Lantmännen, Siro, Cerealto, Siro Foods/Aguilar/Venta, Maspex, Atlantic (broad), Atlantic Grupa/Štark/Trade/Droga, Nestl, Coca-Cola, Coca Cola, pladis, Godiva, Ülker",phase2/m10-channels
+2026-12-02,M10,curl,dadosabertos.bndes.gov.br operações não automáticas CSV (20 MB),0,"matched Pandurata, Spal, Nestlé Brasil, Vonpar; no Wow Nutrition",phase2/m10-channels
+2026-12-02,M9,curl_api,api.ted.europa.eu v3 notices/search winner-name x 11 (+1 currency check),0,"Nestle 91, FrieslandCampina 16, Coca-Cola HBC 44, Lantmännen 28; Barilla, Sachsenmilch, Molkerei Alois, Maspex, Atlantic 0",phase2/m10-channels
+2026-12-02,M5,search_entities,"""Comercializadora PepsiCo""",659,fragmented; mostly DENUE establishment nodes; limit ignored,phase2/m5-mexico-a
+2026-12-02,M5,search_entity_facets,"""Comercializadora PepsiCo Mexico""",617,MEX 611; company 610; 597 from one establishment source,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,COMERCIALIZADORA_PEPSICO_MX (by company RFC),1,single registry-linked node; RFC+RNIE,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,COMERCIALIZADORA_PEPSICO_MX,1,only 1 private person shareholder (counted); no corporate parent,phase2/m5-mexico-a
+2026-12-02,M5,get_entity_profile,COMERCIALIZADORA_PEPSICO_MX,50,no corporate owner edge; ships_to PepsiCo entities; 67 branches,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,CORPORATIVO_INTL_MEXICANO + Gamesa,0,no hit with brand word,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Corporativo Internacional Mexicano""",15,RNIE node at PepsiCo Mexico HQ address; CorpWatch (SEC Ex21-derived) node; RFC node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,CORP_INTL_MEXICANO (CorpWatch node),2,subsidiary_of PepsiCo Inc. (1 hop),phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,COMERCIALIZADORA_PEPSICO_MX -> PEPSICO_INC,1,"length 3 via ships_to Quaker Oats + linked_to; trade, not equity",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Embotelladora y Distribuidora GEPP""",31,mostly DENUE establishments; one RNIE node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,EMB_DIST_GEPP,0,no owners in Sayari,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Naturasol S.A. de C.V.""",1,funded borrower node for path tests,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Grupo Bimbo, S.A.B. de C.V.""",2,listed parent node (LEI),phase2/m5-mexico-a
+2026-12-02,M5,find_downstream_entities,"GRUPO_BIMBO (MEX, depth 2)",40,"Bimbo SA, Barcel, Corporativo Bimbo, Productos Ricolino SAPI, Ricolino SA de CV at 1 hop",phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,GRUPO_BIMBO -> NATURASOL,0,HTTP 408 timeout,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Danone de Mexico, S.A. de C.V.""",5,RNIE node (FRA/MEX) and SIGER node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,DANONE_MEXICO (RNIE node),0,no owners in Sayari,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,DANONE_MEXICO (SIGER node),0,no owners in Sayari,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Desde el Corazon del Fruto""",11,SIGER+RFC+LEI node; DENUE nodes in Puebla,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Envasadora La Suprema""",4,SIGER node and RNIE node (FRA/MEX) - possible two entities,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Confiteria Alegro""",4,RFC/RNIE node (RFC date and RNIE number adjacent to Comercializadora PepsiCo); CorpWatch node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,DESDE_CORAZON_FRUTO,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,ENVASADORA_LA_SUPREMA (SIGER node),8,"8 private persons (counted, not named)",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Effem Mexico""",182,RFC/acuris node and SIGER node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Comercializadora Eloro""",126,RFC/SIGER/LEI node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Ajemex""",67,RFC node and SIGER node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,EFFEM_MEXICO,1,1 private person shareholder,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,COM_ELORO,2,has_shareholder Grupo Jumex SA de CV + 1 private person,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,AJEMEX,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Comercializadora de Lacteos y Derivados""",279,RFC/LEI node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Compania Industrial Azucarera"" (CIASA)",0,no hit,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Casa Cuervo, S.A. de C.V.""",22,SIGER node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,COM_LACTEOS_DERIVADOS,2,subsidiary_of Grupo Lala SAB de CV + 1 private person,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,CASA_CUERVO,2,2 private persons,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Industrial Azucarera"" CIASA",2,Bolivian entities only - not the plaintiff,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Elias Pando""",30,"company node, sparse",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Embotelladora Las Margaritas""",93,SIGER node and RFC node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Bebidas Refrescantes de Nogales""",28,SIGER SAPI node and RFC node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,EMB_LAS_MARGARITAS,3,has_shareholder Organizacion Rica SA de CV (2 nodes) + 1 private person,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,BEB_REFRESCANTES_NOGALES,7,"private persons only (about 5 distinct, counted)",phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,ELIAS_PANDO,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Botanas y Derivados""",119,RFC/LEI node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Productos Pesqueros de Matancitas""",6,"RFC node, SIGER nodes",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Embotelladora Garci Crespo""",10,CorpWatch (SEC Ex21-derived) node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,EMB_GARCI_CRESPO (CorpWatch node),25,subsidiary_of The Pepsi Bottling Group Inc.; Bottling Group LLC -> PepsiCo Inc.; rest institutional holders,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,BOTANAS_DERIVADOS,1,subsidiary_of Xignux SA de CV,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,PP_MATANCITAS,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Distribuidora de la Costa de Nayarit""",31,"SIGER node, RFC node",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Bebiendo, S.A. de C.V.""",0,no hit,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Alimentos Benefits""",9,RFC/SIGER/LEI node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,ALIMENTOS_BENEFITS,4,subsidiary_of Grupo Herdez SAB; has_shareholder Grupo Nutrisa SAB; 2 private persons,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,DIST_COSTA_NAYARIT,7,"private persons only (5 distinct, counted)",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Comercializadora Isabel""",35,RFC node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Empacadora la Merced""",14,RFC+RNIE node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""CCP Productos""",7,RFC+LEI+RNIE node (CYP country tag),phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Distribuidora Bondy Fiesta""",9,RFC node,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,EMPACADORA_LA_MERCED,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,find_beneficial_owners,CCP_PRODUCTOS,0,no owners,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Combo, Mercado de Congelados""",0,no hit,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Empacond""",4,"RFC node, SIGER node",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Comercial Dos Costas""",13,RFC node (carries a chinese_soe_adjacent flag - not interpreted),phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Productos Pesqueros de Guaymas""",9,"SIGER node, RFC node",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Empacados, S.A. de C.V.""",13,SIGER node; generic name,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Desarrollo Comercial Abarrotero""",17,SIGER node (registry office shared with Decasa and Basicos),phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Botanas y Frituras del Sureste""",37,SIGER node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Abarrotera del Duero""",555,RFC/LEI node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Decasa del Centro""",3,SIGER nodes,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Basicos en Alimentos""",21,SIGER+RFC node,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Cocentro, S.A. de C.V.""",3,"SIGER node, RFC node",phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Tradicion en Pastelerias""",312,"SIGER node, RFC node",phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,CONFITERIA_ALEGRO (RFC node) -> COMERCIALIZADORA_PEPSICO_MX,0,HTTP 408 timeout,phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,ENVASADORA_LA_SUPREMA (RNIE node) -> DANONE_MEXICO,0,no path found,phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,DESDE_CORAZON_FRUTO -> NATURASOL,0,HTTP 408 timeout,phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,CONFITERIA_ALEGRO (CorpWatch node) -> PEPSICO_INC,1,1 hop subsidiary_of,phase2/m5-mexico-a
+2026-12-02,M5,find_shortest_path,EMB_DIST_GEPP -> PEPSICO_INC,0,no path found,phase2/m5-mexico-a
+2026-12-02,M5,search_entities,"""Sigma Alimentos""",614,"heavily fragmented, no country on rows; chose SIGMA_SA, SIGMA_CENTRO",phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,SIGMA_CENTRO,5,"5 private persons (has_shareholder, 1 hop); no corporate parent shown",phase2/m5-rest
+2026-12-02,M5,find_shortest_path,SIGMA_CENTRO -> SIGMA_SA,1,len 4 via private person + ALIMPREP; not equity,phase2/m5-rest
+2026-12-02,M5,find_downstream_entities,SIGMA_SA,5,"Sigma Finance NL, Alimprep, Sigma Alimentos Comercial; Sigma Centro/IAS not shown",phase2/m5-rest
+2026-12-02,M5,search_entities,"""Qualtia Alimentos Operaciones""",147,compact; QUALTIA matched by RFC/LEI,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,QUALTIA,1,XIGNUX subsidiary_of,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Comercializadora PepsiCo""",659,compact; COM_PEPSICO_MX by RFC,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,COM_PEPSICO_MX,1,1 private person shareholder; no corporate parent,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Sabritas S de RL de CV""",36,compact; SABRITAS by RFC/LEI,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,SABRITAS -> COM_PEPSICO_MX,1,len 3 trade-only via Dutch equipment supplier,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Nacional de Alimentos y Helados""",125,compact; RFC NAH850320159,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,NAC_ALIM_HELADOS,0,none,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Chipita Gida""",15,compact; Turkish nodes by tax id / CoC no,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,CHIPITA_TR_B,0,no owner shown,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Gaseosas Colombianas""",6,compact; NIT 860005265,phase2/m5-rest
+2026-12-02,M5,search_entities,"""PNS de Colombia""",1,compact; NIT 901095420,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,GASEOSAS_COL,0,none,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,GASEOSAS_COL -> PNS_COL,0,HTTP 408 timeout,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,PNS_COL,0,none,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,PNS_COL -> GASEOSAS_COL,0,unexpected error,phase2/m5-rest
+2026-12-02,M5,search_entities,"""BFFC do Brasil""",4,compact; CNPJ 07.720.382/0001-77,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,BFFC,11,Brazil Fast Food Corp + private persons (counted),phase2/m5-rest
+2026-12-02,M5,search_entities,"""Pandurata Alimentos""",116,compact; CNPJ 70.940.994/0001-01,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Wow Nutrition Industria e Comercio""",14,compact; CNPJ 02.338.823/0001-57 (em recuperacao judicial),phase2/m5-rest
+2026-12-02,M5,find_shortest_path,BFFC -> WOW,0,HTTP 408,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,BFFC -> PANDURATA,0,HTTP 408,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,BFFC -> PANDURATA (company only),0,unexpected error,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,WOW,0,none,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Zydus Wellness Products""",8,compact; CIN match,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,ZYDUS_WP,8,subsidiary_of Zydus Wellness Ltd -> 7 private persons + 1 LLP,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Parag Milk Foods Limited""",8,compact; LEI/ISIN match,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,ZYDUS_WP -> PARAG,1,len 3 trade-only (common Gulf buyer),phase2/m5-rest
+2026-12-02,M5,search_entities,"""Dabur India Limited""",259,compact; LEI match,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Triguni Food""",2,compact; CIN match,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Mondelez India Foods""",27,compact; CIN match,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,MONDELEZ_IN,6,subsidiary_of Kraft Foods Inc (Mondelez legacy),phase2/m5-rest
+2026-12-02,M5,find_shortest_path,MONDELEZ_IN -> CHIPITA_TR_B,0,HTTP 408,phase2/m5-rest
+2026-12-02,M5,find_shortest_path,DABUR -> PARAG,1,len 3 trade-only (common Bhutan buyer),phase2/m5-rest
+2026-12-02,M5,find_shortest_path,TRIGUNI -> PARAG,0,no path found,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Naturasol S.A. de C.V.""",1,"1 node, no identifiers",phase2/m5-rest
+2026-12-02,M5,traverse_network,NATURASOL_PETNODE,4,only pet-food trademarks; low match to funded Naturasol,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Ingenio Plan de Ayala""",71,compact; SIGER + RFC nodes,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,ING_PLAN_AYALA,1,1 private person,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Gollek Interamericanas""",0,no results,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Leche Bell""",18,compact,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Productos Industrializados de Saltillo""",12,compact; RFC PIS840611GL9,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,PIS,5,private persons via PSA,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,LECHE_BELL,2,Grupo Industrial Lala + Lala Administracion y Control (SIGER),phase2/m5-rest
+2026-12-02,M5,search_entities,"""Grupo Gepp""",12,compact; RFC/LEI + RNIE node,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,GEPP_RNIE,0,none,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Kellogg Marketing and Sales Company (UK) Limited""",12,compact; UK 03237431,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,KELLOGG_UK_MS,6,Kellogg UK Holding -> Kellogg Group Sarl -> Kellogg Company,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Barilla Mexico""",3,compact; RFC + RNIE,phase2/m5-rest
+2026-12-02,M5,search_entities,"""McCormick de Mexico""",4,compact; RFC/LEI,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Jugos del Valle""",106,compact; RFC/LEI,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,MCCORMICK_MX,1,subsidiary_of Grupo Herdez,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,BARILLA_MX,0,none,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,JDV,0,none,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Productos Ricolino""",13,compact; RFC/LEI,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Danone de Mexico""",105,compact; RFC,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Ferrero de Mexico""",72,compact; RFC/LEI,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Unilever de Mexico""",194,compact; RFC,phase2/m5-rest
+2026-12-02,M5,search_entities,"""Jugomex""",23,compact; RFC + SIGER,phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,RICOLINO,1,subsidiary_of Grupo Bimbo (historic),phase2/m5-rest
+2026-12-02,M5,find_beneficial_owners,JUGOMEX,0,none,phase2/m5-rest
+2026-12-02,M2,find_downstream_entities,MASPEX_HOLDING,29,,phase2/maspex
+2026-12-02,M2-brands,search_entity_facets,Tymbark,382 total,13 intellectual_property entities,phase2/maspex
+2026-12-02,M2-brands,search_entities,Tymbark | Kubuś | Lubella | ... (OR),100,no IP in first 100; OR query too broad,phase2/maspex
+2026-12-02,M2-brands,get_investigation_guidance,trademark owner lookup,5,not useful (shared with all groups),phase2/maspex
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GRUPA_MASPEX (registry node),0,,phase2/maspex
+2026-12-02,M2-brands,search_entities,Tymbark,100,13 IP entities,phase2/maspex
+2026-12-02,M2-brands,get_entity_profile,TM_1936TYMBARK,1,owner GRUPA_MASPEX_IPOWNER,phase2/maspex
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GRUPA_MASPEX_IPOWNER,22,,phase2/maspex
+2026-12-02,M1,search_entity_facets,Unternehmensgruppe Theo Müller,10,DEU5 LUX4 CHE3 BEL2; regulatory_action bucket 1; political_exposure 0,phase2/muller
+2026-12-02,M1,search_entities,Unternehmensgruppe Theo Müller,10,"UTM_SECS (LUX), UTM_KGAA (DEU, inactive 2011), Swiss service AGs (Zürich)",phase2/muller
+2026-12-02,M1,find_beneficial_owners,UTM_SECS,2,BO PRIVATE_PERSON_1 (94% per German BO register); BEL general proxy PRIVATE_PERSON_2,phase2/muller
+2026-12-02,M1,get_entity_profile,UTM_SECS,1,reg 2011-09-30; legal successor of TMG_SECS_OLD (CYP/LUX tags); 18 subs,phase2/muller
+2026-12-02,M1,get_entity_profile,TMG_SECS_OLD,1,former 63.49% shareholder of IFR_CAPITAL (CYP),phase2/muller
+2026-12-02,M2,find_downstream_entities,UTM_SECS depth3 p1,50,more available,phase2/muller
+2026-12-02,M1,get_entity_profile,UTM_KGAA,1,shareholders MAM_KG 89.9% / TM_DAIRY_FIN (LUX) 10.1% (direction ambiguous); GP UTM_BEL_FIN,phase2/muller
+2026-12-02,M1,find_beneficial_owners,MAM_KG (borrower),9,BO PRIVATE_PERSON_1; subsidiary_of UTM_SECS; GP via UTM_BEL_FIN (BEL); 3 private BOs of UTM_BEL_FIN,phase2/muller
+2026-12-02,M8,check_watchlist,UTM_SECS depth3,17,all sanctioned hits are trade-partner-of-trade-partner paths; none via ownership/officers,phase2/muller
+2026-12-02,M7,traverse_network,SACHSENMILCH_L ships_to depth1,40,"buyers incl. FCE_PAK, Frisian Flag Indonesia, Nestlé units, infant-formula makers",phase2/muller
+2026-12-02,M7,search_trade_facets,shipments shipper Sachsenmilch Leppersdorf,4169,3283 rows with matched entity as supplier; lactose dominant,phase2/muller
+2026-12-02,M7,search_shipments,shipper Sachsenmilch Leppersdorf arrival PAK,80,"15 returned; lactose to FCE_PAK, NESTLE_PAK, others",phase2/muller
+2026-12-02,M4,check_watchlist,MAM_KG pep depth2,0,no PEP paths,phase2/muller
+2026-12-02,M1,get_entity_profile,IFR_CAPITAL,1,CYP HE 185534; 2006-2016 closed; 12 shareholders; directors private,phase2/muller
+2026-12-02,M2,lookup_data_sources,IP data DEU NLD ITA ESP SWE LUX CHE PAK NGA VNM IDN,0,no IP sources for these countries (shared call for all 4 groups),phase2/muller
+2026-12-02,M2,find_downstream_entities,UTM_SECS depth3 p2,50,more available; atlas not exhaustive,phase2/muller
+2026-12-02,M1,search_entities,Naturasol,61,registry node (SIGER FME 5934) + trade node (RFC) + ~26 MX trademark nodes; many unrelated same-name firms,phase2/naturasol
+2026-12-02,M1,get_entity_profile,NATURASOL_REG,1,"2 private shareholders (no %), 1 manager; former apoderados; reg 2001-04-25",phase2/naturasol
+2026-12-02,M1,search_entities,Mielmex,5,"only DENUE establishment nodes (Tepotzotlan, Tekax) + CN trademark; no registry node",phase2/naturasol
+2026-12-02,M2,get_entity_profile,TM NATURASOL DESDE 1977,1,"owner = PRIVATE_PERSON_2 (natural person), IMPI MARCIA",phase2/naturasol
+2026-12-02,M2,traverse_network,PRIVATE_PERSON_2 (TM owner node),21,"owner_of 19 trademark nodes (Naturasol, Selma Farms, Kekis, Flautis, Nat-Chitos, USPTO)",phase2/naturasol
+2026-12-02,M4/M8,check_watchlist,NATURASOL_REG,50,all 4-hop paths via notaries public; discarded,phase2/naturasol
+2026-12-02,M4/M8,search_entity_facets,"""NATURASOL""",61,political_exposure 0; regulatory_action 0; sanctions 0; no PEP/declaration source type,phase2/naturasol
+2026-12-02,M8,search_entities,RFC NAT0104253X3,1,only trade node; no SAT 69/69-B taxpayer node found,phase2/naturasol
+2026-12-02,M6,get_upstream_supply_chain,NATURASOL_TRADE,100,"peanuts US/BRA, cashews VNM (suppliers ILAB-flagged), nuts US, potatoes US, machinery; 1 Xinjiang supplier",phase2/naturasol
+2026-12-02,M6,search_shipments,shipper XinJiang Tianjiao Hong An,0,name filter failed (S005),phase2/naturasol
+2026-12-02,M7,traverse_network,NATURASOL_TRADE ships_to,27,honey buyers DEU/DNK/USA; Costco; Nestle de Colombia; Naturasol USA LLC,phase2/naturasol
+2026-12-02,M7,search_shipments,NATURASOL -> NESTLE DE COLOMBIA (COL),11,8 honey shipments 2014-2015 entity-ID matched both ends; +1 to Industrias La Coruna,phase2/naturasol
+2026-12-02,M2,get_entity_profile,NATURASOL_USA,1,"TX LLC reg 2025-03-06; 2 managers (private, ex-apoderados of Naturasol); receives from Naturasol",phase2/naturasol
+2026-12-02,M1,search_entities,Volynholding (Latin + Russian),0,Sayari,phase2/nestle
+2026-12-02,M1,search_entities,Volynholding (Ukrainian),4,Sayari; PrAT Volynholding EDRPOU 20134889,phase2/nestle
+2026-12-02,M1/M3,find_beneficial_owners,NE_VOLYN (full),10,"Sayari; SPN SA + Nestle SA holders via a conflated ""Nestle Venezuela"" node",phase2/nestle
+2026-12-02,M1,traverse_network,NE_VOLYN ownership rels depth1,4,Sayari; shareholder SPN SA (CHE-109.815.753); risk definitions returned,phase2/nestle
+2026-12-02,M8,lookup_risk_factors,"8 ids incl sanctioned_ukr_nsdc, pep, state_owned",8,Sayari; definitions recorded in flags.csv,phase2/nestle
+2026-12-02,M8,find_shortest_path,NE_VOLYN -> NE_RUSSIA,3,"Sayari; trade path via Nestle Romania, not equity",phase2/nestle
+2026-12-02,M1,search_entities,"""Nestle Egypt""",22,Sayari,phase2/nestle
+2026-12-02,M1,get_entity_profile,NE_EGYPT,1,"Sayari; CR 80825, LEI; shareholder hidden in output",phase2/nestle
+2026-12-02,M1,find_beneficial_owners,NE_EGYPT,1,Sayari; Nestle SA (Cedar Rose),phase2/nestle
+2026-12-02,M6,get_upstream_supply_chain,NE_EGYPT depth1,25,"Sayari; PT SMART (Sinar Mas), Givaudan IDN, Altinmarka, FrieslandCampina...",phase2/nestle
+2026-12-02,M6,search_trade_facets,shipments receiver Nestle Egypt arr EGY,781,Sayari; top buyer = NE_EGYPT id 509; HS 151790 103; IDN 200,phase2/nestle
+2026-12-02,M6,search_shipments,receiver Nestle Egypt HS 151790,103,Sayari; PT SMART Tbk Aug-Sep 2026; Lipidos Santiga infant-grade oil mix 2023-2025,phase2/nestle
+2026-12-02,M5,search_entities,"""Nestle Mexico"" ""S.A. de C.V.""",13,Sayari; RFC NME980506LPA node (conflated identifiers incl FRA SIREN),phase2/nestle
+2026-12-02,M5,find_shortest_path,NE_MEXICO -> NE_VOLYN (company),0,Sayari; error,phase2/nestle
+2026-12-02,M5,find_beneficial_owners,NE_MEXICO,0,Sayari,phase2/nestle
+2026-12-02,M5,find_shortest_path,NE_MEXICO -> NE_SPN,2,Sayari; trade (receives_from) path only,phase2/nestle
+2026-12-02,M3,traverse_network,NE_SA has_shareholder depth1 (first 50),50,Sayari; BlackRock and Capital Group entities; no state fund in first 50,phase2/nestle
+2026-12-02,M2,search_entities,"""Marcas Nestle""",81,Sayari; Marcas Nestle SA de CV RFC MNE0409226K9,phase2/nestle
+2026-12-02,M2,traverse_network,NE_MARCAS entity_types intellectual_property,0,Sayari; no IMPI marks linked,phase2/nestle
+2026-12-02,M2,search_entity_facets,Nestle Mexico trademark brands,0,Sayari,phase2/nestle
+2026-12-02,M2,search_entities,ABUELITA,916,Sayari; no Nestle-owned mark in first 15; abandoned,phase2/nestle
+2026-12-02,M4/M8,check_watchlist,NE_VOLYN (max_depth 2),10,Sayari; all 2-hop trade adjacency,phase2/nestle
+2026-12-02,M1,search_entities,"""PNS DE COLOMBIA""",1,"PNS DE COLOMBIA S.A., NIT 901095420, Cajica",phase2/pns-colombia
+2026-12-02,M1,get_entity_profile,PNS_COL,1,"investment holding; legal reps, auditors; 14 board nodes; no shareholders (COL registry)",phase2/pns-colombia
+2026-12-02,M1,search_entities,"""PRODUCTOS NATURALES DE LA SABANA""",10,Alqueria NIT 860004922 + trade-name variants,phase2/pns-colombia
+2026-12-02,M1,get_entity_profile,ALQUERIA,1,"dairy; same 1st-alternate legal rep as PNS_COL; no shareholders; trade sent 612 / received 3,845",phase2/pns-colombia
+2026-12-02,M4/M8,check_watchlist,PNS_COL depth 2,0,no PEP / sanctions paths,phase2/pns-colombia
+2026-12-02,M4,traverse_network,PNS_COL has_member_of_the_board,14,"12 distinct persons, none PEP-flagged; 4 share the founding-family surname; 2 identifiable as private-equity fund executives (secondary)",phase2/pns-colombia
+2026-12-02,M6,get_upstream_supply_chain,ALQUERIA depth 1,40,compact mode: machinery/packaging suppliers only; no HS detail,phase2/pns-colombia
+2026-12-02,M6,search_trade_facets,receiver_name PRODUCTOS NATURALES DE LA SABANA,10000,polluted by unrelated Mexican shipments (S005); not used,phase2/pns-colombia
+2026-12-02,M7,traverse_network,ALQUERIA ships_to,35,"buyers in ABW, CUW, TTO, CHL, VEN, CUB, USA, CAN; McDonald's and KFC franchisees",phase2/pns-colombia
+2026-12-02,M7,search_shipments,ALQUERIA -> Empresa Cubana Exportadora,10000,name filters ignored; garbage rows; not used,phase2/pns-colombia
+2026-12-02,M2,find_downstream_entities,PNS_COL depth 2,0,no ownership edges in Colombian data,phase2/pns-colombia
+2026-12-02,M2,traverse_network,ALQUERIA ownership relationships,2,only accountant/linked persons,phase2/pns-colombia
+2026-12-02,M2,find_downstream_entities,PAL,0,no registry data for BGD,phase2/pran-rfl
+2026-12-02,M2-brands,search_entities,Frooto,12,4 IP entities,phase2/pran-rfl
+2026-12-02,M2-brands,get_entity_profile,TM_FROOTO_US,1,owner Sunrise Distributors Inc. (former=true),phase2/pran-rfl
+2026-12-02,M2,search_entities,"""PRAN FOODS""",32,"foreign name-alikes (UAE, USA, UK, MUS, MYS)",phase2/pran-rfl
+2026-12-02,M2,get_entity_profile,BPF_MUS,1,Mauritius registry: 5 private shareholders; closed 2023,phase2/pran-rfl
+2026-12-02,M2,get_entity_profile,PF_UK,1,UK registry: 1 private shareholder 100%; closed,phase2/pran-rfl
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),PFL,0,,phase2/pran-rfl
+2026-12-02,M1,search_entities,"""RG Brands"" Kazakhstan",64,Sayari; main LLP + branches; output to file,phase2/rg-brands
+2026-12-02,M1,get_entity_profile,RGB_KZ_LLP,1,Sayari; no shareholders; KZ 3rd-party data,phase2/rg-brands
+2026-12-02,M1,find_beneficial_owners,RGB_KZ_LLP,0,Sayari,phase2/rg-brands
+2026-12-02,M1,search_entity_facets,"""RG Brands"" -Kazakhstan",46,Sayari; KAZ15 KGZ6 USA5 UZB5 RUS4,phase2/rg-brands
+2026-12-02,M1,search_entities,"""RG Brands"" -Kazakhstan",46,"Sayari; JSC, DIFC holding, BV, KGZ, UZB, RUS nodes",phase2/rg-brands
+2026-12-02,M1,get_entity_profile,RGB_JSC,1,Sayari; no shareholders; owns RG Brands Sever 100%,phase2/rg-brands
+2026-12-02,M1,get_entity_profile,RGB_HOLD_ARE,1,Sayari; DIFC reg 2021-11-16; shareholder Area Plus DMCC; owns UZB 100% + KGZ,phase2/rg-brands
+2026-12-02,M1,find_beneficial_owners,RGB_HOLD_ARE,2,Sayari; Area Plus DMCC (2 nodes); chain ends,phase2/rg-brands
+2026-12-02,M1,get_entity_profile,AREA_PLUS,1,Sayari; LEI-only node; no owner,phase2/rg-brands
+2026-12-02,M8,get_entity_summary,RGB_JSC_ACURIS,1,Sayari; regulatory_action flag (Acuris); content not shown,phase2/rg-brands
+2026-12-02,M4/M8,check_watchlist,RGB_JSC,50,Sayari; all hits 3-4 hops via trade/ownership hubs; noise,phase2/rg-brands
+2026-12-02,M4/M8,check_watchlist,RGB_JSC (max_depth 2),0,Sayari,phase2/rg-brands
+2026-12-02,M4/M8,check_watchlist,RGB_KZ_LLP (max_depth 2),15,Sayari; all 2-hop trade adjacency to sanctioned RUS firms; no PEP,phase2/rg-brands
+2026-12-02,M7,traverse_network,RGB_KZ_LLP ships_to depth1,29,Sayari; buyers list without products,phase2/rg-brands
+2026-12-02,M7,search_trade_facets,shipments shipper RG Brands Kazakhstan dep KAZ,38290,"Sayari; top supplier bucket = RGB_KZ_LLP id; UZB 34,968",phase2/rg-brands
+2026-12-02,M6,get_upstream_supply_chain,RGB_KZ_LLP (product filter ignored),20,"Sayari; Pepsi Cola Intl Cork, Tetra Pak, Great Giant Pineapple...",phase2/rg-brands
+2026-12-02,M1,find_beneficial_owners,RGB_KGZ,1,Sayari; KGZ registry: shareholder AO RG Brands,phase2/rg-brands
+2026-12-02,M1,search_entities,Podravka d.d.,181,target PODRAVKA_DD (OIB/MBS/LEI),phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,PODRAVKA_DD,0,no owners in Sayari,phase2/tierB-1
+2026-12-02,M1,traverse_network,PODRAVKA_DD (ownership rels),0,,phase2/tierB-1
+2026-12-02,M1,get_entity_profile,PODRAVKA_DD,1,no shareholder rel; flags state_owned etc,phase2/tierB-1
+2026-12-02,M4,check_watchlist,PODRAVKA_DD depth1,0,,phase2/tierB-1
+2026-12-02,M4,check_watchlist,PODRAVKA_DD depth2,0,,phase2/tierB-1
+2026-12-02,M4,traverse_network,PODRAVKA_DD pep=true d1,9,9 Acuris PEPs,phase2/tierB-1
+2026-12-02,M4,get_entity_summary,PODRAVKA_PEP (PEP_P),1,no office info,phase2/tierB-1
+2026-12-02,M1,search_entities,Edita Food Industries,25,,phase2/tierB-1
+2026-12-02,M1,get_entity_profile,EDITA_SAE,1,CYP/UAE subsidiaries,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,EDITA_SAE d3,11,Quantum BV NLD; Kingsway LUX; Exoder CYP,phase2/tierB-1
+2026-12-02,M4,traverse_network,EDITA_SAE pep=true d1,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,Eti European Confectionery (quoted OR),0,,phase2/tierB-1
+2026-12-02,M1,search_entities,ETI EUROPEAN CONFECTIONERY SRL,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,Eti European Confectionery,0,,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,ETI Romania confectionery Bucuresti,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,ETI EUROPEAN FOOD INDUSTRIES,19,target ETI_EFI_RO,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,ETI_EFI_RO d3,4,Eti Gida + 3 private,phase2/tierB-1
+2026-12-02,M4,traverse_network,ETI_EFI_RO pep=true d2,0,,phase2/tierB-1
+2026-12-02,M8,get_entity_summary,ETI_GIDA,1,psa trade flags only,phase2/tierB-1
+2026-12-02,M1,search_entities,SILL ENTREPRISES Plouvien,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,SILL ENTREPRISES,12,target SIREN 636220220,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,SILL_ENT d3,2,2 private BOs,phase2/tierB-1
+2026-12-02,M4,traverse_network,SILL_ENT pep=true d2,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,FRIKOM DOO BEOGRAD,11,target MB 07042728,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,FRIKOM d4,39,Nomad Foods Europe Ltd,phase2/tierB-1
+2026-12-02,M8,get_entity_summary,NOMAD_EUROPE,1,owned_by_regulatory_action_entity,phase2/tierB-1
+2026-12-02,M1,search_entities,CBL INVESTMENTS LIMITED,many,LKA nodes from TM data only,phase2/tierB-1
+2026-12-02,M1,traverse_network,CBLI_TM_NODE d1,7,trademarks/legal reps,phase2/tierB-1
+2026-12-02,M1,search_entities,Globino meat plant (Russian),0,,phase2/tierB-1
+2026-12-02,M1,search_entities,Globino (Ukrainian),many,target EDRPOU 25167451,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,GLOBINO_MK d4,2,2 private UBOs,phase2/tierB-1
+2026-12-02,M4,traverse_network,GLOBINO_MK pep=true d2,0,,phase2/tierB-1
+2026-12-02,M1,search_entities,OZGORKEY OTOMOTIV TURIZM GIDA,21,target tax 6920062226,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,OZGORKEY_OTG d3,0,,phase2/tierB-1
+2026-12-02,M1,traverse_network,OZGORKEY_OTG d1 persons/companies,315,no previews; trade neighbours,phase2/tierB-1
+2026-12-02,M4,traverse_network,OZGORKEY_OTG pep=true d2,11,PEPs only via trade counterparties,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,RUPSHI FOODS,8,trade-data nodes only,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,THE GB FOODS,147,mostly trade,phase2/tierB-1
+2026-12-02,M1,search_entities,AGROLIMEN,22,Agrolimen SA; LUX/CUW affiliates,phase2/tierB-1
+2026-12-02,M1,find_downstream_entities,AGROLIMEN_SA d1,9,GB Foods SA subsidiary,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,AGROLIMEN_SA d2,0,,phase2/tierB-1
+2026-12-02,M4,traverse_network,GBFOODS_SA pep=true d1,0,,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Datly Sherbet,7,trade person-nodes only,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Tolkun Turkmenistan,4,maritime/trade only,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Berk Turkmenistan,16,trade/maritime only,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Salkyn,714,mostly KGZ; TKM 4,phase2/tierB-1
+2026-12-02,M1,search_entities,Minsk soft drinks plant (Russian name),1,BLR reg 100262573,phase2/tierB-1
+2026-12-02,M1,traverse_network,MZBN d1,0,,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Sosagrin,4,trade-data only,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,Maziwa Uganda,0,,phase2/tierB-1
+2026-12-02,M1,search_entity_facets,MAZIWA,350,no UGA/MUS bucket,phase2/tierB-1
+2026-12-02,M1,search_entities,Pearl Dairy Farms,11,UGA TIN node,phase2/tierB-1
+2026-12-02,M1,search_entities,MILK EURO FOOD,7,target TIN 205282091,phase2/tierB-1
+2026-12-02,M1,find_beneficial_owners,MILK_EURO_FOOD d3,7,4 private + 3 companies,phase2/tierB-1
+2026-12-02,M1,get_entity_profile,BRADVALE_UZ,1,former shareholder,phase2/tierB-1
+2026-12-02,M1,search_entities,BRADVALE MANAGEMENT,3,Scottish LP SL010577,phase2/tierB-1
+2026-12-02,M1,search_entities,MAKPROGRES,18,target EMBS 5602092 (shared with Rsf - Sparkasse - Makprogres Wc),phase2/tierB-1
+2026-12-02,M1,traverse_network,MAKPROGRES d1 ownership rels,3,3 private shareholders,phase2/tierB-1
+2026-12-02,M8,lookup_risk_factors,7 ids,7,definitions quoted in flags.csv,phase2/tierB-1
+2026-12-02,M1,search_entities,"""Parag Milk Foods""",13,two IND nodes (CIN; LEI/BSE),phase2/tierB-2
+2026-12-02,M1,get_entity_profile,PARAG_PMFL_CIN,1,no relationships,phase2/tierB-2
+2026-12-02,M1,get_entity_profile,PARAG_PMFL,1,"102 shareholders, 14 directors",phase2/tierB-2
+2026-12-02,M3,traverse_network,PARAG_PMFL has_shareholder companies,40,"IFC, NBIM, APG among holders",phase2/tierB-2
+2026-12-02,M4,check_watchlist,PARAG_PMFL,10,only 2-hop trade counterparties (sanctioned RUS buyers of suppliers) - noise,phase2/tierB-2
+2026-12-02,M4,check_watchlist,PARAG_PMFL pep=true depth2,10,same trade noise; method dropped,phase2/tierB-2
+2026-12-02,M4,traverse_network,PARAG_PMFL pep=true ownership/officer rels,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Sayap Mas Utama""",43,,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,WINGS_SMU,11,11 individuals,phase2/tierB-2
+2026-12-02,M1,traverse_network,WINGS_SMU shareholder/subsidiary_of,0,,phase2/tierB-2
+2026-12-02,M4,traverse_network,WINGS_SMU pep=true,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Masan Group Corporation""",3,,phase2/tierB-2
+2026-12-02,M1,traverse_network,MASAN_MSN ownership rels,0,VNM no shareholders,phase2/tierB-2
+2026-12-02,M1,get_entity_profile,MASAN_MSN,1,"subsidiaries, bonds",phase2/tierB-2
+2026-12-02,M8,traverse_network,MASAN_MSN has_subsidiary/owner_of,4,WCM regulatory_action,phase2/tierB-2
+2026-12-02,M8,get_entity_summary,MASAN_WCM,1,no action detail,phase2/tierB-2
+2026-12-02,M4,traverse_network,MASAN_MSN pep=true,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Empresas Ariztia""",4,,phase2/tierB-2
+2026-12-02,M1,get_entity_profile,ARIZTIA_SPA,1,85 linked_to,phase2/tierB-2
+2026-12-02,M1,get_entity_profile,ARIZTIA_LTDA,1,3 linked_to,phase2/tierB-2
+2026-12-02,M4,traverse_network,ARIZTIA_SPA pep=true,0,,phase2/tierB-2
+2026-12-02,M1,traverse_network,ARIZTIA_SPA company-type,0,gazette nodes typed person,phase2/tierB-2
+2026-12-02,M1,traverse_network,ARIZTIA_SPA export,30,family members,phase2/tierB-2
+2026-12-02,M1,search_entities,Gaselia,28,no Malian match,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Gaselia Industries"" OR ""Gaselia SA"" Mali",0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Kilcoy Global Foods""",28,Cayman-address node,phase2/tierB-2
+2026-12-02,M1,get_entity_profile,KGF_LTD_CYM,1,trademarks; Cayman address,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,KPC,1,KGF_LTD,phase2/tierB-2
+2026-12-02,M1,traverse_network,KGF_LTD depth2,15,BO of >=15 AUS cos; no PEPs,phase2/tierB-2
+2026-12-02,M1,search_entities,Хлебпром,58,,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,HLEBPROM_OAO,5,5 individuals,phase2/tierB-2
+2026-12-02,M4,traverse_network,HLEBPROM_OAO pep=true,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Foods for Tomorrow"" Heura",1,,phase2/tierB-2
+2026-12-02,M1,traverse_network,HEURA_FFT officer rels,20,officers only,phase2/tierB-2
+2026-12-02,M4,traverse_network,HEURA_FFT pep=true,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Creta Farm"" OR Greek",0,,phase2/tierB-2
+2026-12-02,M1,search_entities,Creta Farm,45,sparse nodes,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Impala Invest""",17,namesakes only,phase2/tierB-2
+2026-12-02,M1,search_entities,Avrora Azerbaijan pasta biscuit,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Avrora"" MMC Baku",3,trade nodes only,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Don Don"" d.o.o. pekara",29,branches,phase2/tierB-2
+2026-12-02,M1,search_entities,"""DON DON DOO BEOGRAD"" -OGRANAK",6,,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,DONDON_SRB,9,SVN parent; BB Global; 5 persons,phase2/tierB-2
+2026-12-02,M1,traverse_network,DONDON_SVN shareholder/BO,6,,phase2/tierB-2
+2026-12-02,M5,find_shortest_path,DONDON_SVN -> GRUPO_BIMBO,1,4 hops via BB Global,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Industrie des Boissons du Senegal""",7,,phase2/tierB-2
+2026-12-02,M1,traverse_network,IBS_SEN ownership/officer,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,Afropa,46,LBR trade node,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Healthy Bars"" Bulgaria",0,,phase2/tierB-2
+2026-12-02,M1,search_entities,"""ХЕЛТИ БАРС"" OR ""HEALTHY BARS""",0,,phase2/tierB-2
+2026-12-02,M1,search_entities,Хелти Барс,5,UIC 203356338,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,HEALTHY_BARS,3,3 individuals,phase2/tierB-2
+2026-12-02,M1,search_entities,Froneri Egypt,7,,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,FRONERI_EGY depth5,10,Nestlé SA; Froneri Intl plc; Lux Topco,phase2/tierB-2
+2026-12-02,M1,search_entities,"""Kadat Foods""",8,,phase2/tierB-2
+2026-12-02,M1,search_entities,Tolkun Turkmenistan,4,trade nodes,phase2/tierB-2
+2026-12-02,M1,search_entities,Amiri confectionery Tajikistan OR Амири,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,Амири Душанбе,0,,phase2/tierB-2
+2026-12-02,M1,search_entities,Макпрогрес,18,,phase2/tierB-2
+2026-12-02,M1,traverse_network,MAKPROGRES ownership/officer,3,3 family shareholders,phase2/tierB-2
+2026-12-02,M1,search_entities,Ярич кондитерська фабрика,2,,phase2/tierB-2
+2026-12-02,M1,find_beneficial_owners,YARYCH_TOV,6,Yarych Holdings Ltd (CYP) + 1 UBO,phase2/tierB-2
+2026-12-02,M8,lookup_risk_factors,10 flag ids,10,definitions quoted in flags.csv,phase2/tierB-2
+2026-12-02,M8,lookup_risk_factors,5 flag ids,5,,phase2/tierB-2
+2026-12-02T16:45Z,M1,sayari.search_entities,Vonpar Alimentos,2,,phase2/tierB-3
+2026-12-02T16:46Z,M1,sayari.find_beneficial_owners,VONPAR_ALIM,0,,phase2/tierB-3
+2026-12-02T16:47Z,M1,sayari.get_entity_profile,VONPAR_ALIM,1,no shareholders,phase2/tierB-3
+2026-12-02T16:48Z,M4/M8,sayari.check_watchlist,VONPAR_ALIM,0,,phase2/tierB-3
+2026-12-02T16:49Z,M1,sayari.search_entities,Vonpar Participacoes,2,,phase2/tierB-3
+2026-12-02T16:57Z,M1,sayari.search_entities,Lantmannen Unibake Poland sp. z o.o.,1,sparse,phase2/tierB-3
+2026-12-02T16:58Z,M1,sayari.search_entities,UNIBAKE POLAND KRS name,1,,phase2/tierB-3
+2026-12-02T16:59Z,M1,sayari.find_beneficial_owners,LUB_POL,3,,phase2/tierB-3
+2026-12-02T17:01Z,M1,sayari.search_entities,Kaldu Sari Nabati Indonesia,14,,phase2/tierB-3
+2026-12-02T17:02Z,M1,sayari.find_beneficial_owners,KSNI,2,,phase2/tierB-3
+2026-12-02T17:03Z,M1,sayari.traverse_network,KSNI,2,,phase2/tierB-3
+2026-12-02T17:04Z,M4/M8,sayari.check_watchlist,KSNI,16,all trade adjacency; output saved,phase2/tierB-3
+2026-12-02T17:07Z,M1,sayari.search_entities,OOO Fatser,0,connection lost,phase2/tierB-3
+2026-12-02T17:08Z,M1,sayari.search_entities,OOO Fatser,2566,saved to file,phase2/tierB-3
+2026-12-02T17:09Z,M1,sayari.find_beneficial_owners,FAZER_OAO,13,,phase2/tierB-3
+2026-12-02T17:10Z,M1,sayari.get_entity_profile,FAZER_OAO,1,,phase2/tierB-3
+2026-12-02T17:11Z,M1,sayari.traverse_network,FAZER_OAO,5,predecessors/successor,phase2/tierB-3
+2026-12-02T17:12Z,M1,sayari.find_beneficial_owners,FAZER_RU_LLC,4,,phase2/tierB-3
+2026-12-02T17:14Z,M1,sayari.search_entities,Nuvibev SGPS,5,,phase2/tierB-3
+2026-12-02T17:17Z,M1,sayari.find_beneficial_owners,NUVIBEV,1,,phase2/tierB-3
+2026-12-02T17:18Z,M4,sayari.check_watchlist,NUVIBEV (pep),0,,phase2/tierB-3
+2026-12-02T17:19Z,M1,sayari.get_entity_profile,FONTEFREIXO (PRT node),1,100%,phase2/tierB-3
+2026-12-02T17:21Z,M1,sayari.search_entities,Fontefreixo,2,,phase2/tierB-3
+2026-12-02T17:22Z,M1,sayari.traverse_network,NUVIGROUP,10,,phase2/tierB-3
+2026-12-02T17:23Z,M1,sayari.find_beneficial_owners,FONTEFREIXO (MLT),2,,phase2/tierB-3
+2026-12-02T17:24Z,M1,sayari.search_entities,Mlinar pekarska industrija,6,,phase2/tierB-3
+2026-12-02T17:25Z,M1,sayari.find_beneficial_owners,MLINAR,1,,phase2/tierB-3
+2026-12-02T17:27Z,M1,sayari.search_entities,SEE Bakery International,7,,phase2/tierB-3
+2026-12-02T17:28Z,M1,sayari.find_beneficial_owners,ORSO_GLOBAL,0,,phase2/tierB-3
+2026-12-02T17:29Z,M1,sayari.get_entity_profile,SEEB_SARL,1,,phase2/tierB-3
+2026-12-02T17:30Z,M1,sayari.find_beneficial_owners,SEEB_TOPCO,3,,phase2/tierB-3
+2026-12-02T17:32Z,M4,sayari.check_watchlist,MLINAR (pep),0,,phase2/tierB-3
+2026-12-02T17:33Z,M1,sayari.search_entities,Papadopoulos E.J. Biscuits bread factory Greece,0,,phase2/tierB-3
+2026-12-02T17:35Z,M1,sayari.search_entities,PAPADOPOULOS OR query,0,,phase2/tierB-3
+2026-12-02T17:36Z,M1,sayari.search_entities,Papadopoulos Oinofyta,0,,phase2/tierB-3
+2026-12-02T17:37Z,M1,sayari.search_entities,Papadopoulos S.A. biscuits,16,,phase2/tierB-3
+2026-12-02T17:38Z,M1,sayari.find_beneficial_owners,PAPADOPOULOS,0,,phase2/tierB-3
+2026-12-02T17:39Z,M4,sayari.check_watchlist,PAPADOPOULOS (pep),0,,phase2/tierB-3
+2026-12-02T17:41Z,M1,sayari.search_entities,Patisen,85,saved,phase2/tierB-3
+2026-12-02T17:42Z,M8,sayari.check_watchlist,PATISEN,1,PSA sanctioned node,phase2/tierB-3
+2026-12-02T17:43Z,M1,sayari.get_entity_profile,PATISEN,1,,phase2/tierB-3
+2026-12-02T17:44Z,M8,sayari.get_entity_profile,PATISEN_SANC,1,South Korea list,phase2/tierB-3
+2026-12-02T17:50Z,M1,sayari.search_entities,Chipita Gida Uretim A.S.,12,,phase2/tierB-3
+2026-12-02T17:51Z,M1,sayari.find_beneficial_owners,CHIPITA_TR,0,,phase2/tierB-3
+2026-12-02T17:53Z,M1,sayari.get_entity_profile,CHIPITA_TR,1,,phase2/tierB-3
+2026-12-02T17:57Z,M4,sayari.check_watchlist,CHIPITA_TR (pep),0,,phase2/tierB-3
+2026-12-02T17:58Z,M1,sayari.search_entities,Ulduz Azerbaijan,1,irrelevant,phase2/tierB-3
+2026-12-02T18:00Z,M1,sayari.search_entities,Veyseloglu,113,saved,phase2/tierB-3
+2026-12-02T18:01Z,M4,sayari.check_watchlist,VEYSELOGLU (pep),33,trade adjacency only; saved,phase2/tierB-3
+2026-12-02T18:02Z,M1,sayari.search_entities,CRIS-TIM FAMILY HOLDING,3,,phase2/tierB-3
+2026-12-02T18:03Z,M1,sayari.find_beneficial_owners,CRISTIM_FH,3,,phase2/tierB-3
+2026-12-02T18:05Z,M4,sayari.check_watchlist,CRISTIM_FH (pep),0,,phase2/tierB-3
+2026-12-02T18:06Z,M1,sayari.search_entities,Societe Agro-Industrie de Cote d'Ivoire SAICI,0,,phase2/tierB-3
+2026-12-02T18:07Z,M1,sayari.search_entities,Agro-Industrie de Cote d'Ivoire,4,,phase2/tierB-3
+2026-12-02T18:09Z,M4,sayari.check_watchlist,AGROCI (pep),0,,phase2/tierB-3
+2026-12-02T18:10Z,M1,sayari.search_entities,Dodla Dairy Limited,26,,phase2/tierB-3
+2026-12-02T18:11Z,M4,sayari.check_watchlist,DODLA (pep),0,,phase2/tierB-3
+2026-12-02T18:12Z,M1/M3,sayari.find_beneficial_owners,DODLA,41,,phase2/tierB-3
+2026-12-02T18:13Z,M1,sayari.search_entities,Incom d.o.o. Ajdovscina sladoled,0,,phase2/tierB-3
+2026-12-02T18:14Z,M1,sayari.search_entities,INCOM proizvodnja sladoleda,1,unrelated,phase2/tierB-3
+2026-12-02T18:15Z,M1,sayari.search_entities,INCOM Ajdovscina,11,,phase2/tierB-3
+2026-12-02T18:17Z,M4,sayari.check_watchlist,"INCOM (pep, depth1)",1,ZDS GIZ,phase2/tierB-3
+2026-12-02T18:18Z,M1,sayari.search_entities,IMKON PLUS,many,saved,phase2/tierB-3
+2026-12-02T18:20Z,M1,sayari.get_entity_profile,IMKON_PLUS,1,,phase2/tierB-3
+2026-12-02T18:21Z,M1,sayari.find_beneficial_owners,IMKON_PLUS,1,,phase2/tierB-3
+2026-12-02T18:22Z,M8,sayari.check_watchlist,IMKON_PLUS,0,,phase2/tierB-3
+2026-12-02T18:24Z,M1,sayari.search_entities,Demerara Bakery,0,,phase2/tierB-3
+2026-12-02T18:25Z,M1,sayari.search_entities,SOMABIS,many,trade nodes; saved,phase2/tierB-3
+2026-12-02T18:27Z,M1,sayari.search_entities,Berk Snacks Turkmenistan,0,,phase2/tierB-3
+2026-12-02T18:29Z,M1,sayari.search_entity_facets,Zito,17847,,phase2/tierB-3
+2026-12-02T18:31Z,M1,sayari.search_entities,ZHITO LUKS AD Skopje,10,,phase2/tierB-3
+2026-12-02T18:32Z,M4,sayari.check_watchlist,ZITO_LUKS (pep),0,,phase2/tierB-3
+2026-12-02T18:33Z,M8,sayari.lookup_risk_factors,12 ids,10,debarment ids not recognised,phase2/tierB-3
+2026-12-02,M1,search_entity_facets,Uludağ İçecek,26,TUR 12; IP data 9; risk exports_ilab_child_labor 1,phase2/uludag
+2026-12-02,M1,search_entities,"""Uludağ İçecek""",25,ULUDAG_ICECEK matched on TUR tax ID + LEI; ERBAK_ULUDAG sister co (LEI); many branch/trade-name fragments,phase2/uludag
+2026-12-02,M1,get_entity_profile,ULUDAG_ICECEK,1,no shareholders; 3 directors; owner_of 22 (trademarks); trade sent 3597 recv 381; sugar suppliers ED&F Man & Thai Sugar Trading,phase2/uludag
+2026-12-02,M1,find_beneficial_owners,ULUDAG_ICECEK,0,no owners in Sayari,phase2/uludag
+2026-12-02,M2,find_downstream_entities,ULUDAG_ICECEK,0,no subsidiaries in Sayari,phase2/uludag
+2026-12-02,M2,traverse_network,ULUDAG_ICECEK owner_of/has_director,25,22 trademarks (AUS/USA/GBR/CAN) + 3 directors (private; one shares founding-family surname),phase2/uludag
+2026-12-02,M1,get_entity_profile,ERBAK_ULUDAG,1,"LEI-only node, status inactive, same street address as ULUDAG_ICECEK; no relationships",phase2/uludag
+2026-12-02,M4/M8,check_watchlist,ULUDAG_ICECEK depth1,0,no sanctions/PEP/regulatory paths,phase2/uludag
+2026-12-02,M6,get_upstream_supply_chain,"ULUDAG_ICECEK product 1701,1702,2106,3923,7612,2009",16,"sugar: ED&F Man Sugar, Thai Sugar Trading Corp (ILAB child-labour flag); closures Guala/Pelliconi; juice concentrates ES/ISR/NLD; Givaudan (EUDR palm flag)",phase2/uludag
+2026-12-02,M7,traverse_network,ULUDAG_ICECEK ships_to,40,"40 of 68 buyers listed (export mode, no countries); diaspora/ethnic importers DEU/NLD/BEL/GBR/SWE/NOR, Gulf (KWT/SAU), Balkans (ALB/XKX/MKD), Caucasus/Central Asia; country inferred from names only",phase2/uludag
+2026-12-02,M1,search_entities,"""WOW NUTRITION INDUSTRIA E COMERCIO""",14,Main node in recuperacao judicial; alias BS&C Industria e Comercio,phase2/wow-nutrition
+2026-12-02,M1,get_entity_profile,WOW_SA,1,"S.A. fechada: no shareholders in Receita; shareholder_of Gold Nutrition, Coco Verde (100%), ABSN (former)",phase2/wow-nutrition
+2026-12-02,M1,search_entities,"""BS&C EMPREENDIMENTOS E PARTICIPACOES""",1,IFC ESRS contracting holding,phase2/wow-nutrition
+2026-12-02,M1,get_entity_profile,BSC_EMP,1,"Holds Gold Nutrition 100%, Brasfanta Amazonia 100%; auditor PwC; no shareholders shown",phase2/wow-nutrition
+2026-12-02,M1,search_entities,"""OEP Nutricao Participacoes""",0,,phase2/wow-nutrition
+2026-12-02,M1,search_entities,OEP Nutricao Participacoes,1,OEP BRASIL NUTRICAO PARTICIPACOES LTDA (closed 2015),phase2/wow-nutrition
+2026-12-02,M1,find_beneficial_owners,OEP_BR_NUTR,2,OEP BPO Cooperatief U.A. (Amsterdam address) and JPMC Heritage Parent LLC (Delaware address),phase2/wow-nutrition
+2026-12-02,M1,get_entity_profile,OEP_BR_NUTR,1,"closed 2015-08-17; both shareholders former, ""domiciliado no exterior""",phase2/wow-nutrition
+2026-12-02,M7,search_trade_facets(shipments),Wow Nutrition,44,20 rows HS 220299 BRA->PRY by trade node; rest are namesakes,phase2/wow-nutrition
+2026-12-02,M4,check_watchlist,WOW_SA depth2,0,,phase2/wow-nutrition
+2026-12-02,M2,search_entities,SUFRESH,27,IP nodes MEX/USA/CAN/CHN,phase2/wow-nutrition
+2026-12-02,M2,get_entity_profile,TM_SUFRESH_MEX,1,owner WOW INDUSTRIA E COMERCIO LTDA.,phase2/wow-nutrition
+2026-12-02,M2,find_downstream_entities,YILDIZ (offset 0),50,continue available,phase2/yildiz
+2026-12-02,M2,find_downstream_entities,YILDIZ (offset 50),50,"continue available, not fetched; 30+ rows via possibly_same_as (German start-ups)",phase2/yildiz
+2026-12-02,M2-brands,search_entities,McVitie's,100,96 IP entities,phase2/yildiz
+2026-12-02,M2-brands,get_entity_profile,TM_MCVITIES_CA,1,owner United Biscuits UK Ltd,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_BISKUVI,2,KARSA marks only,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),UB_UK,~100,"McVitie's, Jacob's, Carr's, Penguin...",phase2/yildiz
+2026-12-02,M2-brands,search_entities,ULKER,100,no IP entity in first 100,phase2/yildiz
+2026-12-02,M2-brands,search_entities,GODIVA,100,no IP entity in first 100,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),GODIVA_INC,~60,Godiva marks,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_ALT1,0,,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_ALT2,0,,phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),YILDIZ,~60,"ÜLKER, Biskrem, Alpella, Cola Turka, pladis...",phase2/yildiz
+2026-12-02,M2-brands,traverse_network(entity_types=intellectual_property),ULKER_CIKOLATA,0,,phase2/yildiz

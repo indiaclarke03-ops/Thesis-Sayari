@@ -1,0 +1,82 @@
+group,child_key,parent_key,relation,pct,as_of_date,evidence_grade,source_url,retrieved_date,notes
+coca-cola-system,CCI_001,CCI,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+coca-cola-system,CCI_002,CCI,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+coca-cola-system,CCI_003,CCI,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+coca-cola-system,CCI_004,CCI,has_branch,,,B,,2026-12-02,parent as shown by Sayari path: Coca-Cola İçecek A.Ş. (main node)
+coca-cola-system,CCI_005,CCI_KAP,has_subsidiary,99.97,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_006,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_007,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_008,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_009,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_010,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_011,CCI_KAP,has_subsidiary,99.34,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_012,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_013,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_014,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_015,CCI_KAP,has_subsidiary,59.5,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_016,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_017,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_018,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_019,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_020,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_021,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_022,CCI_KAP,shareholder_of,50,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_023,CCI_KAP,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: COCA-COLA İÇECEK A.Ş. (KAP node)
+coca-cola-system,CCI_024,CCI_HOLLAND,beneficial_owner_of,,,B,,2026-12-02,parent as shown by Sayari path: CCI International Holland B.V.
+coca-cola-system,AGH_025,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_026,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_027,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_028,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_029,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_030,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_031,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_032,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_033,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_034,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_035,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_036,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_037,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_038,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_039,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_040,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_041,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_042,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_043,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_044,AG_ANADOLU,shareholder_of,,,B,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_045,AG_ANADOLU,has_subsidiary,,,B,,2026-12-02,parent as shown by Sayari path: ANADOLU-ISUZU OTOMOTİV SANAYİİ VE TİCARET ANONİM ŞİRKETİ
+coca-cola-system,AGH_046,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG Anadolu Grubu Holding A.Ş.
+coca-cola-system,AGH_047,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+coca-cola-system,AGH_048,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDING A.S.
+coca-cola-system,AGH_049,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİ A.Ş.
+coca-cola-system,AGH_050,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_051,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_052,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_053,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_054,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_055,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_056,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_057,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_058,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_059,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_060,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_061,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_062,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_063,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_064,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_065,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_066,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: ANADOLU EFES BİRACILIK VE MALT SANAYİİ ANONİM ŞİRKETİ
+coca-cola-system,AGH_067,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+coca-cola-system,AGH_068,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_069,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_070,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_071,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_072,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_073,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_074,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_075,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_076,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+coca-cola-system,AGH_077,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_078,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG ANONİM ŞİRKETİ
+coca-cola-system,AGH_079,AG_ANADOLU,possibly_same_as,,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+coca-cola-system,AGH_080,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.
+coca-cola-system,AGH_081,AG_ANADOLU,(path truncated in preview),,,C,,2026-12-02,parent as shown by Sayari path: AG ANADOLU GRUBU HOLDİNG A.Ş.

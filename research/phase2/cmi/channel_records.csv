@@ -1,0 +1,2 @@
+record_id_local,group,recipient_entity,public_body,public_body_country,channel,amount,currency,amount_type,price_basis,date,source_url,retrieved_date,evidence_grade,match_confidence,notes
+CR1,CMI (Corporacion Multi Inversiones),CMI_ALIM_GTM,Guatemala General Registry for State Acquisitions (RGAE),GTM,procurement,,,no_amount_disclosed,,,https://sistema.rgae.gob.gt/consulta-proveedores,2026-12-02,B,high,Registered in the state-supplier registry (Sayari). Registration is not a contract; no award found in the sources searched

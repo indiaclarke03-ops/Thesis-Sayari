@@ -1,0 +1,19 @@
+group,entity_key,name,country_iso3,entity_kind,relation_to_group,pct,as_of_date,match_confidence,evidence_grade,source_url,retrieved_date,notes
+Pandurata (Bauducco),PAND_ALIM,PANDURATA ALIMENTOS LTDA,BRA,manufacturing,subsidiary,99.99,2026-09-28,high,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,"Operating company and IFC borrower; ~98 registered branches (plants, DCs)"
+Pandurata (Bauducco),PAND_PART,PANDURATA PARTICIPACOES LTDA.,BRA,holding,subsidiary,100 (family),2026-09-28,high,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,Top holding; 3 private family shareholders
+Pandurata (Bauducco),BEDECE,BEDECE COMERCIO E PARTICIPACOES LTDA,BRA,holding,associate,residual,2018,high,A,https://disclosures.ifc.org/project-detail/SII/40796/bauducco-growth,2026-12-02,Second (minority) holder of PAND_ALIM
+Pandurata (Bauducco),BAUD_CIA,BAUDUCCO & CIA LTDA,BRA,manufacturing,subsidiary,,former,medium,B,,2026-12-02,Former PAND_PART holding (flag former); ~40 branches
+Pandurata (Bauducco),BAUD_NORDESTE_SA,BAUDUCCO NORDESTE S.A.,BRA,unknown,subsidiary,,,medium,B,,2026-12-02,Held via BAUD_CIA
+Pandurata (Bauducco),PAND_NORDESTE,PANDURATA NORDESTE LTDA,BRA,manufacturing,subsidiary,99.99,former,medium,B,,2026-12-02,Rio Largo (AL) address
+Pandurata (Bauducco),BAUD_MINAS,BAUDUCCO MINAS LTDA,BRA,unknown,subsidiary,99.99,former,medium,B,,2026-12-02,Extrema (MG)
+Pandurata (Bauducco),BAUD_COMERCIAL,BAUDUCCO COMERCIAL LTDA,BRA,distribution,subsidiary,99.99,former,medium,B,,2026-12-02,
+Pandurata (Bauducco),PAND_ASSESSORIA,PANDURATA ASSESSORIA COMERCIAL LTDA,BRA,other,subsidiary,99.99,former,medium,B,,2026-12-02,
+Pandurata (Bauducco),PAND_VAREJO,PANDURATA VAREJO DE ALIMENTOS LTDA,BRA,distribution,subsidiary,100,2026-09-28,high,B,,2026-12-02,Retail (Casa Bauducco)
+Pandurata (Bauducco),ELLECE_VAREJO,ELLECE VAREJO DE ALIMENTOS LTDA,BRA,distribution,subsidiary,99.99,2026-09-28,high,B,,2026-12-02,Retail
+Pandurata (Bauducco),ELLECE_LOG,ELLECE LOGISTICA LTDA,BRA,distribution,subsidiary,100,2026-09-28,high,B,,2026-12-02,Logistics
+Pandurata (Bauducco),BETA_COMMERCE,BETA COMMERCE LTDA,BRA,distribution,subsidiary,,2026-09-28,medium,B,,2026-12-02,E-commerce (name)
+Pandurata (Bauducco),INTERFACE_CC,INTERFACE CENTRO DE COMPUTACAO LTDA,BRA,other,subsidiary,,2026-09-28,medium,B,,2026-12-02,IT services
+Pandurata (Bauducco),BAUD_FOODS_US,BAUDUCCO FOODS INC,USA,distribution,subsidiary,,,medium,B,,2026-12-02,Equity not in Sayari; name + intra-group trade
+Pandurata (Bauducco),BAUD_MFG_US,BAUDUCCO MANUFACTURING INC,USA,manufacturing,subsidiary,,,medium,B,,2026-12-02,Equity not in Sayari
+Pandurata (Bauducco),BAUD_USA_HOLD,BAUDUCCO USA HOLDING COMPANY,USA,holding,subsidiary,,,low,C,,2026-12-02,Name only; unconfirmed
+Pandurata (Bauducco),PAND_PERU,PANDURATA ALIMENTOS PERU SAC,PER,distribution,subsidiary,,,medium,B,,2026-12-02,Equity not in Sayari

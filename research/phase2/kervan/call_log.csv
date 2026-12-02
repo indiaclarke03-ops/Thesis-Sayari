@@ -1,0 +1,16 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Kervan Gıda,165,TUR 129; regulatory_action 4; adverse_media 1
+2026-12-02,M1,search_entities,"""Kervan Gıda Sanayi""",13,KERVAN_GIDA matched on tax ID+MERSIS+LEI; ticker node XIST:KRVGD separate; Acuris 'Kervan Gida ... Limited Sirketi' (different legal form) flagged reputational
+2026-12-02,M1,get_entity_profile,KERVAN_GIDA,1,reg 1994-09-01; regulatory_action flag; owner_of 15 trademarks; issuer of 2 securities; 6 directors/9 officers (private); trade sent 8629 recv 885
+2026-12-02,M8,check_watchlist,KERVAN_GIDA depth2 full,14,all 14 hits are 2-hop trade counterparties (sanctioned RUS/UKR-listed entities via machinery/starch suppliers); none attributable to Kervan; source of Kervan's own regulatory_action flag not exposed
+2026-12-02,M1,get_entity_profile,KERVAN_GIDA_TICKER,1,KAP annual-report node; no shareholder relationships
+2026-12-02,M2,find_downstream_entities,KERVAN_GIDA,2,Kervan International AB (SWE) and ErTi Food Handels GmbH (DEU) via possibly_same_as node only
+2026-12-02,M2,traverse_network,KERVAN_GIDA owner_of,15,"trademarks BEBETO (USPTO/IMPI/IP Australia/CIPO), DEXTERS (USPTO/IMPI), KERVAN, TAPZ, BONY VITA, KOOSBY, KOOZBY, COSBY, LE CAFE"
+2026-12-02,M6,get_upstream_supply_chain,KERVAN_GIDA product sugar/glucose/palm/cocoa/gelatin,24,"gelatin PAK/BRA (NTP, Halal Gelatin, Gelita, Rousselot, Gelnex); sugar Wilmar Sugar (ILAB child+forced flags), Al Khaleej, Cosumar, Tereos, Tate&Lyle; glucose/starch CHN (Qinhuangdao Lihua, Qiqihar Longjiang Fufeng); Matco Foods PAK (ILAB child flag)"
+2026-12-02,M7,traverse_network,KERVAN_GIDA ships_to,40,"40 of 102 buyers: own subsidiaries (Kervan USA, Kervan Gida UK, MCC Egypt), retailers BIM Maroc, WMB Supermercados do Brasil, ATB-Market (UKR), Zeeman, Cloetta UK; ECU, MYS, THA, LBN, SRB buyers"
+2026-12-02,M8,lookup_risk_factors,"regulatory_action,soe_adjacent,exports_ilab_child_labor,state_owned,reputational_risk_*,mass_address_usage,owned_by_regulatory_action_entity",10,definitions recorded (shared across the four groups)
+2026-12-02,web,tavily_search,EBRD Kervan Gida project Confecto,8,"IATI 56503 EUR40m (2025), 53944 EUR22m (2023); 2018 USD7.5m loan for Manisa jelly line"
+2026-12-02,web,tavily_search,KRVGD ortaklık yapısı,8,IPO Nov-Dec 2020; 7 founding-family/partner individuals ~8-9% each; KAP demerger notice lists shareholdings; KAP subsidiary list
+2026-12-02,web,tavily_search,Kervan bağlı ortaklıklar (kap.org.tr / kervangida.com),6,KAP company page + 2025 annual report list subsidiaries incl. ZPC Otmuchów 67% and PWC Odra 74.8%
+2026-12-02,web,tavily_search,Kervan FDA import alert / recall,6,nothing specific to Kervan found
+2026-12-02,web,tavily_extract,kap.org.tr Kervan company page,1,subsidiary table read (grade A source)

@@ -1,0 +1,2 @@
+row_id,buyer_entity_key,supplier_name_or_key,supplier_country,hs_code,product,period_from,period_to,shipment_count,supplier_risk_flags,coverage_note,evidence_grade,notes,source_url,retrieved_date
+U0,IMLEK_AD;BAMBI_AD,(none returned),,,,,,0,,No SRB import data on registry nodes in Sayari (consistent with pilot finding for SRB),B,"searched, not found in the sources searched"

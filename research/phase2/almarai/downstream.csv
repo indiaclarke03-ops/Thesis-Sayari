@@ -1,0 +1,4 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes,source_url,retrieved_date
+D1,BEYTI_TRADE,KEUKENHOF_GHA; IMEXCO_GHA,GHA,0402;2009;2202,"Almarai flavoured milk, Beyti/Almarai fruit drinks, UHT milk",2023-02-11,2025-12-04,78,N,Ghana import data,B,No Ghana measure in regulation.json; products incl. flavoured milk and sweetened fruit drinks,,2026-12-02
+D2,BEYTI_TRADE,SAAZ_UZB,UZB,2202;2009,"Almarai nectars, sweetened drinks",2025-11-03,2025-11-03,4,N,Uzbekistan import data,B,No UZB measure in regulation.json,,2026-12-02
+D3,BEYTI_TRADE,Masar Marine Services and others,SWE;BEL;NLD,2009,assorted juice,2025-08-16,2025-09-20,8,Y,EU-bound rows (SWE marketing-to-children rule 2010),B,Small volumes,,2026-12-02
