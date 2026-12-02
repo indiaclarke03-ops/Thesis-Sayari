@@ -253,7 +253,8 @@ DFI_RX = re.compile(r"\b(EBRD|IFC|EIB|IDB|DEG|FMO|Proparco)\b")
 for r in rows("all_state_links"):
     rel = r.get("relation(owns/owned_by/soe_flag)", "")
     note = (r.get("two_hands_test_note", "") + " " + r.get("notes", "")).lower()
-    if rel != "owns" or not publishable(r) or re.search(r"not found|searched,|no state|none found", note) or "none" in r.get("public_body", "").lower():
+    if rel != "owns" or not publishable(r) or re.search(r"not found|searched,|no state|none found|no \w+ state equity|put nothing|nothing in|applied to", note) \
+            or "none" in r.get("public_body", "").lower():
         continue
     body = clean(r.get("public_body", ""))
     state.append({"public_body": body, "body_country": r.get("public_body_country", "")[:3], "body_type": col(r, "body_type"),
@@ -499,15 +500,179 @@ meta = {"data_version": DATA_VERSION, "build_date": date.today().isoformat(), "p
         "what_this_adds_draft": clean(adds.group(0)) if adds else None,
         "citation": f"Clarke, India. 2026. “{SITE_TITLE}: {SITE_SUBTITLE}.” Data version {DATA_VERSION}. https://indiaclarke03-ops.github.io/Thesis-Sayari/."}
 
+# ---------------------------------------------------------------- public bodies, countries, records, network (explorer)
+BODY_CANON = [(r"\bEBRD\b|European Bank for Reconstruction", "EBRD"), (r"\bIFC\b|International Finance Corporation|IDA20", "IFC"),
+              (r"\bEIB\b|European Investment Bank", "EIB"), (r"IDB Invest|Inter-American Investment", "IDB Invest"),
+              (r"NBIM|Norges Bank|Government Pension Fund Global", "Norges Bank Investment Management (NBIM)"), (r"\bBNDES", "BNDES (Brazil)"),
+              (r"\bDEG\b", "DEG (Germany)"), (r"Public Investment Fund|\bPIF\b", "Public Investment Fund (Saudi Arabia)"),
+              (r"SALIC|Saudi Agricultural and Livestock", "SALIC (Saudi Arabia)"), (r"BIESS", "BIESS (Ecuador)"),
+              (r"Republic of Croatia|DUUDI|CERP|HZMO", "Republic of Croatia"), (r"Development Bank of Kazakhstan|\bDBK\b|Baiterek", "Development Bank of Kazakhstan"),
+              (r"\bFMO\b", "FMO (Netherlands)"), (r"Proparco", "Proparco (France)"), (r"\bADB\b|Asian Development Bank", "Asian Development Bank"),
+              (r"APG", "APG (Netherlands)"), (r"US federal government|USASpending|Defense Commissary", "US federal government")]
+
+
+def body_canon(name: str) -> str:
+    for rx, lab in BODY_CANON:
+        if re.search(rx, name or ""):
+            return lab
+    return clean(re.sub(r"\s*\(.*?\)\s*", " ", name or "")).strip() or "Unknown body"
+
+
+LENDER_NAMES = {"IFC", "EBRD", "EIB", "IDB Invest"}
+bodies = defaultdict(lambda: {"name": "", "slug": "", "kinds": set(), "countries": set(), "links": []})
+
+
+def add_body(name, kind, group, unit, amount, currency, date_, prov_):
+    n = body_canon(name)
+    b = bodies[n]; b["name"] = n; b["slug"] = slugify(n); b["kinds"].add(kind)
+    b["links"].append({"group": group, "group_slug": GROUP_SLUG.get(group), "channel": kind, "amount": amount, "currency": currency,
+                       "amount_type": unit, "date": date_, **prov_})
+
+
+for d in out_deals:
+    add_body(d["lender"], "thesis_dfi", d["parent"], "dfi_commitment_thesis", round(d["t1"] or d["sc_t1"], 1), "USD m (2024)", str(d["year"]),
+             {"grade": "A", "confidence": "high", "source": {"label": f"Thesis data ({d['id']})", "url": d["source_url"], "type": "primary"}, "retrieved": None})
+for x in state:
+    add_body(x["public_body"], "dfi_as_shareholder" if x["lender_as_shareholder"] else ("sovereign_or_public_pension_fund"
+             if re.search(r"fund|pension|PIF|SALIC|NBIM|APG|GOSI|insurance", x["public_body"], re.I) else "state_equity"),
+             x["group"], "ownership_pct_only", x["pct"], "%" if x["pct"] is not None else None, x["as_of"],
+             {k: x[k] for k in ("grade", "confidence", "source", "retrieved")})
+CH_KIND = {"dfi_other": "other_dfi_or_eca", "eca": "other_dfi_or_eca", "sovereign_fund": "sovereign_or_public_pension_fund", "public_pension": "sovereign_or_public_pension_fund",
+           "subsidy": "subsidy_or_tax_incentive", "tax_incentive": "subsidy_or_tax_incentive", "procurement": "procurement", "state_equity": "state_equity"}
+for x in channels:
+    add_body(x["public_body"], CH_KIND.get(x["channel"], x["channel"]), x["group"], x["amount_type"], x["amount"], x["currency"], x["date"],
+             {k: x[k] for k in ("grade", "confidence", "source", "retrieved")})
+for x in state + channels:
+    bodies[body_canon(x["public_body"])]["countries"].add(x.get("body_country") or "")
+bodies_out = []
+for b in bodies.values():
+    groups_reached = sorted({l["group"] for l in b["links"] if l["group"]})
+    by_unit = defaultdict(lambda: defaultdict(float))  # per group and amount_type only; never across types
+    for l in b["links"]:
+        if l["amount"] is not None and l["group"] and l["amount_type"] not in ("ownership_pct_only",):
+            by_unit[l["group"]][f'{l["amount_type"]}|{l["currency"]}'] += l["amount"]
+    bodies_out.append({"name": b["name"], "slug": b["slug"], "is_thesis_lender": b["name"] in LENDER_NAMES, "kinds": sorted(b["kinds"]),
+                       "countries": sorted(c for c in b["countries"] if c), "n_groups": len(groups_reached), "groups": groups_reached,
+                       "per_group_by_unit": {g: {k: round(v, 2) for k, v in u.items()} for g, u in by_unit.items()},
+                       "links": b["links"]})
+bodies_out.sort(key=lambda b: (-b["is_thesis_lender"], -b["n_groups"], b["name"]))
+
+COUNTRY_ISO = {"Mexico": "MEX", "Colombia": "COL", "Brazil": "BRA", "USA": "USA", "India": "IND", "UK": "GBR"}
+cov_by = {c["country_iso3"]: c for c in coverage["countries"]}
+countries_out = {}
+for iso in sorted({d["iso3"] for d in out_deals if d["iso3"]} | set(cov_by) | set(COUNTRY_ISO.values())):
+    ds = [d for d in out_deals if d["iso3"] == iso]
+    countries_out[iso] = {"iso3": iso, "name": iso_name.get(iso, iso), "coverage": cov_by.get(iso),
+                          "deals": [{"id": d["id"], "lender": d["lender"], "year": d["year"], "company": d["company"], "parent": d["parent"], "usd_m": round(d["t1"] or d["sc_t1"], 1)} for d in ds],
+                          "groups": sorted({d["parent"] for d in ds if d["parent"]}),
+                          "regulation": [r for r in OUTPUTS_REG if r["iso3"] == iso] if False else [{k: r[k] for k in ("domain", "strength", "year", "end")} for r in regulation if r["iso3"] == iso],
+                          "lawsuits": [{k: x[k] for k in ("id", "filed", "plaintiff", "law", "m5_class")} for x in lit if COUNTRY_ISO.get(x["country"]) == iso],
+                          "state_bodies": sorted({body_canon(x["public_body"]) for x in state + channels if x.get("body_country") == iso}),
+                          "trade_rows": sum(1 for t in trade if t["counterparty_country"] == iso)}
+
+# unified records table (one row = one sourced link or amount; amounts keep their own amount_type)
+records = []
+def rec(kind, group, subject, relation, obj, amount, amount_type, currency, date_, country, r):
+    records.append({"kind": kind, "group": group, "subject": subject, "relation": relation, "object": obj, "amount": amount, "amount_type": amount_type,
+                    "currency": currency, "date": date_, "country": country, "grade": r.get("grade"), "confidence": r.get("confidence"),
+                    "source": (r.get("source") or {}).get("label"), "source_url": (r.get("source") or {}).get("url")})
+for d in out_deals:
+    rec("thesis_dfi", d["parent"], d["lender"], "lends to", d["company"], round(d["t1"] or d["sc_t1"], 1), "dfi_commitment_thesis", "USD m (2024)", str(d["year"]), d["iso3"],
+        {"grade": "A", "confidence": "high", "source": {"label": f"Thesis data ({d['id']})", "url": d["source_url"]}})
+for e in edges:
+    rec("ownership", e["group"], e["parent"], "owns", e["child"], e["pct"], "ownership_pct_only" if e["pct"] is not None else None, "%" if e["pct"] is not None else None, e["as_of"], e["jurisdiction"], e)
+for x in state:
+    rec("state_or_dfi_equity", x["group"], x["public_body"], "holds equity in", x["target"], x["pct"], "ownership_pct_only", "%" if x["pct"] is not None else None, x["as_of"], x["body_country"], x)
+for x in channels:
+    rec(CH_KIND.get(x["channel"], x["channel"]), x["group"], x["public_body"], {"procurement": "contracts with", "subsidy": "subsidises", "tax_incentive": "subsidises",
+        "sovereign_fund": "holds", "public_pension": "holds", "dfi_other": "lends to", "state_equity": "holds equity in"}.get(x["channel"], "reaches"), x["recipient"],
+        x["amount"], x["amount_type"], x["currency"], x["date"], x["body_country"], x)
+for x in peps:
+    rec("official", x["group"], f'{x["name"]} ({x["office"]}, {x["office_dates"]})', "officer of", x["entity"], None, None, None, x["role_dates"], None, x)
+for x in flags:
+    rec("flag", x["group"], x["entity"], "flagged for", x["category"] or x["flag"], None, None, None, x["date"], None, x)
+for x in lit:
+    if x["m5_class"] in ("C1_common_control", "C2_shared_minority", "C3_jv_partner", "C4_non_tier1_or_historic", "label_only") and x.get("grade"):
+        rec("litigation", x.get("litigant_parent_display"), x["plaintiff"], f'sued ({x["m5_class"]})', x["defendant"], None, None, None, str(x["filed"] or ""), COUNTRY_ISO.get(x["country"]), x)
+for t in trade:
+    if t["result"] == "record":
+        rec("trade_" + t["direction"], t["group"], t["counterparty"] if t["direction"] == "upstream" else t["firm"], "supplies" if t["direction"] == "upstream" else "ships to",
+            t["firm"] if t["direction"] == "upstream" else (t["counterparty"] or t["counterparty_country"]), t["shipments"], "shipment_count" if t["shipments"] is not None else None, None,
+            t["period_to"], t["counterparty_country"], t)
+for b in brands:
+    rec("brand", b["group"], b["owner"], "holds trademark", b["brand"], None, None, None, b["year"], b["owner_country"], b)
+
+# typed network (nodes: groups, public bodies, lenders, litigant parents, countries, named PEPs)
+nodes, links = {}, []
+def node(nid, label, ntype, **kw):
+    nodes.setdefault(nid, {"id": nid, "label": label, "type": ntype, **kw})
+for g in groups:
+    node("g:" + g["slug"], g["parent"], "group", tier=g["tier"], t1=g["t1"], slug=g["slug"])
+def link(src, dst, etype, r, **kw):
+    links.append({"source": src, "target": dst, "type": etype, "grade": r.get("grade"), "confidence": r.get("confidence"),
+                  "source_label": (r.get("source") or {}).get("label"), **kw})
+lend = defaultdict(float)
+for d in out_deals:
+    if GROUP_SLUG.get(d["parent"]):
+        lend[(d["lender"], GROUP_SLUG[d["parent"]])] += d["t1"] or d["sc_t1"]
+for (ln, gs), v in lend.items():
+    node("b:" + slugify(ln), ln, "lender", slug=slugify(ln)); link("b:" + slugify(ln), "g:" + gs, "lends", {"grade": "A", "confidence": "high", "source": {"label": "Thesis data"}}, usd_m=round(v, 1))
+ETYPE = {"dfi_as_shareholder": "owns", "state_equity": "owns", "sovereign_or_public_pension_fund": "holds", "subsidy_or_tax_incentive": "subsidises",
+         "procurement": "contracts with", "other_dfi_or_eca": "lends"}
+seen = set()
+for b in bodies_out:
+    for l in b["links"]:
+        if l["channel"] == "thesis_dfi" or not l["group_slug"]:
+            continue
+        key = (b["slug"], l["group_slug"], l["channel"])
+        if key in seen:
+            continue
+        seen.add(key)
+        node("b:" + b["slug"], b["name"], "lender" if b["is_thesis_lender"] else "body", slug=b["slug"])
+        link("b:" + b["slug"], "g:" + l["group_slug"], ETYPE.get(l["channel"], "reaches"), l, channel=l["channel"])
+for cg in court_groups:
+    pid = "p:" + slugify(cg["parent"])
+    gslug = GROUP_SLUG.get({"PepsiCo": "PepsiCo", "Sigma Alimentos (Alfa)": "Sigma Alimentos (Alfa)", "Nestlé": "Nestle", "The Coca-Cola Company": "Coca-Cola system"}.get(cg["parent"], ""), None)
+    node(pid if not gslug else "g:" + gslug, cg["parent"], "group" if gslug else "litigant_parent")
+    src = "g:" + gslug if gslug else pid
+    for f in cg["funded"]:
+        fs = GROUP_SLUG.get(f["thesis_parent"])
+        if fs and "g:" + fs != src:
+            link(src, "g:" + fs, "owns", {"grade": "A", "confidence": "high", "source": {"label": "M5 research (S008)"}}, relation=f["relation"])
+    for iso in sorted({COUNTRY_ISO.get(s_["country"]) for s_ in cg["lawsuits"]} - {None}):
+        node("c:" + iso, iso_name.get(iso, iso), "country", iso3=iso)
+        n = sum(1 for s_ in cg["lawsuits"] if COUNTRY_ISO.get(s_["country"]) == iso)
+        link(src, "c:" + iso, "sued", cg["lawsuits"][0], n=n)
+for x in peps:
+    pid = "o:" + slugify(x["name"])
+    node(pid, x["name"], "official", office=x["office"], office_dates=x["office_dates"])
+    if x["group_slug"]:
+        link(pid, "g:" + x["group_slug"], "officer of", x)
+tr = defaultdict(lambda: [0, None])
+for t in trade:
+    if t["result"] == "record" and t["counterparty_country"] and GROUP_SLUG.get(t["group"] or ""):
+        k = (GROUP_SLUG[t["group"]], t["counterparty_country"], "buys from" if t["direction"] == "upstream" else "ships to")
+        tr[k][0] += 1; tr[k][1] = t
+for (gs, iso, et), (n, t) in tr.items():
+    node("c:" + iso, iso_name.get(iso, iso), "country", iso3=iso)
+    link("g:" + gs, "c:" + iso, et, t, rows=n)
+used = {l["source"] for l in links} | {l["target"] for l in links}
+network = {"nodes": [n for n in nodes.values() if n["id"] in used], "links": links,
+           "edge_types": ["lends", "owns", "holds", "subsidises", "contracts with", "officer of", "sued", "buys from", "ships to"]}
+
 OUTPUTS = {"meta": meta, "groups": groups, "deals": out_deals, "ownership": edges, "state": state, "people": peps, "flags": flags, "trade": trade,
            "atlas": atlas, "brands": brands, "channels": {"records": channels, "matrix": matrix}, "litigation": lit, "coverage": coverage,
-           "findings": findings, "cases": case_files, "courtroom": courtroom, "regulation": [{k: r[k] for k in ("iso3", "country", "domain", "strength", "year", "end")} for r in regulation]}
+           "findings": findings, "cases": case_files, "courtroom": courtroom, "bodies": bodies_out, "countries": countries_out,
+           "records": records, "network": network, "regulation": [{k: r[k] for k in ("iso3", "country", "domain", "strength", "year", "end")} for r in regulation]}
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     for name, obj in OUTPUTS.items():
         (OUT / f"{name}.json").write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    keys = ["kind", "group", "subject", "relation", "object", "amount", "amount_type", "currency", "date", "country", "grade", "confidence", "source", "source_url"]
+    with open(OUT / "records.csv", "w", newline="", encoding="utf-8") as fh:
+        w = csv.DictWriter(fh, fieldnames=keys); w.writeheader(); w.writerows(records)
     print(f"public/data: {len(OUTPUTS)} files | deals {len(out_deals)} | edges {len(edges)} | state {len(state)} | PEPs named {len(peps)} | "
           f"flags {len(flags)} | trade {len(trade)} | atlas {len(atlas)} | brands {len(brands)} | channels {len(channels)} | "
           f"M5 C1 {m5_summary['c1_common_control']}/{m5_summary['named_company_rows']}")

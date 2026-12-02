@@ -80,3 +80,30 @@ a:hover { text-decoration-thickness: 2px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- shared: markdown, cite, buttons, tables, chips (Phase 5) ---------- */
+.btn { all: unset; cursor: pointer; display: inline-block; padding: .4rem .8rem; border: 1px solid var(--rule); border-radius: 999px; font-size: .85rem; color: var(--ink); background: var(--card); }
+.btn:hover { border-color: var(--ink-3); }
+.cite { margin: 2rem 0 0; font-size: .85rem; color: var(--ink-2); max-width: var(--measure); }
+.cite summary { cursor: pointer; font-weight: 600; color: var(--ink); }
+.cite__text { background: var(--card); border: 1px solid var(--rule-2); border-radius: var(--radius); padding: .6rem .8rem; }
+.md { max-width: var(--measure); color: var(--ink-2); }
+.md p, .md-list { margin: .6rem 0; }
+.md-h { font-family: var(--serif); font-weight: 500; color: var(--ink); margin: 1.6rem 0 .5rem; }
+h2.md-h { font-size: 1.6rem; } h3.md-h { font-size: 1.25rem; } h4.md-h, h5.md-h { font-size: 1.05rem; }
+.md-sub { margin-left: 1.2rem; }
+.md-pre { background: var(--card); border: 1px solid var(--rule-2); border-radius: var(--radius); padding: .8rem 1rem; overflow-x: auto; font-size: .8rem; line-height: 1.45; color: var(--ink); }
+.md-tablewrap, .tablewrap { overflow-x: auto; border: 1px solid var(--rule-2); border-radius: var(--radius); background: var(--card); margin: .8rem 0; max-width: 100%; }
+.md-table, .table { border-collapse: collapse; width: 100%; font-size: .85rem; }
+.md-table th, .table th { text-align: left; font-weight: 600; color: var(--ink-3); font-size: .74rem; letter-spacing: .05em; text-transform: uppercase; padding: .55rem .7rem; border-bottom: 1px solid var(--rule); background: var(--card); }
+.md-table td, .table td { padding: .5rem .7rem; border-bottom: 1px solid var(--rule-2); vertical-align: top; }
+.md-quote { border-left: 3px solid var(--rule); margin: .8rem 0; padding: .2rem 0 .2rem 1rem; color: var(--ink-3); }
+.md code, code { font-size: .85em; background: var(--paper-2); padding: .05rem .3rem; border-radius: 3px; }
+.chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .78rem; padding: .2rem .55rem; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-2); background: var(--card); }
+.chip i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.grid-2 { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+.card { background: var(--card); border: 1px solid var(--rule-2); border-radius: var(--radius); padding: 1rem 1.1rem; }
+.card h3 { font: 500 1.15rem/1.25 var(--serif); margin: 0 0 .4rem; }
+.muted { color: var(--ink-3); }
+.input { font: inherit; padding: .45rem .7rem; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--card); color: var(--ink); min-width: 220px; }
+select.input { min-width: 0; }

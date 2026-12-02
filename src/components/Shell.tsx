@@ -6,10 +6,11 @@ import { useData } from '../data/load'
 const NAV: { to: string; label: string; ready: boolean }[] = [
   { to: '/', label: 'Story', ready: true },
   { to: '/courtroom', label: 'Bank to courtroom', ready: true },
-  { to: '/explorer', label: 'Explorer', ready: false },
-  { to: '/cases', label: 'Case files', ready: false },
-  { to: '/coverage', label: 'What Sayari can see', ready: false },
-  { to: '/method', label: 'Method', ready: false },
+  { to: '/explorer', label: 'Explorer', ready: true },
+  { to: '/network', label: 'Network', ready: true },
+  { to: '/cases', label: 'Case files', ready: true },
+  { to: '/coverage', label: 'What Sayari can see', ready: true },
+  { to: '/method', label: 'Method', ready: true },
 ]
 
 export function Shell({ children }: { children: ReactNode }) {

@@ -6,3 +6,4 @@ research/private/
 *.log
 playwright-report/
 test-results/
+.dist-*/
