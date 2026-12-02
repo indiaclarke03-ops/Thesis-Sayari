@@ -1,0 +1,73 @@
+/* /cases, /case/:slug */
+.cs-cards { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+.cs-card { background: var(--card); border: 1px solid var(--rule-2); border-radius: var(--radius); padding: 1rem 1.1rem 1.1rem; display: grid; gap: .5rem; align-content: start;
+  border-top: 2px solid var(--ink); }
+.cs-card__n { font: 600 .75rem/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.cs-card__t { font: 500 1.25rem/1.2 var(--serif); margin: 0; }
+.cs-card__t a { text-decoration: none; }
+.cs-card__t a:hover { text-decoration: underline; }
+.cs-card__rule { margin: 0; font-size: .88rem; color: var(--ink-2); }
+.cs-card__rule .kicker { margin-right: .35rem; }
+.cs-card__tv { margin: 0; font-size: .85rem; color: var(--ink-2); line-height: 1.45; }
+.cs-card__go { font-size: .88rem; font-weight: 500; margin-top: .25rem; }
+.cs-h2 { font: 500 clamp(1.4rem, 2.6vw, 1.9rem)/1.15 var(--serif); margin: 3rem 0 .5rem; }
+.cs-p { max-width: var(--measure); color: var(--ink-2); }
+
+.cs-crumb { font-size: .85rem; color: var(--ink-3); }
+.cs-crumb a { color: var(--ink-2); }
+.cs-rule { max-width: var(--measure); background: var(--card); border: 1px solid var(--rule-2); border-left: 3px solid var(--ink); border-radius: var(--radius); padding: .7rem 1rem; margin: 0 0 1rem; }
+.cs-rule p { margin: .4rem 0 0; color: var(--ink-2); font-size: .95rem; }
+.cs-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.cs-links .btn { text-decoration: none; }
+.cs-body .md { max-width: 78ch; }
+.cs-body .md-pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: .82rem; }
+.cs-body .md-tablewrap { max-width: 100%; }
+.cs-body h2.md-h { border-top: 1px solid var(--rule); padding-top: 1.2rem; margin-top: 2rem; }
+.cs-own { margin-top: 2.5rem; border-top: 1px solid var(--rule); padding-top: .2rem; }
+.cs-pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: .92rem; }
+
+/* ownership diagram */
+.own-svg { display: block; overflow: visible; font-family: var(--sans); }
+.own-count { font-size: .8rem; }
+.own-colhead { font: 600 10.5px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; fill: var(--ink-3); }
+.own-e path { fill: none; stroke: var(--ownership); stroke-width: 1.5; opacity: .55; transition: opacity .15s; }
+.own-e path.is-nopct { stroke-width: 1; }
+.own-e.is-on path { opacity: 1; stroke-width: 2.2; }
+.own-e.is-dim { opacity: .2; }
+.own-pct { font-size: 10.5px; fill: var(--ink-2); paint-order: stroke; stroke: var(--paper); stroke-width: 3px; font-variant-numeric: tabular-nums; }
+.own-n { outline: none; cursor: default; transition: opacity .15s; }
+.own-n rect { fill: var(--card); stroke: var(--rule); stroke-width: 1; }
+.own-n:focus-visible rect, .own-n:hover rect { stroke: var(--ink); stroke-width: 1.5; }
+.own-n.is-funded rect { stroke: var(--ch-thesis); stroke-width: 2; }
+.own-n.is-state rect { stroke: var(--ch-state); stroke-width: 1.5; }
+.own-n.is-fund rect { stroke: var(--ch-fund); stroke-width: 1.5; }
+.own-n.is-private rect { fill: var(--paper-2); stroke-dasharray: 3 3; }
+.own-n.is-private .own-label { font-style: italic; fill: var(--ink-3); }
+.own-n.is-dim { opacity: .3; }
+.own-label { font-size: 12px; fill: var(--ink); }
+.own-legend .own-k { width: 16px; height: 11px; border: 1px solid var(--rule); background: var(--card); border-radius: 3px; }
+.own-legend .own-k--funded { border: 2px solid var(--ch-thesis) !important; }
+.own-legend .own-k--state { border: 1.5px solid var(--ch-state) !important; }
+.own-legend .own-k--fund { border: 1.5px solid var(--ch-fund) !important; }
+.own-legend .own-k--private { border: 1px dashed var(--ink-3) !important; background: var(--paper-2); }
+.own-legend .own-line { border-top: 1.5px solid var(--ownership); }
+.own-ev { white-space: nowrap; }
+.cs-key { font: 500 clamp(1.08rem, 1.7vw, 1.25rem)/1.45 var(--serif); color: var(--ink); max-width: 60ch; margin: 0 0 .9rem; }
+.cs-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0; margin: 1.2rem 0 1.2rem; border-top: 2px solid var(--ink); border-bottom: 1px solid var(--rule); max-width: 900px; }
+.cs-facts > div { padding: .7rem .9rem .7rem 0; }
+.cs-facts dt { font: 600 .7rem/1.2 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.cs-facts dd { margin: .35rem 0 0; font: 600 1.6rem/1 var(--sans); color: var(--ink); }
+.cs-facts dd small { font-size: .85rem; font-weight: 400; color: var(--ink-3); }
+.cs-facts__copper { box-shadow: inset 0 -3px 0 var(--ch-thesis); display: inline-block; padding-bottom: .2rem; }
+/* timeline table: first column reads as the date rail */
+.cs-body .md-table td:first-child { white-space: nowrap; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; border-left: 3px solid var(--rule); }
+.cs-body .md-table td:last-child { color: var(--ink-3); font-size: .8rem; }
+.cs-body .md-table tr:hover td { background: var(--paper-2); }
+.cs-body .md > p:first-child { display: none; } /* thesis view is shown as the key sentence above */
+@media (max-width: 640px) { .cs-body .md-table td:first-child { white-space: normal; } }
+.cs-body .md-pre code { background: none; padding: 0; font-size: inherit; }
+.cs-own h2.md-h { max-width: none; }
+.cs-facts dd { white-space: nowrap; }
+.cs-owndiag { display: block; min-width: 0; }
+.section .cs-card__t { font: 500 1.3rem/1.2 var(--serif); margin: 0; max-width: none; }
+.section .cs-h2 { font: 500 clamp(1.4rem, 2.6vw, 1.9rem)/1.15 var(--serif); margin: 3.5rem 0 .5rem; max-width: none; }

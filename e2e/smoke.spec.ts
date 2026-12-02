@@ -1,9 +1,21 @@
 import AxeBuilder from '@axe-core/playwright'
 import { expect, test } from '@playwright/test'
 
-const ROUTES = [
+const ROUTES: { path: string; heading: RegExp }[] = [
   { path: '#/', heading: /only one door/ },
   { path: '#/courtroom', heading: /sued over food rules/ },
+  { path: '#/explorer', heading: /\w/ },
+  { path: '#/matrix', heading: /\w/ },
+  { path: '#/records', heading: /\w/ },
+  { path: '#/firm/coca-cola-system', heading: /Coca-Cola system/ },
+  { path: '#/firm/podravka', heading: /Podravka/ },
+  { path: '#/body/ebrd', heading: /EBRD/ },
+  { path: '#/country/MEX', heading: /Mexico/ },
+  { path: '#/network', heading: /\w/ },
+  { path: '#/cases', heading: /\w/ },
+  { path: '#/case/podravka', heading: /\w/ },
+  { path: '#/coverage', heading: /\w/ },
+  { path: '#/method', heading: /\w/ },
 ]
 
 for (const r of ROUTES) {
@@ -11,7 +23,7 @@ for (const r of ROUTES) {
     const errors: string[] = []
     page.on('pageerror', (e) => errors.push(String(e)))
     await page.goto(r.path, { waitUntil: 'networkidle' })
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText(r.heading)
+    await expect(page.getByRole('heading', { level: 1 }).first()).toHaveText(r.heading)
     await expect(page.getByRole('link', { name: 'Read the thesis findings →' }).first()).toHaveAttribute('href', 'https://indiaclarke03-ops.github.io/UPFThesis/')
     const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21aa']).analyze()
     expect(axe.violations.map((v) => v.id)).toEqual([])

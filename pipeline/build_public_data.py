@@ -71,6 +71,13 @@ def publishable(r: dict, default_conf: str = "") -> bool:
 CLEAN_RE = [(re.compile(r"\[sayari-id\]|\[private\]"), ""), (re.compile(r"\s*\n\s*"), " "), (re.compile(r"\s{2,}"), " ")]
 
 
+def clean_md(s: str) -> str:
+    """Markdown keeps its line structure; only private markers and placeholders are replaced."""
+    s = re.sub(r"\[sayari-id\]|\[private\]", "", s or "")
+    s = re.sub(r"PRIVATE_PERSON_\d+(\.\.\d+)?", "Private individual", s)
+    return s
+
+
 def clean(s: str) -> str:
     s = s or ""
     for rx, rep in CLEAN_RE:
@@ -469,13 +476,13 @@ for f in sorted(firms, key=lambda x: -x["t1"]):
 # ---------------------------------------------------------------- findings + case files (markdown, rendered by the site)
 case_files = []
 for p in sorted((RES / "cases").glob("0*.md")):
-    case_files.append({"slug": p.stem[3:], "file": p.stem, "markdown": clean(p.read_text(encoding="utf-8"))})
+    case_files.append({"slug": p.stem[3:], "file": p.stem, "markdown": clean_md(p.read_text(encoding="utf-8"))})
 findings = []
 txt = (RES / "FINDINGS.md").read_text(encoding="utf-8")
 for m in re.finditer(r"^## (\d+)\. (.+?)\n(.*?)(?=^## |\Z)", txt, re.S | re.M):
     body = m.group(3).strip()
     gm = re.search(r"\*\*Grade[^*]*\*\*\s*([^\n]+)", body)
-    findings.append({"n": int(m.group(1)), "title": m.group(2).strip(), "markdown": clean(body), "grade_line": gm.group(1).strip() if gm else None})
+    findings.append({"n": int(m.group(1)), "title": m.group(2).strip(), "markdown": clean_md(body), "grade_line": gm.group(1).strip() if gm else None})
 adds = re.search(r"## What this adds to the thesis.*", txt, re.S)
 
 # ---------------------------------------------------------------- meta
@@ -497,7 +504,7 @@ meta = {"data_version": DATA_VERSION, "build_date": date.today().isoformat(), "p
                    "atlas_entities": len(atlas), "brands": len(brands), "channel_records": len(channels), "countries_scanned": len(coverage["countries"])},
         "rules": ["A link is not wrongdoing.", "Thesis money is a lower bound (at least US$6.43bn).", "Amounts of different types are never added.",
                   "Not found in the sources searched is not the same as none.", "Private individuals are counted, never named."],
-        "what_this_adds_draft": clean(adds.group(0)) if adds else None,
+        "what_this_adds_draft": clean_md(adds.group(0)) if adds else None,
         "citation": f"Clarke, India. 2026. “{SITE_TITLE}: {SITE_SUBTITLE}.” Data version {DATA_VERSION}. https://indiaclarke03-ops.github.io/Thesis-Sayari/."}
 
 # ---------------------------------------------------------------- public bodies, countries, records, network (explorer)

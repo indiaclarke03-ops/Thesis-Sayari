@@ -1,0 +1,19 @@
+/* /method */
+.mt-key, .nw-key-point, .cs-key { font: 500 clamp(1.08rem, 1.7vw, 1.25rem)/1.45 var(--serif); color: var(--ink); max-width: 60ch; margin: 0 0 .9rem; }
+.mt-toc { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; font-size: .88rem; padding: .7rem 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin: 1.2rem 0 1rem; }
+.mt-toc a { color: var(--ink-2); }
+.mt-sec { max-width: var(--measure); scroll-margin-top: 1rem; }
+.mt-sec h2 { font: 500 clamp(1.4rem, 2.6vw, 1.8rem)/1.15 var(--serif); margin: 2.5rem 0 .6rem; }
+.mt-sec p, .mt-list { color: var(--ink-2); }
+.mt-sec .tablewrap { max-width: 100%; }
+.mt-grades, .mt-sources { display: grid; gap: .6rem; margin: 1rem 0; }
+.mt-grades > div, .mt-sources > div { background: var(--card); border: 1px solid var(--rule-2); border-radius: var(--radius); padding: .7rem .9rem; }
+.mt-grades dt, .mt-sources dt { font-weight: 600; color: var(--ink); display: flex; gap: .5rem; align-items: center; }
+.mt-grades dd, .mt-sources dd { margin: .25rem 0 0; color: var(--ink-2); font-size: .92rem; }
+.mt-badge-c { color: var(--ink-3); border-style: dashed; }
+.mt-i { display: inline-grid; place-items: center; width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 1px solid var(--rule); font: 600 .7rem/1 var(--sans); color: var(--ink-3); }
+.mt-list { padding-left: 1.1rem; display: grid; gap: .55rem; }
+.mt-log { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .25rem; font-size: .92rem; color: var(--ink-2); }
+.mt-log li { display: grid; grid-template-columns: 3.4rem 1fr; border-bottom: 1px solid var(--rule-2); padding: .3rem 0; }
+.mt-log .num { color: var(--ink-3); font-weight: 600; }
+.mt-cite { background: var(--card); border: 1px solid var(--rule-2); border-left: 3px solid var(--ink); border-radius: var(--radius); padding: .7rem .9rem; font-size: .92rem; }
