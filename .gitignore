@@ -1,0 +1,8 @@
+node_modules/
+dist/
+research/private/
+.venv/
+.DS_Store
+*.log
+playwright-report/
+test-results/
