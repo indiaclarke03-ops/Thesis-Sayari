@@ -42,3 +42,17 @@ Only C1 counts in the headline. The denominator is lawsuits with a named company
 
 ## S010 — ID-guard false positive repaired (2026-12-02)
 `strip_ids.py` redacted the 22-character filename of the Cultiba FY21 fact sheet inside a source URL, which looks like a Sayari ID. The URL was recovered through Tavily and restored. The guard now skips any token inside an `http(s)://` URL.
+
+## S011 — Public data build conventions (2026-12-02)
+`pipeline/build_public_data.py`:
+- Publishes only rows with grade A/B and confidence high/medium.
+- Never publishes free-text research `notes`; curated fields only.
+- Trade rows have no match-confidence column. Grade B rows count as medium, because S005 means they were matched by entity ID. Grade C rows are dropped.
+- "Searched, none found" trade rows are kept with `result: "searched_none"`, so the site can show "searched-none" honestly.
+- While `PUBLISH_SAYARI_DETAIL` is false, Sayari-sourced rows carry a generic label ("Sayari, <source type>, <country>, <year>"), never IDs, URLs or document names.
+- Private individuals become counts.
+- PEPs are named only when the record has both the office and its dates.
+
+`pipeline/check.py` runs the six section-6 checks:
+- The people check uses a deny-list built from `research/private/` and writes a name-shape review file there for manual review. The first review (2026-12-02) found no private individuals.
+- `pipeline/test_check.py` plants one violation per check (15 cases) and confirms each one fails.

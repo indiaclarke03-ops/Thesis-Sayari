@@ -4,7 +4,7 @@ An industry-wide Sayari investigation building on the thesis *Public Money, Corp
 - Thesis site: https://indiaclarke03-ops.github.io/UPFThesis/
 - This is a separate project. It does not change or recompute the thesis; it asks what corporate-registry, trade and public-record data add to it.
 
-**Status:** Phase 2 (full research) complete. Phase 3 (data pipeline and checks) is next.
+**Status:** Phases 2 (research) and 3 (data pipeline and checks) complete. Phase 4 (design shell plus the bank-to-courtroom view) is next.
 
 ## Where things are
 | Path | What |
@@ -27,6 +27,27 @@ An industry-wide Sayari investigation building on the thesis *Public Money, Corp
 - **ID guard:** `pipeline/strip_ids.py` and the pre-commit hook (`git config core.hooksPath .githooks`) block IDs and private files from commits.
 - **People:** private individuals are never named. PEPs are named only together with their office and dates.
 - **Amounts:** amounts of different kinds are never added together.
+
+## Building the public data
+```
+npm install
+npm run data            # pipeline/build_public_data.py → public/data/*.json, then pipeline/check.py (fails the build on any violation)
+npm run test:pipeline   # negative tests: each check must catch a planted violation
+npm test                # Vitest: aggregations (anchors, M5 link rate, channel counts)
+npm run build           # data + checks, then the site (dist/)
+```
+`public/data/` is built only from `inputs/thesis/` and `research/*.csv`, never from `research/private/`.
+
+## Where every number comes from
+| Number | Source |
+|---|---|
+| Thesis money and deals | `inputs/thesis/*.json`, carried unchanged and asserted by `check.py` |
+| Controlling owners and offshore layers | `research/all_disclosure_retrace.csv`, `all_ownership_paths.csv` → `public/data/deals.json`, `ownership.json` |
+| M5 link rate | `research/m5_litigant_links_all.csv` (`pipeline/merge_m5.py`) → `public/data/litigation.json`, `meta.json.m5` |
+| Channels | `research/all_channel_records.csv`, `channel_matrix.csv` → `public/data/channels.json` |
+| Coverage | `research/m0_country_scores.csv` → `public/data/coverage.json` |
+
+Every public row carries `grade`, `confidence`, `source` (`label`, `url`) and `retrieved`.
 
 ## Re-running
 ```

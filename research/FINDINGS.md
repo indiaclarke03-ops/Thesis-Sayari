@@ -7,7 +7,7 @@ Phase 2 synthesis, 2 Dec 2026.
 - Every finding below is something the thesis could not see.
 - **Grades.** A = primary document from its official publisher. B = Sayari relationship or reputable secondary source. C = weak; not used in headlines.
 - **Confidence** = whether the Sayari entity is the same legal entity as the one in the thesis data.
-- **Language.** A link is not wrongdoing. A PEP link is not corruption. Supply-chain flags describe suppliers, not the funded firm.
+- **Language.** A link is not wrongdoing. A PEP link is not evidence of wrongdoing. Supply-chain flags describe suppliers, not the funded firm.
 - **Sources.** Each finding lists its source files under `research/`. Each row there carries `source_url` and `retrieved_date`.
 
 Findings are ranked by evidence grade first, then by public interest.
@@ -133,7 +133,7 @@ Germany's state development bank **DEG** held 8.49% of Atlantic Grupa next to EB
 - Pakistan: office dates A; directorship B.
 
 **Caveats.**
-- A PEP link is not corruption.
+- A PEP link is not evidence of wrongdoing.
 - Each person is named only with office and dates (rule 6).
 - Other PEP-flagged officers are counted, not named.
 
@@ -216,7 +216,7 @@ These are the risks the lenders' own exclusion lists screen for. The lenders do 
 
 **Grade and confidence.** B, high.
 
-**Caveat.** A supplier flag describes that supplier's wider trade. It does not mean the funded firm uses forced labour.
+**Caveat.** A supplier flag describes that supplier's wider trade. It is not a finding about the funded firm's own labour practices.
 
 ## 12. Integrity and conduct records the thesis did not carry
 - **Debarment:** no World Bank, EBRD or IDB debarment flag on any matched entity, current or former, in the sources searched.
