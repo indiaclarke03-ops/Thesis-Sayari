@@ -1,0 +1,24 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes
+P1,EBRD-N0003,1,AG_DD,MYBERG,company,50.20,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,"Sayari: subsidiary_of (no %), Croatia Court Registry/LEI; % from AG AR2022 and ZSE top-10 (current). Before 2022 the same 50.20% was held directly by the founder (AR2010-2021)"
+P1,EBRD-N0003,2,MYBERG,PRIVATE_PERSON_1,person_private,100,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,"Sayari: has_founder (Osnivači/članovi), 1 person; AR2022: Myberg 100% owned by the founder (also former AG management board president)"
+P1b,EBRD-N0003,1,AG_DD,RAIF_OMF,fund,10.85,2022-12-31,HRV,N,annual_report+exchange_register,,B,medium,"Raiffeisen mandatory pension fund cat. B; privately managed mandatory pension fund (pillar II), not a state body"
+P1b,EBRD-N0003,1,AG_DD,AZ_OMF,fund,8.61,2022-12-31,HRV,N,annual_report+exchange_register,,B,medium,AZ mandatory pension fund cat. B; privately managed mandatory pension fund
+P1b,EBRD-N0003,1,AG_DD,ERSTE_OMF,fund,7.41,2022-12-31,HRV,N,annual_report+exchange_register,,B,medium,Erste Plavi mandatory pension fund cat. B; privately managed mandatory pension fund
+P1b,EBRD-N0003,1,AG_DD,PBZCO_OMF,fund,2.13,"current (ZSE page, 2026)",HRV,N,exchange_register,,B,medium,PBZ Croatia osiguranje mandatory pension fund cat. B; privately managed. Pension funds together 35.1% (AR2022)
+P1b,EBRD-N0003,1,AG_DD,PRIVATE_PERSON_2,person_private,5.79,2022-12-31,HRV,N,annual_report+exchange_register,,B,high,"Second private individual (management board member); counted, not named"
+P1c,EBRD-N0003,1,AG_DD,EBRD,company,8.53,2010-12-31,GBR,N,annual_report+lender_press_release,,B,high,"Entered July 2010 capital increase (284,301 sh; EUR 27.5m). 5.98% after sale of 2.55% on 2015-03-11; 2% after sale of 3.98% in 2016; full exit not found in sources searched. Lender + >5% shareholder + supervisory board presence = related party (AR2016)"
+P1c,EBRD-N0003,1,AG_DD,DEG,state_body,8.49,2011-12-31,DEU,N,annual_report,,B,high,German state-owned DFI (Sayari flag state_owned); co-owner since Nov 2006 capital increase; supervisory board seat until 2011-12-14; later sold 6.21% (SeeNews headline; date not captured)
+P2,IFC-32454,1,AT_DOO,AG_DD,company,,current,HRV,N,sayari_registry,,B,high,Croatia Court Registry: AG d.d. listed as founder/member of Atlantic Trade; % not given
+P2,IFC-32454,2,AG_DD,MYBERG,company,50.20,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 1
+P2,IFC-32454,3,MYBERG,PRIVATE_PERSON_1,person_private,100,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 2
+P3,EBRD-N0089,1,STARK,ADK_SRB_NODE,company,100,current,SVN,N,sayari_registry,,B,high,Serbia Business Registers Agency (Active Entity Shareholders)
+P3,EBRD-N0089,2,ADK,AT_DOO,company,,current,HRV,N,sayari_registry,,B,high,Sayari subsidiary_of; % not given
+P3,EBRD-N0089,3,AT_DOO,AG_DD,company,,current,HRV,N,sayari_registry,,B,high,as P2 hop 1
+P3,EBRD-N0089,4,AG_DD,MYBERG,company,50.20,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 1
+P3,EBRD-N0089,5,MYBERG,PRIVATE_PERSON_1,person_private,100,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,Serbia UBO Registry independently lists the same 1 person as beneficial owner of Atlantic Štark with 50.2%
+P4,EBRD-N0090,1,ADK,AT_DOO,company,,current,HRV,N,sayari_registry,,B,high,Sayari subsidiary_of (AG d.d. shown as former direct parent)
+P4,EBRD-N0090,2,AT_DOO,AG_DD,company,,current,HRV,N,sayari_registry,,B,high,as P2 hop 1
+P4,EBRD-N0090,3,AG_DD,MYBERG,company,50.20,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 1
+P4,EBRD-N0090,4,MYBERG,PRIVATE_PERSON_1,person_private,100,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 2
+P5,EBRD-N0451,1,AG_DD,MYBERG,company,50.20,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,Kaptol = EBRD subscription of HRK 20.62m of AG d.d. HRK 300m 5-year bond (EBRD PSD 52599); Sayari shows AG d.d. issuer_of HRZSE:ATGR-O-305A (match to Kaptol bond not confirmed)
+P5,EBRD-N0451,2,MYBERG,PRIVATE_PERSON_1,person_private,100,2022-12-31,HRV,N,annual_report+sayari_registry,,B,high,as P1 hop 2

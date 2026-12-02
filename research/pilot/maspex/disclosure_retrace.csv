@@ -1,0 +1,5 @@
+deal_id,lender,borrower_as_disclosed,borrower_type(operator/holding),retraced_ultimate_parent,thesis_parent,same_as_thesis(Y/N/partial),on_global_top30(Y/N),offshore_hop(Y/N),offshore_jurisdictions,confidence,evidence_grade,notes
+EIB-20170966,EIB,MASPEX - GMW SP ZOO SP K,operator,GMW Partners Sp. z o.o. (POL) -> 12 private individuals,Maspex,Y,N,Y,"LUX (GMW 3S SCSp, partner at signing; exited 2020-06-08)",medium,B,EUR47m signed 2019-04-04 split BGR 3.431 / POL 16.074 / ROU 27.495 (EIB page)
+EIB-20220322,EIB,GMW HOLDING SA,holding,GMW Partners Sp. z o.o. (POL) -> 12 private individuals,Maspex,Y,N,N,,high,B,GMW Holding S.A. = Maspex Holding S.A. (same KRS 0000725647); EIB lists Poland and Romania
+EBRD-N0634,EBRD,Maspex (Capex Loan; legal counterparty not disclosed in sources searched),unknown,GMW Partners Sp. z o.o. (POL) -> 12 private individuals,Maspex,Y,N,N,,low,C,No EBRD PSD found; counterparty unconfirmed
+EIB-20230784,EIB,MASPEX HOLDING SA,holding,GMW Partners Sp. z o.o. (POL) -> 12 private individuals,Maspex,Y,N,N,,high,B,EUR42m signed 2024-03-22 split POL 36.5 / ROU 5.5

@@ -1,0 +1,46 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02,M1,search_entity_facets,Atlantic Grupa,20,HRV 3 hits; no risk-category buckets
+2026-12-02,M1,search_entities,"""Atlantic Grupa""",9,target iAh3FBG8BCpB7L_qMAoMrA (OIB/LEI/MBS)
+2026-12-02,M1,get_entity_profile,iAh3FBG8BCpB7L_qMAoMrA Atlantic Grupa d.d.,1,"subs, parent Myberg, no d.d. shareholder list"
+2026-12-02,M1,find_beneficial_owners,iAh3FBG8BCpB7L_qMAoMrA,1,"Myberg d.o.o. only, no %"
+2026-12-02,M1,get_entity_profile,hfKG90m0wmU8QOAmTuGzNQ Myberg d.o.o.,1,1 private founder; former legal rep PEP-flagged
+2026-12-02,M1,traverse_network,iAh3FBG8BCpB7L_qMAoMrA owner rels depth1 full,1,no record_id fields returned
+2026-12-02,M1,get_entity_profile,thD9D6bri6akS_bvwTPgBg Atlantic Trade d.o.o.,1,operator; parent AG d.d.; 403 shipments sent
+2026-12-02,M4,get_entity_summary,PEP_3 (Myberg former legal rep),1,pep true (Acuris)
+2026-12-02,M4,get_entity_profile,PEP_3,1,SOE supervisory board seat; no govt office in record
+2026-12-02,M8,check_watchlist,iAh3FBG8BCpB7L_qMAoMrA depth2,0,no sanctions/regulatory paths
+2026-12-02,M4,check_watchlist,iAh3FBG8BCpB7L_qMAoMrA depth2 pep=true,5,2 PEP board members; ADK; 2 SVN assoc.
+2026-12-02,M1,get_entity_profile,qV5mb1gbSwuGmCzZWr1-Eg Atlantic Droga Kolinska,1,SVN operator; parent Atlantic Trade; 2659 shipments sent
+2026-12-02,M4,get_entity_profile,PEP_1 (AG supervisory board),1,Acuris PEP; SOE boards
+2026-12-02,M4,get_entity_profile,PEP_2 (AG former supervisory board),1,Acuris PEP; SOE boards
+2026-12-02,M8,lookup_risk_factors,"pep_adjacent,soe_adjacent,reputational_risk_other(+historic),state_owned,owned_by_soe,controlled_by_mass_business_registration,eu_high_risk_third",8,definitions recorded
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic"" shipper ADK",10000,FAILED: generic name match; unusable
+2026-12-02,M7,search_buyers,Atlantic Droga Kolinska,17,Russia affiliates dominate
+2026-12-02,M7,search_buyers,Atlantic Trade departure HRV,4,Podravka USA hit = low confidence (name noise)
+2026-12-02,M7,search_shipments,shipper Atlantic Trade receiver Podravka USA,4,FAILED: name filters not applied; unusable
+2026-12-02,M1,search_entities,"""Atlantic Štark"" OR ""Atlantic Stark""",0,OR/phrase returns 0
+2026-12-02,M1,search_entities,Atlantic Stark Beograd,9,registry node x4aawQOWb8Pu75kHdbVBZw
+2026-12-02,M1,get_entity_profile,x4aawQOWb8Pu75kHdbVBZw Atlantic Štark d.o.o.,1,100% ADK; UBO 1 person 50.2% (Serbia UBO registry)
+2026-12-02,M1,traverse_network,x4aawQOWb8Pu75kHdbVBZw export,2,no record_id
+2026-12-02,M1,get_investigation_guidance,record_id for get_record,3,no method to surface record ids
+2026-12-02,M6,get_upstream_supply_chain,qV5mb1gbSwuGmCzZWr1-Eg depth1,0,no imports recorded for ADK
+2026-12-02,M6,search_trade_facets,"suppliers ""Atlantic Stark"" arrival SRB",8,mostly TUR suppliers
+2026-12-02,M6,search_suppliers,"""Atlantic Stark"" arrival SRB",8,cocoa butter from Altinmarka (TUR)
+2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 compact",8,8 rows 2020-10..2021-07
+2026-12-02,M7,search_suppliers,"""Droga Kolinska""",23,ADK export nodes; Atlantic Stark export node found
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic Stark"" departure SRB",86,all to RUS 2022-02..2024-11; chocolate 1806.32
+2026-12-02,M7,search_buyers,"""Atlantic Stark"" departure SRB",5,5 Russian buyers
+2026-12-02,M7,search_trade_facets,"shipments ""Atlantic Cedevita"" OR ""Cedevita d.o.o.""",0,OR syntax unsupported
+2026-12-02,M7,search_trade_facets,shipments Cedevita hs2106,47,VNM/RUS/USA arrivals 2019-2026
+2026-12-02,M6,lookup_risk_factors,"exports_ilab_child_labor,meu_list_contractors,export_controls_adjacent,sanctioned_adjacent,psa_pep,forced_labor_xinjiang_origin_direct,imports_bis_high_priority_items",7,definitions recorded
+2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 full limit1",1,shipment_id for get_record test
+2026-12-02,M6,get_record,kQkbcw2Gp2vje8OkYKP0_g,0,ERROR invalid record_id format (needs source/hash)
+2026-12-02,M6,search_suppliers,OR query hs1801,0,OR syntax unsupported
+2026-12-02,M6,search_trade_facets,suppliers OR query,0,OR syntax unsupported
+2026-12-02,M3,search_entities,DEG - Deutsche Investitions- und Entwicklungsgesellschaft,53,DEG flagged state_owned (Acuris)
+2026-12-02,M1/M3,tavily_search,Atlantic Grupa largest shareholders pension funds,8,"AR2010/2012/2022, ZSE top-10"
+2026-12-02,M3,tavily_search,EBRD DEG sold Atlantic Grupa shares stake exit,8,EBRD 2015 and 2016 sell-downs; DEG sale headline
+2026-12-02,M4,tavily_extract,Atlantic Grupa Annual Report 2011 board bios,1,competition-council bio; DEG board seat to 14.12.2011
+2026-12-02,M4,tavily_search,PEP_1 name + Council for Protection of Market Competition,6,bio subject confirmed; SB re-election 2021
+2026-12-02,M1,tavily_search,EBRD Kaptol Atlantic Grupa,8,Kaptol = HRK 20.62m in HRK 300m AG bond
+2026-12-02,M3,tavily_search,EBRD remaining 2% Atlantic Grupa exit,5,AR2016 EBRD related party (>5% + SB seat); full exit not found

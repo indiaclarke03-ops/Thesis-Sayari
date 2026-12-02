@@ -1,0 +1,67 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes
+P01,IFC-47931,1,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P01,IFC-47931,1,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P01,IFC-47931,1,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P01,IFC-47931,2,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P01,IFC-47931,2,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P01,IFC-47931,3,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P02,EBRD-N0520,1,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P02,EBRD-N0520,1,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P02,EBRD-N0520,1,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P02,EBRD-N0520,2,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P02,EBRD-N0520,2,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P02,EBRD-N0520,3,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P03,IFC-37922,1,CCBPL,CCI,company,99.34,KAP current; CCI bought 49% in 2008 (prospectus),TUR,N,registry_kap,,B,high,Sayari also shows CCBPL subsidiary_of TCCC (no %); possible intermediate NL holding not shown in KAP effective %
+P03,IFC-37922,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P03,IFC-37922,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P03,IFC-37922,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P03,IFC-37922,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P03,IFC-37922,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P03,IFC-37922,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P04,IFC-46251,1,CCBPL,CCI,company,99.34,KAP current; CCI bought 49% in 2008 (prospectus),TUR,N,registry_kap,,B,high,Sayari also shows CCBPL subsidiary_of TCCC (no %); possible intermediate NL holding not shown in KAP effective %
+P04,IFC-46251,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P04,IFC-46251,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P04,IFC-46251,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P04,IFC-46251,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P04,IFC-46251,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P04,IFC-46251,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P05,IFC-48308,1,CCBPL,CCI,company,99.34,KAP current; CCI bought 49% in 2008 (prospectus),TUR,N,registry_kap,,B,high,Sayari also shows CCBPL subsidiary_of TCCC (no %); possible intermediate NL holding not shown in KAP effective %
+P05,IFC-48308,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P05,IFC-48308,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P05,IFC-48308,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P05,IFC-48308,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P05,IFC-48308,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P05,IFC-48308,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P06,EBRD-N0078,1,TKM_BOTTLERS,CCI,company,59.5,KAP current; 33.25%->59.5% in 2009 (CCI prospectus),TUR,N,registry_kap,,B,medium,holder(s) of remaining 40.5% not found in the sources searched
+P06,EBRD-N0078,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P06,EBRD-N0078,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P06,EBRD-N0078,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P06,EBRD-N0078,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P06,EBRD-N0078,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P06,EBRD-N0078,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P07,EBRD-N0324,1,TKM_BOTTLERS,CCI,company,59.5,KAP current; 33.25%->59.5% in 2009 (CCI prospectus),TUR,N,registry_kap,,B,medium,holder(s) of remaining 40.5% not found in the sources searched
+P07,EBRD-N0324,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P07,EBRD-N0324,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P07,EBRD-N0324,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P07,EBRD-N0324,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P07,EBRD-N0324,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P07,EBRD-N0324,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P08,EBRD-N0261,1,TJK_BOTTLER,CCI,company,100,KAP current,TUR,N,registry_kap,,B,medium,borrower name match medium
+P08,EBRD-N0261,2,CCI,ANADOLU_EFES,company,40.12,KAP current (former=false); same % in Dec 2012 prospectus,TUR,N,registry_kap,,B,high,Turkey KAP via Sayari; also CCI IR
+P08,EBRD-N0261,2,CCI,EFPA,company,10.14,KAP current,TUR,N,registry_kap,,B,medium,Efpa owner not retrieved
+P08,EBRD-N0261,2,CCI,TCCEC,company,20.09,KAP current,USA,N,registry_kap,,B,high,TCCC minority via TCCEC; free float 29.65% (CCI IR)
+P08,EBRD-N0261,3,ANADOLU_EFES,AG_ANADOLU,company,43.05,30 Sep 2025 (AGH 9M2025 report); 30 Jun 2019 same,TUR,N,secondary_company_report,,B,high,not in Sayari graph; AB InBev Harmony Ltd 24.00% of Anadolu Efes (2019)
+P08,EBRD-N0261,3,TCCEC,TCCC,company,"100 (wholly owned, per CCI IR wording)",current,USA,N,secondary_company_report,,B,high,"""TCCC holds 20.1% ... through TCCEC"""
+P08,EBRD-N0261,4,AG_ANADOLU,AG_SINAI,company,48.65,30 Sep 2025,TUR,N,secondary_company_report,,B,medium,AG Sınai is owned by founding families (private; not named); rest families + float
+P09,EBRD-N0610,1,CCHBC_EGY,CCHBC_AG,company,,current (Sayari subsidiary_of),CHE,Y,sayari_relationship,,B,high,% not given; Swiss parent = holding jurisdiction on list
+P09,EBRD-N0610,2,CCHBC_AG,KARTESS,company,23.42,16 Nov 2026 (CCHBC JSE pre-listing),LUX,Y,secondary_company_report,,B,medium,Sayari shows beneficial-owner edge without %
+P09,EBRD-N0610,2,CCHBC_AG,TCCC,company,21.47,16 Nov 2026 (CCHBC JSE pre-listing),USA,N,secondary_company_report,,B,medium,no single controlling parent; Kar-Tess + TCCC ~45% combined
+P10,IFC-31439,1,TONICORP,unknown,unknown,,2012 (deal year): dispersed listed shareholders; control shareholders sold 87.37% to Arca Ecuador only in Apr 2014,ECU,N,secondary_press,,C,low,at deal date the borrower was NOT in the Coca-Cola system (see data_questions)
+P11,IFC-36550,1,TONICORP,JV_TONI,company,,current (Sayari beneficial_owner edge),ESP,N,sayari_relationship,,B,low,JV Toni S.L. owners not in Sayari
+P11,IFC-36550,1,TONICORP,ARCA,company,majority (87.37% acquired; equal partnership with TCCC),15 Apr 2014,MEX,N,secondary_company_report,,B,medium,Arca/TCCC press release; exact split per JV not disclosed
+P12,IFC-46396,1,ECBC,COBEGA,company,69.63 (2022) / 70.4 (2025 accounts),2022; 2025,ESP,N,secondary_press,,B,medium,"Spanish BORME shows no shareholders; TCCC ~30% (Wikipedia, C)"
+P12,IFC-46396,1,ECBC,TCCC,company,30,1997 formation (Wikipedia),USA,N,secondary_encyclopedia,,C,low,not for headline use
+P13,EBRD-N0250,1,MCS_CC,MCS_HOLDING,company,100 (wholly owned),2015 (EBRD press release),MNG,N,lender_disclosure,,B,high,"EBRD: ""fully Mongolian-owned""; no Mongolian registry in Sayari"
+P14,EBRD-N0249,1,MCS_CC,MCS_HOLDING,company,100 (wholly owned),2015 (EBRD press release),MNG,N,lender_disclosure,,B,high,"EBRD: ""fully Mongolian-owned""; no Mongolian registry in Sayari"
+P15,EBRD-N0415,1,MCS_CC,MCS_HOLDING,company,100 (wholly owned),2015 (EBRD press release),MNG,N,lender_disclosure,,B,high,"EBRD: ""fully Mongolian-owned""; no Mongolian registry in Sayari"
+P16,EBRD-N0633,1,MCS_CC,MCS_HOLDING,company,100 (wholly owned),2015 (EBRD press release),MNG,N,lender_disclosure,,B,high,"EBRD: ""fully Mongolian-owned""; no Mongolian registry in Sayari"

@@ -1,2 +1,10 @@
 timestamp,module,tool,query_or_entity,result_count,notes
 2026-12-02T10:55:00-05:00,M_setup,search_entity_facets,"Coca-Cola Icecek",43,"Phase 0 connectivity test; 18 TUR, 21 company / 22 person; raw summary in research/private/phase0/"
+2026-12-02T11:05:00-05:00,M0,lookup_data_sources,country=TUR,14,"9 company_data; KAP + Trade Registry Gazette carry shareholders/directors; trade Jan2019-Sep2024"
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=BGD,1,"trade data only (Jan 2023-present); no registry or PEP source"
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=POL,9,"KRS/CEIDG + WSE carry shareholders; trade sea-only from Jan 2023"
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=HRV,4,"court registry announcements (founders, key personnel); trade waterborne only; 2 PEP sources"
+2026-12-02T11:06:00-05:00,M0,lookup_data_sources,country=MEX,22,"widest: PSM/RPC shareholders, DeclaraNet, MARCIA, SAT 69/69-B, contractors"
+2026-12-02T11:40:00-05:00,M_method,get_record,"entity id passed as test",0,"rejected: record IDs must be 'source/hash'"
+2026-12-02T11:40:00-05:00,M_method,lookup_ontology,source_types,18,"includes government_procurement_data, litigation_data, supply_chain_screening_data"
+2026-12-02T11:41:00-05:00,M_method,traverse_network,"Atlantic founder holding, depth 1, full",3,"full mode exposes entity IDs, identifiers, addresses but NO record IDs (people only; not transcribed)"

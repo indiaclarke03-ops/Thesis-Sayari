@@ -1,0 +1,52 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02T12:00:00-05:00,M1,search_entity_facets,Maspex,154,"POL 78, ROU 23; 152 companies/2 persons; risk buckets: regulatory_action 3, political_exposure 2"
+2026-12-02T12:04:00-05:00,M1,tavily_search,EIB Maspex energy and resource efficiency promoter,8,Global Trade Alert: 2019 EIB borrower Maspex-GMW Sp. z o.o. Sp. k.
+2026-12-02T12:08:00-05:00,M1,search_entities,"""Maspex"" Wadowice",22,"Maspex Wadowice Sp. z o.o. (KRS 0000009227, legacy); Grupa Maspex node conflated (KRS 0000571274 + 0000898248)"
+2026-12-02T12:12:00-05:00,M1,get_entity_profile,"juc4a3jNXVekYKAwMsnpfA (Grupa Maspex, conflated trade node)",1,subsidiary_of GMW Partners; holds Kubus/Lubella/Lowicz trademarks; trade sent 878 / received 10
+2026-12-02T12:16:00-05:00,M1,find_beneficial_owners,juc4a3jNXVekYKAwMsnpfA,25,"paths via Maspex-GMW, Maspex Holding, GMW Partners to private persons; no %, no offshore node"
+2026-12-02T12:20:00-05:00,M1,get_entity_profile,qz2jZ5cwUeIiWc_K6dRp_Q (GMW Partners Sp. z o.o.),1,"KRS 0000697071, holding, reg 2017-09-28; 12 shareholders (persons); one at 16.47%"
+2026-12-02T12:24:00-05:00,M1,traverse_network,GMW Partners has_shareholder depth1,12,"12 private individuals (11 POL, 1 DEU/POL); no pct on edges"
+2026-12-02T12:28:00-05:00,M2,find_downstream_entities,GMW Partners depth2,36,36 entities POL/ROU/HUN/CZE/SVK/BGR; no offshore subsidiary
+2026-12-02T12:32:00-05:00,M1,get_entity_profile,"UJpf-nmTqD66CFeXo6g1BQ (Maspex Holding S.A., fka GMW Holding S.A.)",1,"KRS 0000725647; 100% owned by GMW Partners; owns 99.9997% Grupa Maspex Sp. z o.o., 100% Maspex-GMW, 100% Maspex Food, 80.49% Maspex Romania"
+2026-12-02T12:36:00-05:00,M1,get_entity_profile,6yYel9U_S_55rObINo5m3g (Grupa Maspex Sp. z o.o.),1,"KRS 0000898248 reg 2021-04-30; 99.99967% Maspex Holding; 14 BO entries, 14 board"
+2026-12-02T12:40:00-05:00,M1,traverse_network,Grupa Maspex has_shareholder depth3 export,5,confirms 3-hop chain to private persons
+2026-12-02T12:44:00-05:00,M1,get_entity_profile,VE7Gb_yPiQotiVP1g0rQNw (Maspex Wadowice Sp. z o.o.),1,legacy entity KRS 0000009227; trademarks only; no shareholders in Sayari
+2026-12-02T12:48:00-05:00,M1,tavily_search,Maspex wlasciciele Luksemburg Cypr GMW Partners,8,vRejestr/firmy.ai/Northdata: GMW 3S SCSp former shareholder of Maspex-GMW; Rattus Fundacja Rodzinna listed as GMW Partners partner (KRS 26.06.2026)
+2026-12-02T12:52:00-05:00,M1,search_entities,"""GMW 3S""",1,"GMW 3S S.C.Sp, LUX RCS B198265, SOPARFI, reg 2015-07-10"
+2026-12-02T12:56:00-05:00,M1,get_entity_profile,kbxyq8Sg-a8bFmA1USZq_w (GMW 3S SCSp),1,no relationships in Sayari; source Luxembourg RESA
+2026-12-02T13:00:00-05:00,M1,tavily_extract,northdata Maspex-GMW KRS0000805730,1,GMW 3S SCSP partner of Maspex-GMW sp.k. from 2017-02-01; shareholder of converted sp. z o.o. 2019-10-01 to 2020-06-08
+2026-12-02T13:04:00-05:00,M1,tavily_search,EBRD Maspex Capex Loan PSD client,6,EIB 20220322 promoter = GMW HOLDING SA; no EBRD PSD found
+2026-12-02T13:08:00-05:00,M1,tavily_extract,eib.org 20230784 + 20170966 (all/),2,promoter field not returned
+2026-12-02T13:12:00-05:00,M1,tavily_extract,eib.org pipelines 20230784 + 20170966,2,"20170966 promoter MASPEX - GMW SP ZOO SP K, EUR47m split BGR 3.431/POL 16.074/ROU 27.495; 20230784 promoter MASPEX HOLDING SA, EUR42m split ROU 5.5/POL 36.5"
+2026-12-02T13:16:00-05:00,M1,tavily_search,EBRD Maspex 2024 loan PSD (ebrd.com),6,no Maspex PSD found
+2026-12-02T13:20:00-05:00,M1,tavily_search,EBRD Maspex loan 2024 Poland,6,no EBRD source; EIB press: prior EIB agreements total EUR211m
+2026-12-02T13:24:00-05:00,M8,lookup_risk_factors,8 ids,8,definitions recorded
+2026-12-02T13:28:00-05:00,M4/M8,check_watchlist,Maspex Holding S.A.,25,all hits 3-4 hop trade/forwarder paths; no PEP or sanctioned entity in ownership chain
+2026-12-02T13:32:00-05:00,M4,check_watchlist,GMW Partners pep=true depth3,11,only pep=True hit is a conflated pharma node via a trade path; no PEP among shareholders/officers
+2026-12-02T13:36:00-05:00,M6,search_trade_facets,shipments receiver_name=Maspex,4661,receiver filter matches either side; mostly Maspex outbound
+2026-12-02T13:40:00-05:00,M6,search_suppliers,tomato paste hs2002 receiver Maspex,10880,filter not applied; output unusable
+2026-12-02T13:44:00-05:00,M6,get_upstream_supply_chain,pe4lGkSCc0oMoRD4eFlRoA (Maspex Food) depth1,8,Sugal PRT tomato paste 2026-04; Amcor TUR film; Indian/Vietnamese coffee extract; Indonesian cocoa
+2026-12-02T13:48:00-05:00,M6,get_upstream_supply_chain,juc4a3jNXVekYKAwMsnpfA depth2,4,Federal Metal Printing MYS (tier2) flagged exports_ilab_forced_labor
+2026-12-02T13:52:00-05:00,M6,get_upstream_supply_chain,juc4a3jNXVekYKAwMsnpfA risk=xinjiang direct,0,Xinjiang subtier entity not surfaced
+2026-12-02T13:56:00-05:00,M6,search_shipments,receiver Maspex departure CHN,0,no China-origin shipments to Maspex found
+2026-12-02T14:00:00-05:00,M6,search_shipments,receiver Maspex departure TUR,4,packaging films TUR->POL/ROU 2020
+2026-12-02T14:04:00-05:00,M6,search_shipments,receiver Maspex hs2009,3,all Maspex outbound (juice exports to UKR/IDN)
+2026-12-02T14:08:00-05:00,M6,search_shipments,receiver Maspex hs1701,1,Maspex Food Lublin branch export of sugar to MYS 2025-12 (outbound)
+2026-12-02T14:12:00-05:00,M7,search_trade_facets,shipper Maspex arrival RUS,863,2019-01 to 2025-03; 2202/1905/1704/1806/2101
+2026-12-02T14:16:00-05:00,M7,search_trade_facets,shipper Maspex arrival RUS date_from 2022-03-01,863,date filter not applied in facets
+2026-12-02T14:20:00-05:00,M7,search_shipments,shipper Maspex arrival RUS date_from 2023,2,"shipper is UAB Profisa (LTU), not a Maspex entity; 2025-03"
+2026-12-02T14:24:00-05:00,M7,search_trade_facets,shipper GRUPA MASPEX arrival RUS,599,Maspex-named suppliers ~297 rows; third-party UAB Profisa 206
+2026-12-02T14:28:00-05:00,M7,search_shipments,shipper GRUPA MASPEX arrival RUS POL from 2022-03 export,3,"all post-2022 rows in sample shipped by UAB Profisa, 2024-08 to 2024-12"
+2026-12-02T14:32:00-05:00,M7,search_trade_facets,shipper Maspex hs2202,1170,"arrivals UKR 458, RUS 224, GBR 133, MDA 115, USA 83, GHA 59, KAZ 50, TUR 17"
+2026-12-02T14:36:00-05:00,M7,search_trade_facets,shipper Maspex hs2009,465,"UKR 240, RUS 104, MDA 49, USA 20, GHA 19, ROU 11, VNM 9, KAZ 8"
+2026-12-02T14:40:00-05:00,M7,search_trade_facets,shipper Maspex hs1905,167,"RUS 97, DZA 23, MDA 21, UKR 21"
+2026-12-02T14:44:00-05:00,M7,search_trade_facets,shipper Maspex hs2106,369,"TUR 150, UKR 90, VNM 56, UZB 14, RUS 10, COL 9, MDA 8"
+2026-12-02T14:48:00-05:00,M8,find_downstream_entities,NP0T6w9RDzFMqU8ney1TLQ (Tymbark-MWS Sp. z o.o.),2,Maspex Olympos Kft. (HUN) carries regulatory_action + reputational_risk_financial_crime(_breaking)
+2026-12-02T14:52:00-05:00,M8,get_entity_profile,YkYC0tOK4mS0D4_21hFaVw (Maspex Olympos Kft.),1,100% Tymbark-MWS; source Acuris Risk Intelligence
+2026-12-02T14:56:00-05:00,M8,tavily_search,Maspex Olympos GVH birsag,6,GVH 2026-06-05 HUF 335.95m RPM fine (settlement); GVH 2013 HUF 4.5m unfair commercial practice
+2026-12-02T15:00:00-05:00,M2,tavily_search,Maspex acquisitions Unilever Kotlin,6,"Agros Nova 2015 (Lowicz, Krakus, Kotlin...); CEDC 2022; Becherovka 2023; Purcari 2025; no Unilever brand purchase found"
+2026-12-02T15:04:00-05:00,M8,lookup_risk_factors,"financial_crime_breaking, basel_aml, cpi_score",3,definitions recorded
+2026-12-02T15:08:00-05:00,M4,tavily_search,Maspex rada nadzorcza byly minister,6,no revolving-door case found
+2026-12-02T15:12:00-05:00,M6,search_shipments,shipper SUGAL receiver MASPEX full,1,"filter ignored; Sugal Chile -> USA rows, irrelevant"
+2026-12-02T15:16:00-05:00,M1,get_record,qz2jZ5cwUeIiWc_K6dRp_Q,0,invalid: record_id needs source/hash; no record IDs surfaced by profile/traversal outputs
+2026-12-02T15:20:00-05:00,M1,get_entity_summary,UJpf-nmTqD66CFeXo6g1BQ,1,no record IDs in summary

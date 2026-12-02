@@ -1,0 +1,10 @@
+path_id,deal_id,hop,child_key,parent_key,parent_type,pct,as_of_date,jurisdiction_of_parent,offshore_holding_jurisdiction(Y/N),source_type,record_id,evidence_grade,match_confidence,notes
+P1,EBRD-N0610,1,CCHBC,TCCC,company,,not given,USA,N,"Sayari beneficial_owner_of edge (sources incl. UK FCA AFR, SEC)",,B,high,no record_id exposed; pct not in Sayari
+P2,EBRD-N0520;IFC-47931,1,CCI,ANADOLU_EFES,company,40.12,KAP current,TUR,N,Sayari subsidiary_of + KAP (secondary),,B,high,
+P2,EBRD-N0520;IFC-47931,1,CCI,TCCEC,company,20.09,KAP current,USA,N,KAP filing via Tavily (secondary); not in Sayari graph,,B,medium,
+P3,IFC-31439;IFC-36550,1,TONICORP,PRIVATE_PERSON_1..15,person_private,,not given,ECU,N,Sayari has_beneficial_owner/has_shareholder (15 persons),,B,high,"counted, not named"
+P3,IFC-36550,1,TONICORP,"Arca Continental + TCCC (joint, 87%)",company,87 (joint),2013-14,MEX/USA,N,Arca Continental press release (secondary),,B,medium,not visible in Sayari
+P4,IFC-46251;IFC-48308,1,CCBPL,TCCC,company,,not given,USA,N,Sayari subsidiary_of edge,,B,medium,secondary says CCI 99.34% from 2022 - see data_questions
+P5,,1,PROPIMEX,KOF,company,,not given,MEX,N,Sayari BO via possibly_same_as,,B,medium,partial_path
+P5,,2,KOF,TCCC,company,27.8,FEMSA 2025 disclosure,USA,N,FEMSA disclosure (secondary),,B,high,
+P6,,1,BEPENSA_BEB,BEPENSA_SA,company,,not given,MEX,N,Sayari subsidiary_of,,B,high,

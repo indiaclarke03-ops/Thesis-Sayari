@@ -1,0 +1,62 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02T10:00:00Z,M5,search_entities,Embotelladora del Fuerte,43,fragmented MEX nodes; picked RFC/LEI node
+2026-12-02T10:02:00Z,M5,search_entities,Yoli de Acapulco,10,picked RFC node
+2026-12-02T10:04:00Z,M5,search_entities,Embotelladora del Nayar,17,picked RFC/LEI node
+2026-12-02T10:06:00Z,M5,search_entities,Propimex,405,output overflow; parsed from file
+2026-12-02T10:08:00Z,M5,search_entities,The Coca-Cola Company,500,picked LEI/SEC CIK node
+2026-12-02T10:10:00Z,M5,search_entities,Bepensa Bebidas,111,picked RFC/LEI node
+2026-12-02T10:12:00Z,M5,search_entities,Promotora de Marcas Nacionales,10,picked SIGER node
+2026-12-02T10:14:00Z,M5,search_entities,Corporacion del Fuerte,25,picked SIGER/RNIE node
+2026-12-02T10:16:00Z,M5,search_entities,Coca-Cola Icecek,42,picked tax id/LEI node
+2026-12-02T10:18:00Z,M5,search_entities,Coca Cola Beverages Pakistan,14,picked NTN node
+2026-12-02T10:20:00Z,M5,search_entities,Holding Tonicorp,4,picked RUC node
+2026-12-02T10:22:00Z,M5,search_entities,Coca-Cola HBC AG,6,picked LEI/CHE UID node
+2026-12-02T10:24:00Z,M5,search_entities,MCS Coca-Cola,7,picked MCS COCA-COLA LLC
+2026-12-02T10:26:00Z,M5,search_entities,Equatorial Coca-Cola Bottling,35,picked BORME/LEI node
+2026-12-02T10:28:00Z,M5,find_shortest_path,TCCC -> CCI,1,"1 edge ships_to (trade, not equity)"
+2026-12-02T10:30:00Z,M5,find_shortest_path,TCCC -> CCHBC AG,1,1 edge beneficial_owner_of
+2026-12-02T10:32:00Z,M5,find_shortest_path,TCCC -> Equatorial CC Bottling,0,HTTP 408 timeout
+2026-12-02T10:34:00Z,M5,find_shortest_path,TCCC -> CCBPL,1,1 edge ships_to (trade)
+2026-12-02T10:36:00Z,M5,find_shortest_path,TCCC -> Holding Tonicorp,0,HTTP 408 timeout
+2026-12-02T10:38:00Z,M5,find_shortest_path,TCCC -> MCS Coca-Cola LLC,0,HTTP 408 timeout
+2026-12-02T10:40:00Z,M5,find_beneficial_owners,CCI,1,Anadolu Efes only; TCCEC stake not in graph
+2026-12-02T10:42:00Z,M5,find_beneficial_owners,Holding Tonicorp,15,15 private persons only; no corporate parent
+2026-12-02T10:44:00Z,M5,find_beneficial_owners,CCBPL,15,subsidiary_of TCCC then 15 private insiders; output overflow
+2026-12-02T10:46:00Z,M5,find_beneficial_owners,Equatorial CC Bottling,0,none
+2026-12-02T10:48:00Z,M5,traverse_network,CCBPL ownership rels,0,invalid request (relationship names)
+2026-12-02T10:50:00Z,M5,find_beneficial_owners,Propimex,2,Coca-Cola FEMSA + FEMSA via possibly_same_as (partial_path)
+2026-12-02T10:52:00Z,M5,find_beneficial_owners,Bepensa Bebidas,1,Bepensa SA de CV subsidiary_of
+2026-12-02T10:54:00Z,M5,find_beneficial_owners,Embotelladora del Nayar,0,none
+2026-12-02T10:56:00Z,M5,find_beneficial_owners,Yoli de Acapulco,0,none
+2026-12-02T10:58:00Z,M5,find_beneficial_owners,Cia Embotelladora del Fuerte,0,none
+2026-12-02T11:00:00Z,M5,find_beneficial_owners,Promotora de Marcas Nacionales,0,none
+2026-12-02T11:02:00Z,M5,find_shortest_path,Coca-Cola FEMSA -> TCCC,1,3-node path via shared person (director/registered agent); not equity
+2026-12-02T11:04:00Z,M5,get_entity_profile,CCHBC AG,1,no record_ids exposed; get_record not possible
+2026-12-02T11:06:00Z,M5,tavily_search,Coca-Cola FEMSA shareholders,5,FEMSA 47.2% / TCCC 27.8% (FEMSA 2025 disclosure)
+2026-12-02T11:08:00Z,M5,tavily_search,Coca-Cola Icecek shareholder structure,5,"KAP: Anadolu Efes 40.12%, TCCEC 20.09%; CCI 99.34% of CCBPL from 2022"
+2026-12-02T11:10:00Z,M5,tavily_search,Holding Tonicorp Arca Continental,5,"AC + TCCC equal partnership, 87% acquired (2013-14)"
+2026-12-02T11:12:00Z,M5,tavily_search,Corporacion del Fuerte / Arca,5,Corp. del Fuerte independent IMCC bottler; PetStar co-shareholders
+2026-12-02T11:14:00Z,M5,tavily_search,Embotelladora del Nayar owner,5,Grupo Alica
+2026-12-02T11:16:00Z,M6,lookup_hs_codes,"1701,1702,3923,7612,2202",34,
+2026-12-02T11:18:00Z,M6,lookup_risk_factors,8 ids,8,definitions quoted in flags.csv
+2026-12-02T11:20:00Z,M6,search_trade_facets,suppliers receiver CCI,181,no HS facet
+2026-12-02T11:22:00Z,M6,search_trade_facets,suppliers receiver CCBPL,371,no HS facet
+2026-12-02T11:24:00Z,M6,search_suppliers,receiver CCBPL hs3923,29,
+2026-12-02T11:26:00Z,M6,search_suppliers,receiver CCBPL hs1702,4,
+2026-12-02T11:28:00Z,M6,search_suppliers,receiver CCI hs3923,19,
+2026-12-02T11:30:00Z,M6,search_suppliers,receiver CCI hs1702,3,
+2026-12-02T11:32:00Z,M6,search_trade_facets,suppliers receiver Tonicorp,4,name filter fuzzy
+2026-12-02T11:34:00Z,M6,search_trade_facets,suppliers receiver MCS Coca-Cola,25,name filter fuzzy
+2026-12-02T11:36:00Z,M6,search_suppliers,receiver CCBPL hs1701,0,none found
+2026-12-02T11:38:00Z,M6,search_suppliers,receiver CCI hs7612,115,receiver match fuzzy; receiving entity unconfirmed
+2026-12-02T11:40:00Z,M7,search_trade_facets,buyers shipper CCI hs2202,53,
+2026-12-02T11:42:00Z,M7,search_trade_facets,buyers shipper CCBPL hs2202,2,
+2026-12-02T11:44:00Z,M7,search_trade_facets,buyers shipper Tonicorp,3,no HS filter
+2026-12-02T11:46:00Z,M7,search_trade_facets,buyers shipper MCS Coca-Cola,10,no HS filter; fuzzy
+2026-12-02T11:48:00Z,M7,search_buyers,shipper CCI hs2202,53,15 returned; 8 are natural persons
+2026-12-02T11:50:00Z,M7,search_buyers,shipper CCBPL hs2202,2,
+2026-12-02T11:52:00Z,M7,search_shipments,shipper CCI hs2202,317,15 rows; several have CCI as buyer (fuzzy filter)
+2026-12-02T11:54:00Z,M7,search_buyers,shipper Tonicorp,3,no 2202; operator is Industrias Lacteas Toni
+2026-12-02T11:56:00Z,M6,search_suppliers,receiver Industrias Lacteas Toni hs17,8,
+2026-12-02T11:58:00Z,M6,search_suppliers,receiver MCS Coca-Cola hs17,0,none found
+2026-12-02T11:05:00Z,admin,search_entities,noop,0,"accidental call, output discarded unread; no data used"

@@ -1,0 +1,12 @@
+row_id,shipper_entity_key,buyer_name_or_key,arrival_country,hs_code,product,period_from,period_to,shipment_count,arrival_country_has_binding_upf_reg(Y/N/unknown),coverage_note,evidence_grade,notes
+D1,STARK_TRADE,UMNY_IMPORT,RUS,1806,chocolate in bars (1806.32),2022-02-07,2023-09-25,29,Y,Russian import data; all 86 Štark rows go to RUS,B,"RUS binding = sugary drink tax (R0069, 2023), which covers drinks, not chocolate"
+D2,STARK_TRADE,ATL_BRANDS_RU,RUS,1806;1905;1904;2005,"chocolate, sweet biscuits, cereal snacks, veg preparations",2022-02-07,2024-11-07,24,Y,Russian import data,B,Intra-group distributor by name
+D3,STARK_TRADE,GOR_SUPERMARKET,RUS,2007;2001,"jams, pickled preparations",2022-02-07,2024-08-16,28,Y,Russian import data,B,Not a core M7 code; included for completeness
+D4,STARK_TRADE,OOO Droga Kolinska (RUS) / OOO Torgovaya Kompaniya Aziya,RUS,1806;1904;1905,"chocolate, cereal snacks, biscuits",2022-02-07,2023-10-25,5,Y,Russian import data,B,3 + 2 shipments
+D5,ADK,ATL_BRANDS_RU (and same-INN nodes),RUS,2201;1602;1901.10,"mineral water, meat spreads, infant food",unknown,2025-03-28,1553,Y,Russian import data (2022-present source),B,Plus 309 + 286 + 272 shipments on fragment nodes; 1901.10 infant food is an M7 code (Bebi brand sold 2020 per press)
+D6,ADK,SMARTY_FAMILY,UKR,1901.10;2201;2106,"infant food, mineral water, food preparations",unknown,2023-10-11,90,Y,Ukrainian import data,B,"UKR binding = trans-fat limit (R0240, 2023)"
+D7,ADK,BUÇAJ SH.P.K.,unknown,1602;1604;0901,"meat/fish spreads, coffee",unknown,unknown,146,unknown,arrival country not tagged,B,Likely ALB/XKX (no binding regulation in regulation.json for either)
+D8,ADK,Vietnam agri trading co,VNM,1901.10,infant food,unknown,2020-09-01,16,N,Vietnam import data,B,
+D9,ADK,OOO EEMEE GROUP,UZB,1604;1602,fish/meat preparations,unknown,2026-06-26,8,N,Uzbek data,B,
+D10,AT_DOO;CEDEVITA,"various (VNM, RUS incl. Atlantic Brands, USA incl. Podravka USA)",VNM;RUS;USA,2106,Cedevita drink powder (2106.90),2019-01-23,2026-10-24,47,"Y (RUS, USA); N (VNM)",arrival unknown for 29 of 47,B,"Arrivals: VNM 12, RUS 3, USA 3, unknown 29; Atlantic Trade 20 and Atlantic Cedevita 5 as shippers"
+D11,AG group,,,1704,sugar confectionery exports,,,0,unknown,,B,"Searched (via Štark/ADK facets), not found in the sources searched"

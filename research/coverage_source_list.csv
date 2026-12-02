@@ -1,0 +1,51 @@
+country_iso3,source_label,source_type,carries_shareholders,carries_directors,notes
+TUR,Bursa Chamber of Commerce,company_data,N,N,
+TUR,e-Sirket Company Directory,company_data,N,N,
+TUR,Imports & Exports,trade_data,,,Jan 2019 - Sep 2024; bills of lading via consortium
+TUR,Istanbul Chamber of Commerce,company_data,N,N,
+TUR,Izmir Chamber of Commerce,company_data,N,N,
+TUR,KAP Annual Financial Reports,company_data,N,N,"listed companies, full-text filings"
+TUR,KAP Public Disclosure Platform,company_data,Y,Y,"listed cos: beneficial ownership, shareholders, directors, subsidiaries"
+TUR,Ministry of Trade Foreign Capital list,company_data,N,N,country of foreign owner only
+TUR,Trade Register Gazette,company_data,Y,Y,formation/modification announcements
+TUR,Trade Registry Gazette (TOBB Duzey 3),company_data,Y,Y,added 2026-11-05
+TUR,Asset Freezing Sanctions List (MASAK),sanctions_lists,,,
+TUR,Capital Markets Board Banned List,regulatory_enforcement_data,,,
+TUR,Grand National Assembly,"pep,_politician_&_public_servant_data",,,current members only
+TUR,MoI Terrorist Wanted List,regulatory_enforcement_data,,,
+BGD,Imports & Exports,trade_data,,,"Jan 2023 - present; ONLY Bangladesh-specific source: no registry, no PEP"
+POL,Central Entrepreneur and Trader Registry (CEIDG/KRS),company_data,Y,N,
+POL,Imports & Exports,trade_data,,,Jan 2023 - present; SEA ONLY
+POL,KRS Corporate Database (Rejestr.io),company_data,Y,Y,active entities
+POL,Members of the Sejm,"pep,_politician_&_public_servant_data",,,current members only
+POL,Members of the Senate,"pep,_politician_&_public_servant_data",,,current members only
+POL,National Sanctions,sanctions_lists,,,
+POL,Wanted Persons,regulatory_enforcement_data,,,
+POL,Warsaw Stock Exchange,company_data,Y,Y,top shareholders of listed cos
+POL,AML/CTF Sanctions (MoF),sanctions_lists,,,
+HRV,Court Registry Announcements,company_data,Y,Y,founders (not current shareholders) and key personnel
+HRV,Imports & Exports,trade_data,,,Feb 2023 - present; WATERBORNE ONLY
+HRV,Members of the Parliament,"pep,_politician_&_public_servant_data",,,
+HRV,State Registry of Public Officials,"pep,_politician_&_public_servant_data",,,senior officials (Conflict of Interest Commission)
+MEX,BIVA Annual Filings,company_data,N,N,listed cos
+MEX,BMV Annual Filings,company_data,N,N,listed cos
+MEX,SIEM Business Information System,company_data,N,N,"tradenames, import/export authorisation"
+MEX,Chamber of Deputies,"pep,_politician_&_public_servant_data",,,current
+MEX,Culiacan Property,land_&_property_data,,,
+MEX,DeclaraNet Plus Public Servant Registry,"pep,_politician_&_public_servant_data",,,federal asset declarations incl. corporate participation
+MEX,Drug Trafficking Networks analyst content,company_data,Y,Y,out of scope for this project
+MEX,Federal Civil Society Organizations Registry,company_data,N,Y,
+MEX,Federal Contractor Representatives,company_data,N,N,federal contractors since 2017 (M9)
+MEX,Registry of Sanctioned Providers,regulatory_enforcement_data,,,procurement debarment
+MEX,Registry of Sanctioned Public Servants,regulatory_enforcement_data,,,
+MEX,Governors,"pep,_politician_&_public_servant_data",,,current and former
+MEX,Imports & Exports,trade_data,,,"Jan 2022 - present; land, sea, air"
+MEX,IMPI MARCIA Trademark Registry,intellectual_property_data,,,brand-to-owner (M2)
+MEX,INEGI Company Directory,company_data,N,N,
+MEX,PSM Company Filings,company_data,Y,Y,
+MEX,Public Registries of Commerce,company_data,Y,Y,limited for CDMX and 8 states
+MEX,RNIE Foreign-Invested Companies Registry,company_data,N,N,country of foreign investment
+MEX,SAT Art. 69 Noncompliance,taxpayer_data,,,
+MEX,SAT Art. 69-B Noncompliance,regulatory_enforcement_data,,,
+MEX,Senate,"pep,_politician_&_public_servant_data",,,current
+MEX,Yucatan Property,land_&_property_data,,,

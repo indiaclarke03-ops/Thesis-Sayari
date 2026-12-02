@@ -1,0 +1,54 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02T11:00:00-05:00,M1,get_investigation_guidance,franchise bottler system ubo_tracing,5,Sayari; generic guidance only; no bottler-specific entry
+2026-12-02T11:02:00-05:00,M1,search_entities,"""Coca-Cola Icecek"" Anonim Sirketi",25,Sayari; CCI main node chosen by TUR tax id + LEI
+2026-12-02T11:04:00-05:00,M1,find_beneficial_owners,CCI (WStpc),9,"Sayari; hop1 Anadolu Efes; deeper paths via PSA node, partial; no %"
+2026-12-02T11:06:00-05:00,M1,get_entity_profile,CCI (WStpc),1,Sayari; operator; 20 directors/48 officers; no shareholders shown; no record ids
+2026-12-02T11:08:00-05:00,M1,traverse_network,CCI (WStpc) ownership rels depth1,1,Sayari; only subsidiary_of Anadolu Efes
+2026-12-02T11:10:00-05:00,M1,get_entity_profile,Anadolu Efes (IoFx),1,Sayari; brewer; NL BVs below; no upstream owner shown
+2026-12-02T11:12:00-05:00,M1,search_entities,"""Coca Cola Beverages Pakistan""",14,"Sayari; SECP node + trade nodes; flags soe_adjacent, psa_owned_by_regulatory_action_entity"
+2026-12-02T11:14:00-05:00,M1,get_entity_profile,CCBPL SECP node (WXJ),1,"Sayari; Pakistan SECP; 6 directors (1 PEP by public office, Sayari pep=false); no shareholders"
+2026-12-02T11:16:00-05:00,M1,find_beneficial_owners,CCBPL corpwatch node (LGVo4),25,Sayari; oversized; all TCCC US insiders via PSA; not used
+2026-12-02T11:18:00-05:00,M1,traverse_network,CCBPL (ySSX) ownership+PSA depth1,2,Sayari; subsidiary_of CCI (KAP node) and of TCCC; no %
+2026-12-02T11:20:00-05:00,M1,find_downstream_entities,CCI KAP node (81dKL) depth3,19,"Sayari; 18 subsidiaries incl Turkmenistan x2, Tajikistan, CCBPL, CCI International Holland BV"
+2026-12-02T11:22:00-05:00,M1,get_entity_profile,CCI KAP node (81dKL),1,"Sayari; Turkey KAP: Anadolu Efes 40.12, TCCEC 20.09; CCBPL 99.34; CCI Holland 100"
+2026-12-02T11:24:00-05:00,M1,traverse_network,CCI KAP node shareholders/subsidiaries depth1,22,Sayari; 3rd shareholder = Efpa
+2026-12-02T11:26:00-05:00,M1,get_entity_profile,Turkmenistan Coca-Cola Bottlers Ltd (MxbUN),1,"Sayari; KAP: CCI 59.5%, current"
+2026-12-02T11:28:00-05:00,M1,get_entity_profile,Coca-Cola Beverages Tajikistan LLC (JwQF),1,Sayari; KAP: CCI 100%
+2026-12-02T11:30:00-05:00,M1,get_entity_profile,Turkmenistan Coca-Cola Bottlers (Zpgt),1,"Sayari; KAP: CCI 59.5%, former=true (older filing)"
+2026-12-02T11:32:00-05:00,M1,get_entity_profile,Anadolu Efes KAP stub (rsl7),1,Sayari; shareholder_of CCI 40.12
+2026-12-02T11:34:00-05:00,M1,get_entity_profile,Efpa KAP stub (5xC9),1,Sayari; shareholder_of CCI 10.14
+2026-12-02T11:36:00-05:00,M1,search_entities,"""AG Anadolu Grubu Holding""",9,Sayari; 4 nodes; registry + LEI
+2026-12-02T11:38:00-05:00,M1,find_shortest_path,CCI -> AG Anadolu Grubu Holding,1,Sayari; only via shared auditor PwC; no ownership path in graph
+2026-12-02T11:40:00-05:00,M1,traverse_network,AG Anadolu KAP node (a4cm) depth2,5,Sayari; automotive subsidiaries only; no Anadolu Efes edge
+2026-12-02T11:42:00-05:00,M1,search_entities,"""Coca-Cola HBC Egypt"" OR ""...of Egypt""",0,Sayari; quoted OR syntax returned nothing
+2026-12-02T11:44:00-05:00,M1,search_entities,Coca-Cola HBC Egypt,18,Sayari; chose SItW (LEI + CR 327487)
+2026-12-02T11:46:00-05:00,M1,find_beneficial_owners,CCHBC Egypt (SItW) companies,25,"Sayari; oversized; hop1 Coca-Cola HBC AG (CHE); hop2 Kar-Tess Holding (LUX), TCCC"
+2026-12-02T11:48:00-05:00,M1,traverse_network,Coca-Cola HBC AG ownership depth1,2,"Sayari; Kar-Tess Holding, TCCC as beneficial owners; no %"
+2026-12-02T11:50:00-05:00,M1,search_entities,Tonicorp,12,Sayari; Holding Tonicorp RUC 0992724919001
+2026-12-02T11:52:00-05:00,M1,get_entity_profile,Holding Tonicorp (WgC1),1,Sayari; Ecuador registry; holding co; 100 shareholders/901 BOs; private persons counted
+2026-12-02T11:54:00-05:00,M1;M3,find_beneficial_owners,Holding Tonicorp companies depth4,15,Sayari; BIESS (state_owned) shareholder; JV TONI S.L. beneficial owner
+2026-12-02T11:56:00-05:00,M1,get_entity_profile,JV TONI S.L. (T0Xu),1,Sayari; beneficial_owner_of Tonicorp; no % no parent
+2026-12-02T11:58:00-05:00,M1,search_entities,Equatorial Coca-Cola Bottling Company,35,"Sayari; ESP SL, CIF B61518064, LEI"
+2026-12-02T12:00:00-05:00,M1,get_entity_profile,ECBC (Sd95),1,Sayari; Spain BORME; holding co; no shareholders in source
+2026-12-02T12:02:00-05:00,M1,search_entities,MCS Coca-Cola Mongolia,0,Sayari; 
+2026-12-02T12:04:00-05:00,M1,search_entity_facets,MCS Coca Cola,7,Sayari; trade + IP data only; no MNG registry
+2026-12-02T12:06:00-05:00,M1,search_entities,MCS Coca Cola,7,Sayari; MCS COCA-COLA LLC trade node
+2026-12-02T12:08:00-05:00,M4,check_watchlist,CCBPL SECP node pep depth2,0,Sayari; 
+2026-12-02T12:10:00-05:00,M4,check_watchlist,CCI pep depth2,24,Sayari; oversized; 23 sanctioned entities via trade links; 1 PEP via TCCC trade/manager path
+2026-12-02T12:12:00-05:00,M4,check_watchlist,Holding Tonicorp pep depth2,4,"Sayari; 4 PEPs = BIESS officers/directors, 2 hops"
+2026-12-02T12:14:00-05:00,M4,check_watchlist,CCHBC Egypt pep depth2,0,Sayari; 
+2026-12-02T12:16:00-05:00,M4,check_watchlist,MCS Coca-Cola pep depth2,10,Sayari; oversized; sanctioned entities via trade (Mitsui); 0 PEP
+2026-12-02T12:18:00-05:00,M4,check_watchlist,ECBC pep depth2,0,Sayari; 
+2026-12-02T12:20:00-05:00,M8,lookup_risk_factors,"ids: soe_adjacent, owned_by_regulatory_action_entity, state_owned, pep_adjacent, ...",9,Sayari; debarred_* ids do not exist
+2026-12-02T12:22:00-05:00,M8,lookup_risk_factors,(all),738,Sayari; oversized; found sanctioned_xxx_world_bank/ebrd/iabd ids
+2026-12-02T12:24:00-05:00,M8,get_entity_summary,THE COCA-COLA COMPANY (VS1B),1,"Sayari; node conflated (Malaysia SDN BHD, Hostess); regulatory_action, law_enforcement_action flags"
+2026-12-02T12:26:00-05:00,M1;M3,get_entity_profile,Holding Tonicorp relationships_limit 400,1,Sayari; BIESS % / dates not returned
+2026-12-02T13:30:00-05:00,M1,tavily_search,Equatorial Coca-Cola Bottling shareholders Cobega,6,Tavily; Cobega ~70% / TCCC 30%
+2026-12-02T13:32:00-05:00,M1,tavily_search,Arca Continental Tonicorp acquisition 2014,6,Tavily; AC + TCCC equal partnership; 87.37% bought Apr 2014
+2026-12-02T13:34:00-05:00,M1;M3,tavily_search,Turkmenistan Coca-Cola Bottlers 59.5% shareholders,6,Tavily; CCI prospectus: 33.25%->59.5% in 2009; 40.5% holder not named
+2026-12-02T13:36:00-05:00,M1,tavily_extract,CCI prospectus (Irish SE),1,Tavily; Dec 2012 shareholder table
+2026-12-02T13:38:00-05:00,M3,tavily_search,BIESS acciones Holding Tonicorp,5,Tavily; no BIESS-specific source
+2026-12-02T13:40:00-05:00,M1,tavily_search,Coca-Cola HBC AG major shareholders Kar-Tess,5,"Tavily; JSE pre-listing 16 Nov 2026: Kar-Tess 23.42%, TCCC 21.47%"
+2026-12-02T13:42:00-05:00,M1,tavily_search,MCS Coca-Cola ownership MCS Holding,5,"Tavily; EBRD 2015: fully Mongolian-owned, owned by MCS Holding"
+2026-12-02T13:44:00-05:00,M4,tavily_search,Syed Babar Ali finance minister 1993,4,Tavily; Federal Minister for Finance 23 Jul-19 Oct 1993 (caretaker)
+2026-12-02T13:46:00-05:00,M1,tavily_search,AG Anadolu Grubu share in Anadolu Efes,5,Tavily; AGH 43.05% of Anadolu Efes; AGH = ultimate controlling party of CCI

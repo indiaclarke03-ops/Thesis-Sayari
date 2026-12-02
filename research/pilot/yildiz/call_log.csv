@@ -1,0 +1,44 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02T10:00,M1,get_investigation_guidance,family holding / TUR listed company (countries=TUR),4,TUR: no public UBO register; KAP/MKK shareholder data for listed cos
+2026-12-02T10:01,M1,search_entities,"""Ülker Bisküvi Sanayi""",17,Primary node matched on TUR tax ID + LEI; 7 branch (Şube) nodes; fragmented duplicates
+2026-12-02T10:02,M1,find_beneficial_owners,Ülker Bisküvi (primary node),2,pladis Foods Ltd (has_shareholder); Yıldız Holding (subsidiary_of)
+2026-12-02T10:03,M1,find_beneficial_owners,Ülker Bisküvi (MERSIS registry node),2,Same two parents via possibly_same_as path
+2026-12-02T10:04,M1,get_entity_profile,Ülker Bisküvi (primary node),1,"20 subsidiaries incl. pladis Gulf FZE 100%, Food Manufacturers Co (SAU) 55%; officers counted only"
+2026-12-02T10:05,M1,traverse_network,Ülker Bisküvi rel=shareholder/subsidiary_of/BO depth1 full,7,No record_id fields exposed
+2026-12-02T10:06,M1,get_entity_profile,PLADIS FOODS LIMITED (KAP node),1,shareholder_of Ülker Bisküvi 47.23% (source Turkey KAP)
+2026-12-02T10:07,M1,find_beneficial_owners,Yıldız Holding A.Ş.,0,No shareholders of Yıldız Holding in Sayari
+2026-12-02T10:08,M1,get_entity_profile,SABOURNE INVESTMENTS LIMITED (UK),1,UK side vehicle; PSC Pladis Foods Ltd 50-75%
+2026-12-02T10:09,M1,get_entity_profile,Pladis Foods Limited (UK 09295357),1,Shareholder UMV Global Food Investments Ltd 100%; PSC = 1 private individual
+2026-12-02T10:10,M1,get_entity_profile,Yıldız Holding A.Ş.,1,Holding co; no shareholder edges; board/officers private (counted)
+2026-12-02T10:11,M1,find_beneficial_owners,Pladis Foods Limited (UK),2,1 private individual (PSC) + UMV Global Food Investments Ltd
+2026-12-02T10:12,M1,get_entity_profile,UMV GLOBAL FOOD INVESTMENTS LIMITED,1,"Dead end: no upstream owner, no identifiers"
+2026-12-02T10:13,M1,traverse_network,Ülker Bisküvi export mode,2,Testing for record IDs: none
+2026-12-02T10:14,M1,find_shortest_path,Ülker Bisküvi -> Pladis Foods Ltd (UK),1,Path via Sabourne (former PSC); KAP pladis node not merged with UK node
+2026-12-02T10:15,M3,get_entity_profile,"FOOD MANUFACTURERS COMPANY (pladis Arabia, SAU)",1,soe_adjacent; has_shareholder Seaborn Investments Ltd (CYM) 55%
+2026-12-02T10:16,M1,search_entities,Ulker Kazakhstan,0,No hits
+2026-12-02T10:17,M3,traverse_network,Food Manufacturers Co shareholders depth1,6,"Shareholders: Seaborn (CYM), Dallah Al Barakah Holding (private SAU), 2 private persons; Ülker subsidiary_of"
+2026-12-02T10:18,M1,search_entity_facets,Ulker Kazakhstan OR ... (Cyrillic),0,OR syntax returned nothing
+2026-12-02T10:19,M1,search_entities,Hamle Company Kazakhstan,6,ТОО ИП Хамле Компани ЛТД BIN 960840002423 + 5 branches
+2026-12-02T10:20,M1,find_beneficial_owners,Hamle Company LLP (KAZ),2,possibly_same_as pladis Kazakhstan -> subsidiary_of Ülker Bisküvi -> pladis Foods / Yıldız
+2026-12-02T10:21,M1,search_entities,"""Biskot Bisküvi Gıda""",10,"Only trade-name nodes, no registry node; low"
+2026-12-02T10:22,M1,search_entities,"""Ülker Çikolata Sanayi""",1,"Registry node, tax ID present"
+2026-12-02T10:23,M1,find_beneficial_owners,Ülker Çikolata Sanayi A.Ş.,2,subsidiary_of Ülker Bisküvi -> pladis Foods / Yıldız
+2026-12-02T10:24,M8,check_watchlist,Ülker Bisküvi (default),25,All hits = 2-hop trade counterparties of suppliers (sanctioned RUS etc); no ownership/officer hits
+2026-12-02T10:25,M8,check_watchlist,Yıldız Holding (default),25,All hits 2-3 hop trade-network; not attributed
+2026-12-02T10:26,M4,check_watchlist,Ülker Bisküvi pep=true depth2,15,PEP hits only via suppliers' owners/boards (trade links); none among Ülker officers/shareholders
+2026-12-02T10:27,M4,check_watchlist,Yıldız Holding pep=true depth2,2,Only trade-network sanctioned entities; no PEP among officers
+2026-12-02T10:28,M6,search_trade_facets,shipments receiver_name=Ulker Biskuvi,10000,receiver filter fuzzy; mixed import/export
+2026-12-02T10:29,M6,search_suppliers,cocoa receiver=Ulker Biskuvi hs=18,699,"Filters not applied (76,915 total); discarded"
+2026-12-02T10:30,M6,get_upstream_supply_chain,"Ülker Bisküvi product=1801-1805,1511,1513,1701,1101 depth1",18,18 direct suppliers; product per supplier not itemised
+2026-12-02T10:31,M6,search_shipments,cocoa receiver=ULKER BISKUVI SANAYI hs=1804 arr=TUR,9,receiver filter not applied (other TUR buyers); discarded
+2026-12-02T10:32,M6,search_shipments,"""ULKER BISKUVI"" hs=1804 arr=TUR",0,Zero
+2026-12-02T10:33,M6,search_shipments,ULKER shipper=ECOM AGROTRADE,7,Shipper filter not applied; showed pladis Kazakhstan label for KAZ node
+2026-12-02T10:34,M7,traverse_network,Ülker Bisküvi ships_to depth1,20,"Group buyers: United Biscuits UK, UB France, Hamle (KAZ); also machinery returns"
+2026-12-02T10:35,M7,search_trade_facets,ULKER dep=TUR hs=1905,10000,"Keyword ""ULKER"" (brand) shipments; arrival buckets; 2019-01 to 2026-08"
+2026-12-02T10:36,M7,find_beneficial_owners,ISTANBUL GIDA DIS TIC.A.S. (top 1905/1806 shipper),0,No owner in Sayari; group link unconfirmed
+2026-12-02T10:37,M7,search_trade_facets,ULKER dep=TUR hs=1806,10000,Arrival buckets; 2019-01 to 2026-08
+2026-12-02T10:38,M7,search_trade_facets,ULKER dep=TUR hs=1704,2172,Arrival buckets; 2019-01 to 2026-08
+2026-12-02T10:39,M8,lookup_risk_factors,10 flag ids,10,Definitions recorded in flags.csv
+2026-12-02T10:40,M8,get_entity_summary,UNITED BISCUITS UK LIMITED (UK 02506007),1,regulatory_action flag; underlying action not retrieved
+2026-12-02T10:41,M1,get_entity_summary,pladis Gulf FZE,1,"Free-zone company (type FZ), country tag TUR, source KAP; jurisdiction of FZ not stated"
+2026-12-02T10:42,M1,tavily_search,Ülker Bisküvi shareholder structure pladis Foods,5,"WEB (not Sayari): Ülker interim reports 2025: pladis Foods 47.23%, other 52.77%; 2018-2020 annual reports: pladis 51%, family+Yıldız 7.48%; pladis Foods 100% sub of Yıldız"

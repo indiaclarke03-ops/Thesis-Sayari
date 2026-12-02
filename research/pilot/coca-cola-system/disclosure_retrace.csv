@@ -1,0 +1,17 @@
+deal_id,lender,borrower_as_disclosed,borrower_type(operator/holding),retraced_ultimate_parent,thesis_parent,same_as_thesis(Y/N/partial),on_global_top30(Y/N),offshore_hop(Y/N),offshore_jurisdictions,confidence,evidence_grade,notes
+IFC-46396,IFC,EQUATORIAL COCA COLA BOTTLING COMPANY SL,holding,Cobega S.A. (~70%); TCCC ~30%,Coca-Cola system,partial,N,N,,medium,B,Spanish holding SL; Cobega controls; TCCC minority. Cobega is not a global top-30 UPF firm (top-30 list not in inputs; verify)
+IFC-47931,IFC,Coca-Cola Icecek Anonim Sirketi,operator,AG Anadolu Grubu Holding A.Ş. (via Anadolu Efes 40.12% + Efpa 10.14%); TCCC 20.09% via TCCEC,Coca-Cola system,partial,N,N,,high,B,"controlling parent is the Turkish Anadolu Group, not TCCC"
+IFC-31439,IFC,Holding Tonicorp S.A.,holding,Ecuadorian control shareholders (pre-Arca); not Coca-Cola system in 2012,Coca-Cola system,N,N,N,,low,C,"Arca Continental/TCCC acquisition closed Apr 2014, after this 2012 deal"
+IFC-36550,IFC,Holding Tonicorp S.A.,holding,"Arca Continental S.A.B. + TCCC (equal partnership, via Arca Ecuador / JV Toni S.L.)",Coca-Cola system,partial,Y,N,ESP (JV Toni S.L.; not on offshore list),medium,B,"TCCC co-owner (if TCCC on top-30, partial Y)"
+EBRD-N0610,EBRD,Coca-Cola HBC Egypt,operator,"Coca-Cola HBC AG (CHE); holders Kar-Tess Holding (LUX) 23.42%, TCCC 21.47%",Coca-Cola system,partial,N,Y,CHE;LUX,high,B,listed Swiss parent with Luxembourg family holding as largest holder
+EBRD-N0250,EBRD,MCS Coca-Cola Extension,operator,MCS Holding LLC (Mongolia) 100%,Coca-Cola system,N,N,N,,high,B,"franchisee wholly owned by Mongolian private group; thesis has separate parent ""MCS Group (Mongolia)"""
+EBRD-N0249,EBRD,MCS Coca Cola Extension (USD),operator,MCS Holding LLC (Mongolia) 100%,Coca-Cola system,N,N,N,,high,B,as above
+EBRD-N0415,EBRD,MCS Expansion,operator,MCS Holding LLC (Mongolia) 100%,Coca-Cola system,N,N,N,,high,B,as above
+EBRD-N0633,EBRD,MCSCC Sustainability-Linked Loan,operator,MCS Holding LLC (Mongolia) 100%,Coca-Cola system,N,N,N,,high,B,as above
+IFC-37922,IFC,COCA COLA BEVERAGES PAKISTAN LIMITED,operator,"CCI 99.34% (KAP, current) -> AG Anadolu Grubu Holding",Coca-Cola system,partial,N,N,possible NLD intermediate not shown,high,B,% at 2016 deal date not confirmed
+IFC-46251,IFC,COCA COLA BEVERAGES PAKISTAN LIMITED,operator,CCI 99.34% -> AG Anadolu Grubu Holding,Coca-Cola system,partial,N,N,possible NLD intermediate not shown,high,B,
+IFC-48308,IFC,COCA COLA BEVERAGES PAKISTAN LIMITED,operator,CCI 99.34% -> AG Anadolu Grubu Holding,Coca-Cola system,partial,N,N,possible NLD intermediate not shown,high,B,
+EBRD-N0261,EBRD,Tajikistan Bottlers,unknown,"CCI 100% (Coca-Cola Beverages Tajikistan LLC, KAP) -> AG Anadolu Grubu Holding",Coca-Cola system,partial,N,N,,medium,B,borrower name match medium
+EBRD-N0078,EBRD,Turkmenistan Bottlers,operator,CCI 59.5% (since 2009) -> AG Anadolu Grubu Holding; 40.5% holder not found,Coca-Cola system,partial,N,N,,medium,B,
+EBRD-N0324,EBRD,DFF -Turkmenistan Bottlers,operator,CCI 59.5% -> AG Anadolu Grubu Holding; 40.5% holder not found,Coca-Cola system,partial,N,N,,medium,B,
+EBRD-N0520,EBRD,CCI Eurobond,operator,AG Anadolu Grubu Holding A.Ş. (via Anadolu Efes/Efpa); TCCC 20.09%,Coca-Cola system,partial,N,N,,high,B,bond issued by the listed operator

@@ -1,0 +1,21 @@
+entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
+AG_DD,ATLANTIC GRUPA d.d.,HRV,borrower,iAh3FBG8BCpB7L_qMAoMrA,high,name+country+OIB/LEI/MBS; LEI matches ZSE page,EBRD-N0003;EBRD-N0002;EBRD-N0088;EBRD-N0451,holding,Listed on ZSE (ATGR); also operating/distribution functions; issuer of ATGR-O-305A bond (Kaptol)
+MYBERG,MYBERG d.o.o.,HRV,ultimate_parent,hfKG90m0wmU8QOAmTuGzNQ,high,name+country+OIB/LEI; named as 50.20% holder in AG AR2022 and ZSE,,holding,Founder holding vehicle; 1 private individual founder/owner (100% per AR2022)
+AT_DOO,ATLANTIC TRADE d.o.o.,HRV,borrower,thD9D6bri6akS_bvwTPgBg,high,name+country+OIB/MBS/LEI; parent AG d.d. in registry,IFC-32454,operator,"Registered purpose: production, trade, agency; parent of ADK"
+ADK,Atlantic Droga Kolinska d.o.o.,SVN,subsidiary,qV5mb1gbSwuGmCzZWr1-Eg,high,name+Ljubljana address+LEI; parent Atlantic Trade,EBRD-N0090,operator,"Slovenian operating co (Argeta, Donat, Cockta per public sources); 2659 export shipments in Sayari"
+ADK_SRB_NODE,ATLANTIC DROGA KOLINSKA ŽIVILSKA INDUSTRIJA DOO (Serbian-registry node),SVN,intermediate_holding,M8bFEnu6b1HGtRJpoygGgQ,medium,same name as ADK; appears as 100% shareholder of Atlantic Štark in Serbia APR; not merged with ADK node,EBRD-N0089,holding,Fragment of ADK (flag psa_pep)
+STARK,Atlantic Štark d.o.o. Beograd,SRB,subsidiary,x4aawQOWb8Pu75kHdbVBZw,high,name+country+MB 07026447/PIB 100002799,EBRD-N0089,operator,"Biscuits/bakery/confectionery plant (Najlepše želje, Bananica per public sources); registered 1952"
+STARK_TRADE,ATLANTIC STARK DOO (trade node),SRB,subsidiary,c2JZQQAMiKgDsENO5WfqJw,medium,name+country+product mix (1806/1905); no identifiers,EBRD-N0089,operator,Exporter node in Russian import data
+STARK_BUYER,ATLANTIC STARK DOO BEOGRAD PIB 100002799 (trade node),SRB,subsidiary,wO8j2F4DAYJdId_43YGePw,high,PIB in trade-party name matches registry PIB,EBRD-N0089,operator,Importer node in Turkish export data
+CEDEVITA,ATLANTIC CEDEVITA d.o.o.,HRV,subsidiary,FOslUZFkV910N0rNrGOKjw,high,name+country; sole member AG d.d.,EBRD-N0088,operator,Cedevita (HS 2106.90) producer
+EBRD,European Bank for Reconstruction and Development,GBR,public_body,,high,named in AG annual reports 2010-2012 and EBRD press releases,EBRD-N0003,unknown,Lender and shareholder (8.53% 2010 -> 2% 2016); not resolved in Sayari
+DEG,DEG - Deutsche Investitions- und Entwicklungsgesellschaft mbH,DEU,public_body,byErmuI69vm0RakNEtL1AQ,high,name+country+HRB/LEI; named in AG AR2010-2012,,unknown,Sayari flags state_owned (Acuris); KfW group; held 8.49% of AG
+RAIF_OMF,Raiffeisen obvezni mirovinski fond kategorije B,HRV,intermediate_holding,,medium,named in AG AR2022 and ZSE top-10; not resolved in Sayari,,unknown,"Mandatory pension fund, privately managed; 10.85%"
+AZ_OMF,AZ obvezni mirovinski fond kategorije B,HRV,intermediate_holding,,medium,named in AG AR2022 and ZSE top-10; not resolved in Sayari,,unknown,"Mandatory pension fund, privately managed; 8.61%"
+ERSTE_OMF,Erste Plavi obvezni mirovinski fond kategorije B,HRV,intermediate_holding,,medium,named in AG AR2022 and ZSE top-10; not resolved in Sayari,,unknown,"Mandatory pension fund, privately managed; 7.41%"
+PBZCO_OMF,PBZ Croatia osiguranje obvezni mirovinski fond kategorije B,HRV,intermediate_holding,,medium,named in ZSE top-10; not resolved in Sayari,,unknown,"Mandatory pension fund, privately managed; 2.13% (ZSE current)"
+ALTINMARKA,ALTINMARKA GIDA SANAYI VE TICARET A.S.,TUR,supplier,gDztmvfuSS-libpUeEelHg,high,name+country+tax id/LEI in Sayari,,unknown,Cocoa butter supplier to Atlantic Štark (Turkish export data)
+ATL_BRANDS_RU,"OOO ""Atlantik Brends"" (Atlantic Brands Russia)",RUS,buyer,GavFT72CA5yVy8nO7nMykQ,medium,name+INN; intra-group distributor by name (ownership not traced in Sayari),,unknown,Largest buyer of ADK and Štark exports
+UMNY_IMPORT,"OOO ""Umny Import""",RUS,buyer,0zC5mT-qQGCuuNWlPzPHcw,high,name+INN in Russian import data,,unknown,Chocolate buyer from Štark 2022-2023
+GOR_SUPERMARKET,"OOO ""Gorodskoy Supermarket""",RUS,buyer,OIDwfoUFS0BUPXeowVMwqQ,high,name+INN in Russian import data,,unknown,Jams/preserves buyer from Štark
+SMARTY_FAMILY,"TOV ""Smarty Family""",UKR,buyer,1pPfezCJ8SdIOXer13b5EQ,high,name+EDRPOU,,unknown,ADK buyer

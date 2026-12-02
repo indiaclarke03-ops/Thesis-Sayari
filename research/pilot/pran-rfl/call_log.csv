@@ -1,0 +1,48 @@
+timestamp,module,tool,query_or_entity,result_count,notes
+2026-12-02T10:00,M0,get_investigation_guidance,"Bangladesh RJSC coverage (countries=BGD)",0,No BGD-specific tradecraft entries
+2026-12-02T10:01,M0,lookup_data_sources,country=BGD,1,Only source: Bangladesh Imports & Exports (Jan 2023-present) trade_data; no BGD company registry / PEP / enforcement source
+2026-12-02T10:02,M1,search_entity_facets,PRAN,6088,BGD bucket 87; mostly THA/IND name noise
+2026-12-02T10:03,M1,search_entities,"""Pran Dairy"" OR ""Pran Agro"" OR ""Mymensingh Agro"" OR ""PRAN-RFL""",0,Quoted OR syntax returned nothing
+2026-12-02T10:04,M0,get_investigation_guidance,"ownership tracing with trade-only home country (ubo_tracing)",44,Generic: UBO traversal depends on registry completeness; trade data as alternate channel
+2026-12-02T10:06,M1,search_entities,Pran Dairy Limited Bangladesh,13,"All PRAN DAIRY hits are trade-data name strings (sparse identifiers, some typed person); no registry node"
+2026-12-02T10:07,M1,search_entities,Pran Agro Limited,28,"Best node: Pran Agro Limited. (BGD TIN, PRAN RFL Center address, trade only); also SAM-registered node; Pran Habiganj Agro node"
+2026-12-02T10:08,M1,get_entity_profile,Pran Agro Limited. (YrXc4FYq5dNKODKcjiZOKg),1,"Only trade relationships (ships_to 260, receives_from 949); trade_count sent 27258 received 7826; no shareholders/officers"
+2026-12-02T10:09,M1,search_entities,Mymensingh Agro Limited,12,"Best node NKF2U8P1kHwzpwqw_6Fqfw: BGD TIN, PRAN RFL Centre + Mulgaon Kaligonj address"
+2026-12-02T10:10,M1,find_beneficial_owners,Pran Agro Limited. (YrXc4FYq5dNKODKcjiZOKg),0,No ownership edges in Sayari
+2026-12-02T10:11,M1,get_entity_profile,Mymensingh Agro Limited (NKF2U8P1kHwzpwqw_6Fqfw),1,"Trade only: ships_to 103, receives_from 365; sent 5147 received 2283; no shareholders"
+2026-12-02T10:14,M1,tavily_extract,https://disclosures.ifc.org/project-detail/SII/47376,0,404 on bare URL (JS-rendered)
+2026-12-02T10:15,M1,tavily_search,IFC 47376 PRAN Group four companies Bangladesh,10,"IFC SII/ESRS 47376: borrowers PDL + HAL; guarantors PAL + MAL; EWS 40929: 'no formal holding company structure at PRAN'"
+2026-12-02T10:16,M1,tavily_extract,IFC SII 47376 + EWS 40929 pages,2,"Sponsors/shareholders = children of late founder (2 named, counted); 'exports to 145 countries'; 40929 borrower PABL + PAL + NAL"
+2026-12-02T10:17,M8,lookup_risk_factors,"soe_adjacent, export_controls_adjacent, forced_labor_uflpa_origin_subtier_product_blueprint, forced_labor_xinjiang_origin_subtier, psa_imports_from_usa_bis_entity, exports_ilab_child_labor, psa_exports_ilab_child_labor, state_owned, regulatory_action",9,Definitions recorded
+2026-12-02T10:18,M3,search_entities,Agricultural Marketing Company Limited PRAN AMCL,0,Listed group company AMCL (PRAN) not found
+2026-12-02T10:19,M1,search_entities,Habiganj Agro Limited,27,"Best node 88fhrj8fks5HkKYix1beJA (BGD TIN, Olipur Shahjibazar Habiganj); flags incl exports_eudr_shipment_wood"
+2026-12-02T10:20,M7,search_trade_facets,"shipments; query PRAN; shipper_name Pran Agro",10000,"Group-wide fuzzy: HS 190531/200989/190540/190590/190219/220299/170490/190410 lead; arrivals IND, SAU, MYS, GBR, USA, AUS, PHL, OMN, ARE, RUS..."
+2026-12-02T10:21,M7,search_buyers,"shipper Pran Agro Limited, departure BGD",512,"Top buyers: UAE free-zone consignees (Overseas Trading FZC; Emerging World FZC, many name variants), PRAN BEVERAGES (INDIA) PVT LTD, Pinnacle Foods (MYS), Double AA Halal (PHL)"
+2026-12-02T10:22,M1,get_entity_profile,PRAN BEVERAGES (INDIA) PRIVATE LIMITED (i-rnUduLTBrz6I60NvHcmQ),1,"India MCA registry node, reg 2010, Kolkata; 6 directors (private, counted), 1 officer; NO shareholder edges; receives 10527 shipments"
+2026-12-02T10:23,M7,get_entity_profile,OVERSEAS TRADING FZC (MBSudzEpIP5vJjeO8EwB-Q),1,"Trade-only node; received 38604 shipments, sent 0; no registry/ownership; affiliation to PRAN not established in Sayari"
+2026-12-02T10:25,M7,search_trade_facets,"shipments; shipper Habiganj Agro Limited; departure BGD",10000,"HAL 23751 shipments; HS 1905/2009/1704/1902/1904; arrivals IND PHL SAU GBR MYS OMN ARE VNM USA...; fuzzy noise (garment HS) from other 'Habiganj' shippers"
+2026-12-02T10:26,M7,search_trade_facets,"shipments; shipper Mymensingh Agro Limited; departure BGD",4932,"Clean: MAL 4922; HS 2202 (drinks) + 2009 (juice) dominate; arrivals IND MYS AUS SAU PHL ARE OMN BTN KWT SGP..."
+2026-12-02T10:27,M7,search_trade_facets,"shipments; shipper Pran Agro Limited; departure BGD",10000,"Clean: PAL 26573; HS 1902 noodles, 0910 spices, 1514 oil, 1704, 2001, 1904, 2009, 1905, 1806; arrivals IND SAU GBR AUS MYS USA ITA ARE OMN NLD..."
+2026-12-02T10:28,M7,search_trade_facets,"shipments; shipper Pran Dairy Limited (no departure filter)",10000,"Main PDL node HtSJQ_PuwUqTUF0cvG4siQ (sent 19162, received 15651); exports 1905/2009/1704/2202; imports incl 3302 flavourings, 4811 packaging"
+2026-12-02T10:29,M1,get_entity_profile,Pran Dairy Limited (HtSJQ_PuwUqTUF0cvG4siQ),1,"BGD TIN, BIN 000622051-0306, Bagpara Ghorasal Palash; flags incl regulatory_action, imports_from_usa_bis_entity, export_to_soe; trade-only relationships; suppliers incl PT Musim Mas-Fuji, Palmtop Sdn Bhd, Tetra Pak SEA"
+2026-12-02T10:30,M8,check_watchlist,Pran Dairy Limited (HtSJQ),0,"No watchlist paths at depth 1 (regulatory_action is entity-level, source not exposed)"
+2026-12-02T10:31,M8,get_entity_summary,Pran Dairy Limited (HtSJQ),1,"Risk list confirms regulatory_action; no source detail"
+2026-12-02T10:32,M8,search_entity_facets,"""Pran Dairy Limited""",8,"8 entities; source_types incl risk_intelligence_data 5, adverse_media 4, government_procurement 1"
+2026-12-02T10:33,M8,tavily_search,Pran Dairy Limited regulatory action fine OR import alert OR penalty,8,"New Age headline: PDL chairman fined Tk 10 lakh for unauthorised electrolyte drink (company product case); trade-data sites show PDL imports milk powder, margarine, cocoa"
+2026-12-02T10:34,M8,tavily_extract,newagebd.net PDL fine article,0,Fetch failed
+2026-12-02T10:35,M6,search_suppliers,"receiver Pran; arrival BGD; HS 1511",59,"Top 10 all Malaysian palm-oil refiners (Southern Edible Oil, Able Perfect, FGV IFFCO, Cargill Palm Products, Ikhasas, Unitata, Delima, Palmtop, KL Kepong Edible Oils, Mac World); all flagged exports_eudr_shipment_palm_oil + exports_ilab_child_labor + exports_ilab_forced_labor"
+2026-12-02T10:36,M6,search_suppliers,"receiver Pran; arrival BGD; HS 0402",102,"Milk powder suppliers DK (BPI A/S), MYS (Promac), DEU, UKR, POL (Kaskat Dairy), LTU (Litamilk); no dairy-specific labour flag"
+2026-12-02T10:37,M6,search_suppliers,"receiver Pran; arrival BGD; HS 1701",66,"Sugar: Indian refiners (Shri Dutt, Shree Renuka, Parry, Godavari, DML) flagged exports_ilab_child_labor (some exports_ilab_forced_labor); Sugar Australia; MSM Johor"
+2026-12-02T10:38,M6,search_suppliers,"receiver Pran; arrival BGD; HS 1507",0,"Not found in the sources searched"
+2026-12-02T10:39,M6,search_suppliers,"receiver Pran; arrival BGD; HS 1101",0,"Not found in the sources searched"
+2026-12-02T10:40,M7,search_shipments,"MAL -> MYS, HS 2202 (full, limit 2)",477,"Corridor confirmed: PRAN Lassi (HS 220210) Chattogram->Port Kelang, 2026-02-21, Malaysia customs source; shipment ids only"
+2026-12-02T10:41,M7,get_record,shipment id B6HN5gkZ3D1aKUerQpbYqw,0,"Error: shipment ids are not record ids (record ids need 'source/hash'); trade hops cannot reach grade A via this interface"
+2026-12-02T10:42,M7,traverse_network,"MAL ships_to depth 1 (full, limit 3)",3,"No record_id exposed on trade edges"
+2026-12-02T10:43,M6,lookup_risk_factors,"export_to_soe, exports_eudr_shipment_palm_oil, exports_ilab_forced_labor, owned_by_soe, exports_eudr_shipment_wood, imports_from_usa_bis_entity, eu_high_risk_third, owned_by_tcsp_keyword_risk, imports_ilab_child_labor, basel_aml, cpi_score",10,Definitions recorded (imports_ilab_child_labor not returned)
+2026-12-02T10:44,M4/M8,check_watchlist,Pran Agro Limited. depth 2,50,"All 50 hits are 2-hop via shared suppliers (supplier also trades with listed party); no depth-1 hit; no PEP"
+2026-12-02T10:45,M4/M8,check_watchlist,Mymensingh Agro Limited depth 2,30,"All 2-hop via suppliers; no depth-1; no PEP"
+2026-12-02T10:46,M4/M8,check_watchlist,Habiganj Agro Limited depth 2,50,"All 2-hop via suppliers; no depth-1; no PEP"
+2026-12-02T10:47,M1,tavily_search,IFC 43681 Mymensingh Agro Limited PRAN project description sponsor export,6,"IFC SII/ESRS 43681: A Loan US$25m (project cost US$56.8m) BUT product-line table Loan 225.10 / Equity 1.10; sponsors = 3 family members; exports to 134 countries; also IFC-51813 PRAN VII (US$35m MAL+PDL, 2026), ADB PRAN agribusiness projects, FMO/Proparco MAL 2016"
+2026-12-02T10:48,M4,tavily_search,PRAN-RFL Group chairman director political office,6,"No evidence of any family member holding political office; founder was a retired army Major General (service dates not retrieved)"
+2026-12-02T10:49,M1,search_entities,Natore Agro Limited,14,"A3mci-rtGULWvFklErnuVQ NATORE AGRO LIMITED (BGD) — IFC-named borrower of 31829; medium"
+2026-12-02T10:50,M1,search_entities,PRAN Agro Business Limited,1,"83YW4JpqRPWnIpM8i7OMBA sparse trade string; low"

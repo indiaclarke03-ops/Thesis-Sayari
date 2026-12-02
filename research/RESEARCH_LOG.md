@@ -7,3 +7,15 @@ The agent receives Sayari MCP responses in conversation, not as files. "Raw" res
 
 ## S002 — Workspace (2026-12-02)
 Repo cloned to `~/Desktop/Thesis-Sayari/` per the build prompt. The prompt file itself lives at `~/Thesis-Sayari/` (inside the home-directory git repo); it is read from there and not copied into this public repo.
+
+## S003 — Grade A is not reachable through Sayari MCP as connected (2026-12-02)
+`get_record` requires a record ID of the form `source/hash`. No tool output seen in the pilot (search, profile, summary, traversal in `full` mode, trade tools) exposes record IDs. All six pilot agents and the lead hit this. Consequence: every Sayari-derived finding is at most grade B. **Decision needed from the author** (see DATA_QUESTIONS Q002). Interim rule: Sayari links are graded B; a fact is graded A only if the primary document itself was retrieved from the official publisher (registry, stock-exchange disclosure, lender disclosure page) and its URL and retrieval date are recorded.
+
+## S004 — "System" label vs equity (2026-12-02)
+Following build prompt §4: each Coca-Cola deal keeps the thesis label "Coca-Cola system" and also records its controlling-equity parent. Controlling parent means the largest holder with control: AG Anadolu for CCI and its subsidiaries; MCS Holding; CCHBC AG; Cobega; Arca + TCCC jointly. All money comparisons show both views.
+
+## S005 — Trade-search name filters are unreliable (2026-12-02)
+In several pilot groups, `shipper_name`/`receiver_name` filters were loosely applied or ignored, and OR syntax returned nothing. M6/M7 rows are graded B only where the counterparty entity was matched by entity ID; free-text matches are C. In Phase 2, prefer `traverse_network` with ships_to/receives_from from the matched entity ID.
+
+## S006 — Pilot run as parallel agents (2026-12-02)
+The pilot was split into 6 research agents (Coca-Cola as two), sharing `research/pilot/AGENT_BRIEF.md`. Each logged its own calls, and the logs were merged to `research/pilot/pilot_call_log_merged.csv`. Agents could not write `.md` files in some cases; the lead saved those from their reports.

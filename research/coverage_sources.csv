@@ -1,0 +1,41 @@
+country_iso3,source_type,n_sources,any_registry_with_shareholders,any_registry_with_directors,queried,notes
+TUR,company_data,9,Y,Y,2026-12-02,"listed companies, full-text filings; listed cos: beneficial ownership, shareholders, directors, subsidiaries; country of foreign owner only; formation/modification announcements; added 2026-11-05"
+TUR,"pep,_politician_&_public_servant_data",1,,,2026-12-02,current members only
+TUR,regulatory_enforcement_data,2,,,2026-12-02,
+TUR,trade_data,1,,,2026-12-02,Jan 2019 - Sep 2024; bills of lading via consortium
+TUR,taxpayer_data,0,,,2026-12-02,
+TUR,intellectual_property_data,0,,,2026-12-02,
+TUR,land_&_property_data,0,,,2026-12-02,
+TUR,sanctions_lists,1,,,2026-12-02,
+BGD,company_data,0,N,N,2026-12-02,
+BGD,"pep,_politician_&_public_servant_data",0,,,2026-12-02,
+BGD,regulatory_enforcement_data,0,,,2026-12-02,
+BGD,trade_data,1,,,2026-12-02,"Jan 2023 - present; ONLY Bangladesh-specific source: no registry, no PEP"
+BGD,taxpayer_data,0,,,2026-12-02,
+BGD,intellectual_property_data,0,,,2026-12-02,
+BGD,land_&_property_data,0,,,2026-12-02,
+BGD,sanctions_lists,0,,,2026-12-02,
+POL,company_data,3,Y,Y,2026-12-02,active entities; top shareholders of listed cos
+POL,"pep,_politician_&_public_servant_data",2,,,2026-12-02,current members only; current members only
+POL,regulatory_enforcement_data,1,,,2026-12-02,
+POL,trade_data,1,,,2026-12-02,Jan 2023 - present; SEA ONLY
+POL,taxpayer_data,0,,,2026-12-02,
+POL,intellectual_property_data,0,,,2026-12-02,
+POL,land_&_property_data,0,,,2026-12-02,
+POL,sanctions_lists,2,,,2026-12-02,
+HRV,company_data,1,Y,Y,2026-12-02,founders (not current shareholders) and key personnel
+HRV,"pep,_politician_&_public_servant_data",2,,,2026-12-02,senior officials (Conflict of Interest Commission)
+HRV,regulatory_enforcement_data,0,,,2026-12-02,
+HRV,trade_data,1,,,2026-12-02,Feb 2023 - present; WATERBORNE ONLY
+HRV,taxpayer_data,0,,,2026-12-02,
+HRV,intellectual_property_data,0,,,2026-12-02,
+HRV,land_&_property_data,0,,,2026-12-02,
+HRV,sanctions_lists,0,,,2026-12-02,
+MEX,company_data,10,Y,Y,2026-12-02,"listed cos; listed cos; tradenames, import/export authorisation; out of scope for this project; federal contractors since 2017 (M9); limited for CDMX and 8 states; country of foreign investment"
+MEX,"pep,_politician_&_public_servant_data",4,,,2026-12-02,current; federal asset declarations incl. corporate participation; current and former; current
+MEX,regulatory_enforcement_data,3,,,2026-12-02,procurement debarment
+MEX,trade_data,1,,,2026-12-02,"Jan 2022 - present; land, sea, air"
+MEX,taxpayer_data,1,,,2026-12-02,
+MEX,intellectual_property_data,1,,,2026-12-02,brand-to-owner (M2)
+MEX,land_&_property_data,2,,,2026-12-02,
+MEX,sanctions_lists,0,,,2026-12-02,

@@ -1,0 +1,3 @@
+link_id,public_body,public_body_country,body_type(ministry/sovereign_fund/state_holding/public_pension/soe/municipal/other),target_key,relation(owns/owned_by/soe_flag),pct,as_of_date,two_hands_test_note,record_id,evidence_grade,match_confidence,notes
+S1,(unidentified SOE counterparty),,soe,PAL,soe_flag,,,Not an ownership link: soe_adjacent = 1 hop to an SOE via ANY relationship (here only trade/notify-party edges exist).,,B,high,Flag also on PDL; PDL also export_to_soe. No state shareholder of any borrower found in the sources searched.
+S2,(unidentified SOE buyer),,soe,PDL,soe_flag,,,"export_to_soe = PDL exports to an SOE; trade relationship, not equity.",,B,high,
