@@ -1,0 +1,4 @@
+#!/bin/sh
+# Block commits that would publish Sayari IDs or anything under research/private (S007).
+if git diff --cached --name-only | grep -q '^research/private/'; then echo "pre-commit: research/private/ must never be committed"; exit 1; fi
+/Library/Developer/CommandLineTools/usr/bin/python3 pipeline/strip_ids.py --check || { echo "pre-commit: run pipeline/strip_ids.py first"; exit 1; }

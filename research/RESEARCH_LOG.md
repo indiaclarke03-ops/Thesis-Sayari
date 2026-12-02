@@ -19,3 +19,9 @@ In several pilot groups, `shipper_name`/`receiver_name` filters were loosely app
 
 ## S006 — Pilot run as parallel agents (2026-12-02)
 The pilot was split into 6 research agents (Coca-Cola as two), sharing `research/pilot/AGENT_BRIEF.md`. Each logged its own calls, and the logs were merged to `research/pilot/pilot_call_log_merged.csv`. Agents could not write `.md` files in some cases; the lead saved those from their reports.
+
+## S007 — Author decisions after the pilot (2026-12-02)
+1. **Purpose:** the thesis is finished. This project shows what Sayari adds that the thesis could not see; it does not recompute or correct thesis figures. Thesis amounts are used exactly as given, including IFC-43681. Possible thesis-data issues are logged in DATA_QUESTIONS for the record only.
+2. **Grade A:** a primary document retrieved from its official publisher (KAP, KRS, Companies House, lender disclosure, annual report, court record), found directly or via Tavily, makes a finding grade A. Record `source_url` and `retrieved_date`.
+3. **COI pairing:** 42.8% with 26.8%.
+4. **Publishing:** pushing to GitHub is allowed. The lead judges where a name or ID goes too far. Working rule: private individuals are never named anywhere in the repo. Sayari entity and record IDs live only in `research/private/ids/` (git-ignored). Company registry numbers may appear in research files.

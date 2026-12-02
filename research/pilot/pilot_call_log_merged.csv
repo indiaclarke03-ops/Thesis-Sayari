@@ -1,16 +1,16 @@
 group,timestamp,module,tool,query_or_entity,result_count,notes
 atlantic-grupa,2026-12-02,M1,search_entity_facets,Atlantic Grupa,20,HRV 3 hits; no risk-category buckets
-atlantic-grupa,2026-12-02,M1,search_entities,"""Atlantic Grupa""",9,target iAh3FBG8BCpB7L_qMAoMrA (OIB/LEI/MBS)
-atlantic-grupa,2026-12-02,M1,get_entity_profile,iAh3FBG8BCpB7L_qMAoMrA Atlantic Grupa d.d.,1,"subs, parent Myberg, no d.d. shareholder list"
-atlantic-grupa,2026-12-02,M1,find_beneficial_owners,iAh3FBG8BCpB7L_qMAoMrA,1,"Myberg d.o.o. only, no %"
-atlantic-grupa,2026-12-02,M1,get_entity_profile,hfKG90m0wmU8QOAmTuGzNQ Myberg d.o.o.,1,1 private founder; former legal rep PEP-flagged
-atlantic-grupa,2026-12-02,M1,traverse_network,iAh3FBG8BCpB7L_qMAoMrA owner rels depth1 full,1,no record_id fields returned
-atlantic-grupa,2026-12-02,M1,get_entity_profile,thD9D6bri6akS_bvwTPgBg Atlantic Trade d.o.o.,1,operator; parent AG d.d.; 403 shipments sent
+atlantic-grupa,2026-12-02,M1,search_entities,"""Atlantic Grupa""",9,target [sayari-id] (OIB/LEI/MBS)
+atlantic-grupa,2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Grupa d.d.,1,"subs, parent Myberg, no d.d. shareholder list"
+atlantic-grupa,2026-12-02,M1,find_beneficial_owners,[sayari-id],1,"Myberg d.o.o. only, no %"
+atlantic-grupa,2026-12-02,M1,get_entity_profile,[sayari-id] Myberg d.o.o.,1,1 private founder; former legal rep PEP-flagged
+atlantic-grupa,2026-12-02,M1,traverse_network,[sayari-id] owner rels depth1 full,1,no record_id fields returned
+atlantic-grupa,2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Trade d.o.o.,1,operator; parent AG d.d.; 403 shipments sent
 atlantic-grupa,2026-12-02,M4,get_entity_summary,PEP_3 (Myberg former legal rep),1,pep true (Acuris)
 atlantic-grupa,2026-12-02,M4,get_entity_profile,PEP_3,1,SOE supervisory board seat; no govt office in record
-atlantic-grupa,2026-12-02,M8,check_watchlist,iAh3FBG8BCpB7L_qMAoMrA depth2,0,no sanctions/regulatory paths
-atlantic-grupa,2026-12-02,M4,check_watchlist,iAh3FBG8BCpB7L_qMAoMrA depth2 pep=true,5,2 PEP board members; ADK; 2 SVN assoc.
-atlantic-grupa,2026-12-02,M1,get_entity_profile,qV5mb1gbSwuGmCzZWr1-Eg Atlantic Droga Kolinska,1,SVN operator; parent Atlantic Trade; 2659 shipments sent
+atlantic-grupa,2026-12-02,M8,check_watchlist,[sayari-id] depth2,0,no sanctions/regulatory paths
+atlantic-grupa,2026-12-02,M4,check_watchlist,[sayari-id] depth2 pep=true,5,2 PEP board members; ADK; 2 SVN assoc.
+atlantic-grupa,2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Droga Kolinska,1,SVN operator; parent Atlantic Trade; 2659 shipments sent
 atlantic-grupa,2026-12-02,M4,get_entity_profile,PEP_1 (AG supervisory board),1,Acuris PEP; SOE boards
 atlantic-grupa,2026-12-02,M4,get_entity_profile,PEP_2 (AG former supervisory board),1,Acuris PEP; SOE boards
 atlantic-grupa,2026-12-02,M8,lookup_risk_factors,"pep_adjacent,soe_adjacent,reputational_risk_other(+historic),state_owned,owned_by_soe,controlled_by_mass_business_registration,eu_high_risk_third",8,definitions recorded
@@ -19,11 +19,11 @@ atlantic-grupa,2026-12-02,M7,search_buyers,Atlantic Droga Kolinska,17,Russia aff
 atlantic-grupa,2026-12-02,M7,search_buyers,Atlantic Trade departure HRV,4,Podravka USA hit = low confidence (name noise)
 atlantic-grupa,2026-12-02,M7,search_shipments,shipper Atlantic Trade receiver Podravka USA,4,FAILED: name filters not applied; unusable
 atlantic-grupa,2026-12-02,M1,search_entities,"""Atlantic Štark"" OR ""Atlantic Stark""",0,OR/phrase returns 0
-atlantic-grupa,2026-12-02,M1,search_entities,Atlantic Stark Beograd,9,registry node x4aawQOWb8Pu75kHdbVBZw
-atlantic-grupa,2026-12-02,M1,get_entity_profile,x4aawQOWb8Pu75kHdbVBZw Atlantic Štark d.o.o.,1,100% ADK; UBO 1 person 50.2% (Serbia UBO registry)
-atlantic-grupa,2026-12-02,M1,traverse_network,x4aawQOWb8Pu75kHdbVBZw export,2,no record_id
+atlantic-grupa,2026-12-02,M1,search_entities,Atlantic Stark Beograd,9,registry node [sayari-id]
+atlantic-grupa,2026-12-02,M1,get_entity_profile,[sayari-id] Atlantic Štark d.o.o.,1,100% ADK; UBO 1 person 50.2% (Serbia UBO registry)
+atlantic-grupa,2026-12-02,M1,traverse_network,[sayari-id] export,2,no record_id
 atlantic-grupa,2026-12-02,M1,get_investigation_guidance,record_id for get_record,3,no method to surface record ids
-atlantic-grupa,2026-12-02,M6,get_upstream_supply_chain,qV5mb1gbSwuGmCzZWr1-Eg depth1,0,no imports recorded for ADK
+atlantic-grupa,2026-12-02,M6,get_upstream_supply_chain,[sayari-id] depth1,0,no imports recorded for ADK
 atlantic-grupa,2026-12-02,M6,search_trade_facets,"suppliers ""Atlantic Stark"" arrival SRB",8,mostly TUR suppliers
 atlantic-grupa,2026-12-02,M6,search_suppliers,"""Atlantic Stark"" arrival SRB",8,cocoa butter from Altinmarka (TUR)
 atlantic-grupa,2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 compact",8,8 rows 2020-10..2021-07
@@ -34,7 +34,7 @@ atlantic-grupa,2026-12-02,M7,search_trade_facets,"shipments ""Atlantic Cedevita"
 atlantic-grupa,2026-12-02,M7,search_trade_facets,shipments Cedevita hs2106,47,VNM/RUS/USA arrivals 2019-2026
 atlantic-grupa,2026-12-02,M6,lookup_risk_factors,"exports_ilab_child_labor,meu_list_contractors,export_controls_adjacent,sanctioned_adjacent,psa_pep,forced_labor_xinjiang_origin_direct,imports_bis_high_priority_items",7,definitions recorded
 atlantic-grupa,2026-12-02,M6,search_shipments,"""Atlantic Stark"" arrival SRB hs1804 full limit1",1,shipment_id for get_record test
-atlantic-grupa,2026-12-02,M6,get_record,kQkbcw2Gp2vje8OkYKP0_g,0,ERROR invalid record_id format (needs source/hash)
+atlantic-grupa,2026-12-02,M6,get_record,[sayari-id],0,ERROR invalid record_id format (needs source/hash)
 atlantic-grupa,2026-12-02,M6,search_suppliers,OR query hs1801,0,OR syntax unsupported
 atlantic-grupa,2026-12-02,M6,search_trade_facets,suppliers OR query,0,OR syntax unsupported
 atlantic-grupa,2026-12-02,M3,search_entities,DEG - Deutsche Investitions- und Entwicklungsgesellschaft,53,DEG flagged state_owned (Acuris)
@@ -161,18 +161,18 @@ coca-cola-system,2026-12-02T13:46:00-05:00,M1,tavily_search,AG Anadolu Grubu sha
 maspex,2026-12-02T12:00:00-05:00,M1,search_entity_facets,Maspex,154,"POL 78, ROU 23; 152 companies/2 persons; risk buckets: regulatory_action 3, political_exposure 2"
 maspex,2026-12-02T12:04:00-05:00,M1,tavily_search,EIB Maspex energy and resource efficiency promoter,8,Global Trade Alert: 2019 EIB borrower Maspex-GMW Sp. z o.o. Sp. k.
 maspex,2026-12-02T12:08:00-05:00,M1,search_entities,"""Maspex"" Wadowice",22,"Maspex Wadowice Sp. z o.o. (KRS 0000009227, legacy); Grupa Maspex node conflated (KRS 0000571274 + 0000898248)"
-maspex,2026-12-02T12:12:00-05:00,M1,get_entity_profile,"juc4a3jNXVekYKAwMsnpfA (Grupa Maspex, conflated trade node)",1,subsidiary_of GMW Partners; holds Kubus/Lubella/Lowicz trademarks; trade sent 878 / received 10
-maspex,2026-12-02T12:16:00-05:00,M1,find_beneficial_owners,juc4a3jNXVekYKAwMsnpfA,25,"paths via Maspex-GMW, Maspex Holding, GMW Partners to private persons; no %, no offshore node"
-maspex,2026-12-02T12:20:00-05:00,M1,get_entity_profile,qz2jZ5cwUeIiWc_K6dRp_Q (GMW Partners Sp. z o.o.),1,"KRS 0000697071, holding, reg 2017-09-28; 12 shareholders (persons); one at 16.47%"
+maspex,2026-12-02T12:12:00-05:00,M1,get_entity_profile,"[sayari-id] (Grupa Maspex, conflated trade node)",1,subsidiary_of GMW Partners; holds Kubus/Lubella/Lowicz trademarks; trade sent 878 / received 10
+maspex,2026-12-02T12:16:00-05:00,M1,find_beneficial_owners,[sayari-id],25,"paths via Maspex-GMW, Maspex Holding, GMW Partners to private persons; no %, no offshore node"
+maspex,2026-12-02T12:20:00-05:00,M1,get_entity_profile,[sayari-id] (GMW Partners Sp. z o.o.),1,"KRS 0000697071, holding, reg 2017-09-28; 12 shareholders (persons); one at 16.47%"
 maspex,2026-12-02T12:24:00-05:00,M1,traverse_network,GMW Partners has_shareholder depth1,12,"12 private individuals (11 POL, 1 DEU/POL); no pct on edges"
 maspex,2026-12-02T12:28:00-05:00,M2,find_downstream_entities,GMW Partners depth2,36,36 entities POL/ROU/HUN/CZE/SVK/BGR; no offshore subsidiary
-maspex,2026-12-02T12:32:00-05:00,M1,get_entity_profile,"UJpf-nmTqD66CFeXo6g1BQ (Maspex Holding S.A., fka GMW Holding S.A.)",1,"KRS 0000725647; 100% owned by GMW Partners; owns 99.9997% Grupa Maspex Sp. z o.o., 100% Maspex-GMW, 100% Maspex Food, 80.49% Maspex Romania"
-maspex,2026-12-02T12:36:00-05:00,M1,get_entity_profile,6yYel9U_S_55rObINo5m3g (Grupa Maspex Sp. z o.o.),1,"KRS 0000898248 reg 2021-04-30; 99.99967% Maspex Holding; 14 BO entries, 14 board"
+maspex,2026-12-02T12:32:00-05:00,M1,get_entity_profile,"[sayari-id] (Maspex Holding S.A., fka GMW Holding S.A.)",1,"KRS 0000725647; 100% owned by GMW Partners; owns 99.9997% Grupa Maspex Sp. z o.o., 100% Maspex-GMW, 100% Maspex Food, 80.49% Maspex Romania"
+maspex,2026-12-02T12:36:00-05:00,M1,get_entity_profile,[sayari-id] (Grupa Maspex Sp. z o.o.),1,"KRS 0000898248 reg 2021-04-30; 99.99967% Maspex Holding; 14 BO entries, 14 board"
 maspex,2026-12-02T12:40:00-05:00,M1,traverse_network,Grupa Maspex has_shareholder depth3 export,5,confirms 3-hop chain to private persons
-maspex,2026-12-02T12:44:00-05:00,M1,get_entity_profile,VE7Gb_yPiQotiVP1g0rQNw (Maspex Wadowice Sp. z o.o.),1,legacy entity KRS 0000009227; trademarks only; no shareholders in Sayari
+maspex,2026-12-02T12:44:00-05:00,M1,get_entity_profile,[sayari-id] (Maspex Wadowice Sp. z o.o.),1,legacy entity KRS 0000009227; trademarks only; no shareholders in Sayari
 maspex,2026-12-02T12:48:00-05:00,M1,tavily_search,Maspex wlasciciele Luksemburg Cypr GMW Partners,8,vRejestr/firmy.ai/Northdata: GMW 3S SCSp former shareholder of Maspex-GMW; Rattus Fundacja Rodzinna listed as GMW Partners partner (KRS 26.06.2026)
 maspex,2026-12-02T12:52:00-05:00,M1,search_entities,"""GMW 3S""",1,"GMW 3S S.C.Sp, LUX RCS B198265, SOPARFI, reg 2015-07-10"
-maspex,2026-12-02T12:56:00-05:00,M1,get_entity_profile,kbxyq8Sg-a8bFmA1USZq_w (GMW 3S SCSp),1,no relationships in Sayari; source Luxembourg RESA
+maspex,2026-12-02T12:56:00-05:00,M1,get_entity_profile,[sayari-id] (GMW 3S SCSp),1,no relationships in Sayari; source Luxembourg RESA
 maspex,2026-12-02T13:00:00-05:00,M1,tavily_extract,northdata Maspex-GMW KRS0000805730,1,GMW 3S SCSP partner of Maspex-GMW sp.k. from 2017-02-01; shareholder of converted sp. z o.o. 2019-10-01 to 2020-06-08
 maspex,2026-12-02T13:04:00-05:00,M1,tavily_search,EBRD Maspex Capex Loan PSD client,6,EIB 20220322 promoter = GMW HOLDING SA; no EBRD PSD found
 maspex,2026-12-02T13:08:00-05:00,M1,tavily_extract,eib.org 20230784 + 20170966 (all/),2,promoter field not returned
@@ -184,9 +184,9 @@ maspex,2026-12-02T13:28:00-05:00,M4/M8,check_watchlist,Maspex Holding S.A.,25,al
 maspex,2026-12-02T13:32:00-05:00,M4,check_watchlist,GMW Partners pep=true depth3,11,only pep=True hit is a conflated pharma node via a trade path; no PEP among shareholders/officers
 maspex,2026-12-02T13:36:00-05:00,M6,search_trade_facets,shipments receiver_name=Maspex,4661,receiver filter matches either side; mostly Maspex outbound
 maspex,2026-12-02T13:40:00-05:00,M6,search_suppliers,tomato paste hs2002 receiver Maspex,10880,filter not applied; output unusable
-maspex,2026-12-02T13:44:00-05:00,M6,get_upstream_supply_chain,pe4lGkSCc0oMoRD4eFlRoA (Maspex Food) depth1,8,Sugal PRT tomato paste 2026-04; Amcor TUR film; Indian/Vietnamese coffee extract; Indonesian cocoa
-maspex,2026-12-02T13:48:00-05:00,M6,get_upstream_supply_chain,juc4a3jNXVekYKAwMsnpfA depth2,4,Federal Metal Printing MYS (tier2) flagged exports_ilab_forced_labor
-maspex,2026-12-02T13:52:00-05:00,M6,get_upstream_supply_chain,juc4a3jNXVekYKAwMsnpfA risk=xinjiang direct,0,Xinjiang subtier entity not surfaced
+maspex,2026-12-02T13:44:00-05:00,M6,get_upstream_supply_chain,[sayari-id] (Maspex Food) depth1,8,Sugal PRT tomato paste 2026-04; Amcor TUR film; Indian/Vietnamese coffee extract; Indonesian cocoa
+maspex,2026-12-02T13:48:00-05:00,M6,get_upstream_supply_chain,[sayari-id] depth2,4,Federal Metal Printing MYS (tier2) flagged exports_ilab_forced_labor
+maspex,2026-12-02T13:52:00-05:00,M6,get_upstream_supply_chain,[sayari-id] risk=xinjiang direct,0,Xinjiang subtier entity not surfaced
 maspex,2026-12-02T13:56:00-05:00,M6,search_shipments,receiver Maspex departure CHN,0,no China-origin shipments to Maspex found
 maspex,2026-12-02T14:00:00-05:00,M6,search_shipments,receiver Maspex departure TUR,4,packaging films TUR->POL/ROU 2020
 maspex,2026-12-02T14:04:00-05:00,M6,search_shipments,receiver Maspex hs2009,3,all Maspex outbound (juice exports to UKR/IDN)
@@ -200,15 +200,15 @@ maspex,2026-12-02T14:32:00-05:00,M7,search_trade_facets,shipper Maspex hs2202,11
 maspex,2026-12-02T14:36:00-05:00,M7,search_trade_facets,shipper Maspex hs2009,465,"UKR 240, RUS 104, MDA 49, USA 20, GHA 19, ROU 11, VNM 9, KAZ 8"
 maspex,2026-12-02T14:40:00-05:00,M7,search_trade_facets,shipper Maspex hs1905,167,"RUS 97, DZA 23, MDA 21, UKR 21"
 maspex,2026-12-02T14:44:00-05:00,M7,search_trade_facets,shipper Maspex hs2106,369,"TUR 150, UKR 90, VNM 56, UZB 14, RUS 10, COL 9, MDA 8"
-maspex,2026-12-02T14:48:00-05:00,M8,find_downstream_entities,NP0T6w9RDzFMqU8ney1TLQ (Tymbark-MWS Sp. z o.o.),2,Maspex Olympos Kft. (HUN) carries regulatory_action + reputational_risk_financial_crime(_breaking)
-maspex,2026-12-02T14:52:00-05:00,M8,get_entity_profile,YkYC0tOK4mS0D4_21hFaVw (Maspex Olympos Kft.),1,100% Tymbark-MWS; source Acuris Risk Intelligence
+maspex,2026-12-02T14:48:00-05:00,M8,find_downstream_entities,[sayari-id] (Tymbark-MWS Sp. z o.o.),2,Maspex Olympos Kft. (HUN) carries regulatory_action + reputational_risk_financial_crime(_breaking)
+maspex,2026-12-02T14:52:00-05:00,M8,get_entity_profile,[sayari-id] (Maspex Olympos Kft.),1,100% Tymbark-MWS; source Acuris Risk Intelligence
 maspex,2026-12-02T14:56:00-05:00,M8,tavily_search,Maspex Olympos GVH birsag,6,GVH 2026-06-05 HUF 335.95m RPM fine (settlement); GVH 2013 HUF 4.5m unfair commercial practice
 maspex,2026-12-02T15:00:00-05:00,M2,tavily_search,Maspex acquisitions Unilever Kotlin,6,"Agros Nova 2015 (Lowicz, Krakus, Kotlin...); CEDC 2022; Becherovka 2023; Purcari 2025; no Unilever brand purchase found"
 maspex,2026-12-02T15:04:00-05:00,M8,lookup_risk_factors,"financial_crime_breaking, basel_aml, cpi_score",3,definitions recorded
 maspex,2026-12-02T15:08:00-05:00,M4,tavily_search,Maspex rada nadzorcza byly minister,6,no revolving-door case found
 maspex,2026-12-02T15:12:00-05:00,M6,search_shipments,shipper SUGAL receiver MASPEX full,1,"filter ignored; Sugal Chile -> USA rows, irrelevant"
-maspex,2026-12-02T15:16:00-05:00,M1,get_record,qz2jZ5cwUeIiWc_K6dRp_Q,0,invalid: record_id needs source/hash; no record IDs surfaced by profile/traversal outputs
-maspex,2026-12-02T15:20:00-05:00,M1,get_entity_summary,UJpf-nmTqD66CFeXo6g1BQ,1,no record IDs in summary
+maspex,2026-12-02T15:16:00-05:00,M1,get_record,[sayari-id],0,invalid: record_id needs source/hash; no record IDs surfaced by profile/traversal outputs
+maspex,2026-12-02T15:20:00-05:00,M1,get_entity_summary,[sayari-id],1,no record IDs in summary
 pran-rfl,2026-12-02T10:00,M0,get_investigation_guidance,Bangladesh RJSC coverage (countries=BGD),0,No BGD-specific tradecraft entries
 pran-rfl,2026-12-02T10:01,M0,lookup_data_sources,country=BGD,1,Only source: Bangladesh Imports & Exports (Jan 2023-present) trade_data; no BGD company registry / PEP / enforcement source
 pran-rfl,2026-12-02T10:02,M1,search_entity_facets,PRAN,6088,BGD bucket 87; mostly THA/IND name noise
@@ -216,25 +216,25 @@ pran-rfl,2026-12-02T10:03,M1,search_entities,"""Pran Dairy"" OR ""Pran Agro"" OR
 pran-rfl,2026-12-02T10:04,M0,get_investigation_guidance,ownership tracing with trade-only home country (ubo_tracing),44,Generic: UBO traversal depends on registry completeness; trade data as alternate channel
 pran-rfl,2026-12-02T10:06,M1,search_entities,Pran Dairy Limited Bangladesh,13,"All PRAN DAIRY hits are trade-data name strings (sparse identifiers, some typed person); no registry node"
 pran-rfl,2026-12-02T10:07,M1,search_entities,Pran Agro Limited,28,"Best node: Pran Agro Limited. (BGD TIN, PRAN RFL Center address, trade only); also SAM-registered node; Pran Habiganj Agro node"
-pran-rfl,2026-12-02T10:08,M1,get_entity_profile,Pran Agro Limited. (YrXc4FYq5dNKODKcjiZOKg),1,"Only trade relationships (ships_to 260, receives_from 949); trade_count sent 27258 received 7826; no shareholders/officers"
-pran-rfl,2026-12-02T10:09,M1,search_entities,Mymensingh Agro Limited,12,"Best node NKF2U8P1kHwzpwqw_6Fqfw: BGD TIN, PRAN RFL Centre + Mulgaon Kaligonj address"
-pran-rfl,2026-12-02T10:10,M1,find_beneficial_owners,Pran Agro Limited. (YrXc4FYq5dNKODKcjiZOKg),0,No ownership edges in Sayari
-pran-rfl,2026-12-02T10:11,M1,get_entity_profile,Mymensingh Agro Limited (NKF2U8P1kHwzpwqw_6Fqfw),1,"Trade only: ships_to 103, receives_from 365; sent 5147 received 2283; no shareholders"
+pran-rfl,2026-12-02T10:08,M1,get_entity_profile,Pran Agro Limited. ([sayari-id]),1,"Only trade relationships (ships_to 260, receives_from 949); trade_count sent 27258 received 7826; no shareholders/officers"
+pran-rfl,2026-12-02T10:09,M1,search_entities,Mymensingh Agro Limited,12,"Best node [sayari-id]: BGD TIN, PRAN RFL Centre + Mulgaon Kaligonj address"
+pran-rfl,2026-12-02T10:10,M1,find_beneficial_owners,Pran Agro Limited. ([sayari-id]),0,No ownership edges in Sayari
+pran-rfl,2026-12-02T10:11,M1,get_entity_profile,Mymensingh Agro Limited ([sayari-id]),1,"Trade only: ships_to 103, receives_from 365; sent 5147 received 2283; no shareholders"
 pran-rfl,2026-12-02T10:14,M1,tavily_extract,https://disclosures.ifc.org/project-detail/SII/47376,0,404 on bare URL (JS-rendered)
 pran-rfl,2026-12-02T10:15,M1,tavily_search,IFC 47376 PRAN Group four companies Bangladesh,10,IFC SII/ESRS 47376: borrowers PDL + HAL; guarantors PAL + MAL; EWS 40929: 'no formal holding company structure at PRAN'
 pran-rfl,2026-12-02T10:16,M1,tavily_extract,IFC SII 47376 + EWS 40929 pages,2,"Sponsors/shareholders = children of late founder (2 named, counted); 'exports to 145 countries'; 40929 borrower PABL + PAL + NAL"
 pran-rfl,2026-12-02T10:17,M8,lookup_risk_factors,"soe_adjacent, export_controls_adjacent, forced_labor_uflpa_origin_subtier_product_blueprint, forced_labor_xinjiang_origin_subtier, psa_imports_from_usa_bis_entity, exports_ilab_child_labor, psa_exports_ilab_child_labor, state_owned, regulatory_action",9,Definitions recorded
 pran-rfl,2026-12-02T10:18,M3,search_entities,Agricultural Marketing Company Limited PRAN AMCL,0,Listed group company AMCL (PRAN) not found
-pran-rfl,2026-12-02T10:19,M1,search_entities,Habiganj Agro Limited,27,"Best node 88fhrj8fks5HkKYix1beJA (BGD TIN, Olipur Shahjibazar Habiganj); flags incl exports_eudr_shipment_wood"
+pran-rfl,2026-12-02T10:19,M1,search_entities,Habiganj Agro Limited,27,"Best node [sayari-id] (BGD TIN, Olipur Shahjibazar Habiganj); flags incl exports_eudr_shipment_wood"
 pran-rfl,2026-12-02T10:20,M7,search_trade_facets,shipments; query PRAN; shipper_name Pran Agro,10000,"Group-wide fuzzy: HS 190531/200989/190540/190590/190219/220299/170490/190410 lead; arrivals IND, SAU, MYS, GBR, USA, AUS, PHL, OMN, ARE, RUS..."
 pran-rfl,2026-12-02T10:21,M7,search_buyers,"shipper Pran Agro Limited, departure BGD",512,"Top buyers: UAE free-zone consignees (Overseas Trading FZC; Emerging World FZC, many name variants), PRAN BEVERAGES (INDIA) PVT LTD, Pinnacle Foods (MYS), Double AA Halal (PHL)"
-pran-rfl,2026-12-02T10:22,M1,get_entity_profile,PRAN BEVERAGES (INDIA) PRIVATE LIMITED (i-rnUduLTBrz6I60NvHcmQ),1,"India MCA registry node, reg 2010, Kolkata; 6 directors (private, counted), 1 officer; NO shareholder edges; receives 10527 shipments"
-pran-rfl,2026-12-02T10:23,M7,get_entity_profile,OVERSEAS TRADING FZC (MBSudzEpIP5vJjeO8EwB-Q),1,"Trade-only node; received 38604 shipments, sent 0; no registry/ownership; affiliation to PRAN not established in Sayari"
+pran-rfl,2026-12-02T10:22,M1,get_entity_profile,PRAN BEVERAGES (INDIA) PRIVATE LIMITED ([sayari-id]),1,"India MCA registry node, reg 2010, Kolkata; 6 directors (private, counted), 1 officer; NO shareholder edges; receives 10527 shipments"
+pran-rfl,2026-12-02T10:23,M7,get_entity_profile,OVERSEAS TRADING FZC ([sayari-id]),1,"Trade-only node; received 38604 shipments, sent 0; no registry/ownership; affiliation to PRAN not established in Sayari"
 pran-rfl,2026-12-02T10:25,M7,search_trade_facets,shipments; shipper Habiganj Agro Limited; departure BGD,10000,HAL 23751 shipments; HS 1905/2009/1704/1902/1904; arrivals IND PHL SAU GBR MYS OMN ARE VNM USA...; fuzzy noise (garment HS) from other 'Habiganj' shippers
 pran-rfl,2026-12-02T10:26,M7,search_trade_facets,shipments; shipper Mymensingh Agro Limited; departure BGD,4932,Clean: MAL 4922; HS 2202 (drinks) + 2009 (juice) dominate; arrivals IND MYS AUS SAU PHL ARE OMN BTN KWT SGP...
 pran-rfl,2026-12-02T10:27,M7,search_trade_facets,shipments; shipper Pran Agro Limited; departure BGD,10000,"Clean: PAL 26573; HS 1902 noodles, 0910 spices, 1514 oil, 1704, 2001, 1904, 2009, 1905, 1806; arrivals IND SAU GBR AUS MYS USA ITA ARE OMN NLD..."
-pran-rfl,2026-12-02T10:28,M7,search_trade_facets,shipments; shipper Pran Dairy Limited (no departure filter),10000,"Main PDL node HtSJQ_PuwUqTUF0cvG4siQ (sent 19162, received 15651); exports 1905/2009/1704/2202; imports incl 3302 flavourings, 4811 packaging"
-pran-rfl,2026-12-02T10:29,M1,get_entity_profile,Pran Dairy Limited (HtSJQ_PuwUqTUF0cvG4siQ),1,"BGD TIN, BIN 000622051-0306, Bagpara Ghorasal Palash; flags incl regulatory_action, imports_from_usa_bis_entity, export_to_soe; trade-only relationships; suppliers incl PT Musim Mas-Fuji, Palmtop Sdn Bhd, Tetra Pak SEA"
+pran-rfl,2026-12-02T10:28,M7,search_trade_facets,shipments; shipper Pran Dairy Limited (no departure filter),10000,"Main PDL node [sayari-id] (sent 19162, received 15651); exports 1905/2009/1704/2202; imports incl 3302 flavourings, 4811 packaging"
+pran-rfl,2026-12-02T10:29,M1,get_entity_profile,Pran Dairy Limited ([sayari-id]),1,"BGD TIN, BIN 000622051-0306, Bagpara Ghorasal Palash; flags incl regulatory_action, imports_from_usa_bis_entity, export_to_soe; trade-only relationships; suppliers incl PT Musim Mas-Fuji, Palmtop Sdn Bhd, Tetra Pak SEA"
 pran-rfl,2026-12-02T10:30,M8,check_watchlist,Pran Dairy Limited (HtSJQ),0,"No watchlist paths at depth 1 (regulatory_action is entity-level, source not exposed)"
 pran-rfl,2026-12-02T10:31,M8,get_entity_summary,Pran Dairy Limited (HtSJQ),1,Risk list confirms regulatory_action; no source detail
 pran-rfl,2026-12-02T10:32,M8,search_entity_facets,"""Pran Dairy Limited""",8,"8 entities; source_types incl risk_intelligence_data 5, adverse_media 4, government_procurement 1"
@@ -246,7 +246,7 @@ pran-rfl,2026-12-02T10:37,M6,search_suppliers,receiver Pran; arrival BGD; HS 170
 pran-rfl,2026-12-02T10:38,M6,search_suppliers,receiver Pran; arrival BGD; HS 1507,0,Not found in the sources searched
 pran-rfl,2026-12-02T10:39,M6,search_suppliers,receiver Pran; arrival BGD; HS 1101,0,Not found in the sources searched
 pran-rfl,2026-12-02T10:40,M7,search_shipments,"MAL -> MYS, HS 2202 (full, limit 2)",477,"Corridor confirmed: PRAN Lassi (HS 220210) Chattogram->Port Kelang, 2026-02-21, Malaysia customs source; shipment ids only"
-pran-rfl,2026-12-02T10:41,M7,get_record,shipment id B6HN5gkZ3D1aKUerQpbYqw,0,Error: shipment ids are not record ids (record ids need 'source/hash'); trade hops cannot reach grade A via this interface
+pran-rfl,2026-12-02T10:41,M7,get_record,shipment id [sayari-id],0,Error: shipment ids are not record ids (record ids need 'source/hash'); trade hops cannot reach grade A via this interface
 pran-rfl,2026-12-02T10:42,M7,traverse_network,"MAL ships_to depth 1 (full, limit 3)",3,No record_id exposed on trade edges
 pran-rfl,2026-12-02T10:43,M6,lookup_risk_factors,"export_to_soe, exports_eudr_shipment_palm_oil, exports_ilab_forced_labor, owned_by_soe, exports_eudr_shipment_wood, imports_from_usa_bis_entity, eu_high_risk_third, owned_by_tcsp_keyword_risk, imports_ilab_child_labor, basel_aml, cpi_score",10,Definitions recorded (imports_ilab_child_labor not returned)
 pran-rfl,2026-12-02T10:44,M4/M8,check_watchlist,Pran Agro Limited. depth 2,50,All 50 hits are 2-hop via shared suppliers (supplier also trades with listed party); no depth-1 hit; no PEP
@@ -254,8 +254,8 @@ pran-rfl,2026-12-02T10:45,M4/M8,check_watchlist,Mymensingh Agro Limited depth 2,
 pran-rfl,2026-12-02T10:46,M4/M8,check_watchlist,Habiganj Agro Limited depth 2,50,All 2-hop via suppliers; no depth-1; no PEP
 pran-rfl,2026-12-02T10:47,M1,tavily_search,IFC 43681 Mymensingh Agro Limited PRAN project description sponsor export,6,"IFC SII/ESRS 43681: A Loan US$25m (project cost US$56.8m) BUT product-line table Loan 225.10 / Equity 1.10; sponsors = 3 family members; exports to 134 countries; also IFC-51813 PRAN VII (US$35m MAL+PDL, 2026), ADB PRAN agribusiness projects, FMO/Proparco MAL 2016"
 pran-rfl,2026-12-02T10:48,M4,tavily_search,PRAN-RFL Group chairman director political office,6,No evidence of any family member holding political office; founder was a retired army Major General (service dates not retrieved)
-pran-rfl,2026-12-02T10:49,M1,search_entities,Natore Agro Limited,14,A3mci-rtGULWvFklErnuVQ NATORE AGRO LIMITED (BGD) — IFC-named borrower of 31829; medium
-pran-rfl,2026-12-02T10:50,M1,search_entities,PRAN Agro Business Limited,1,83YW4JpqRPWnIpM8i7OMBA sparse trade string; low
+pran-rfl,2026-12-02T10:49,M1,search_entities,Natore Agro Limited,14,[sayari-id] NATORE AGRO LIMITED (BGD) — IFC-named borrower of 31829; medium
+pran-rfl,2026-12-02T10:50,M1,search_entities,PRAN Agro Business Limited,1,[sayari-id] sparse trade string; low
 yildiz,2026-12-02T10:00,M1,get_investigation_guidance,family holding / TUR listed company (countries=TUR),4,TUR: no public UBO register; KAP/MKK shareholder data for listed cos
 yildiz,2026-12-02T10:01,M1,search_entities,"""Ülker Bisküvi Sanayi""",17,Primary node matched on TUR tax ID + LEI; 7 branch (Şube) nodes; fragmented duplicates
 yildiz,2026-12-02T10:02,M1,find_beneficial_owners,Ülker Bisküvi (primary node),2,pladis Foods Ltd (has_shareholder); Yıldız Holding (subsidiary_of)

@@ -1,24 +1,24 @@
 entity_key,name,country_iso3,entity_role,sayari_entity_id,match_confidence,match_basis,thesis_deal_ids,is_operator_or_holding,notes
-TCCC,The Coca-Cola Company,USA,litigant,VS1BFgn7LIRuyanAd8YqTQ,high,name+LEI+SEC CIK,,holding,"plaintiff L42,L134; equity holder in funded CCHBC (Sayari), CCI via TCCEC and Tonicorp (secondary)"
+TCCC,The Coca-Cola Company,USA,litigant,[private],high,name+LEI+SEC CIK,,holding,"plaintiff L42,L134; equity holder in funded CCHBC (Sayari), CCI via TCCEC and Tonicorp (secondary)"
 TCCEC,The Coca-Cola Export Corporation,USA,litigant,,medium,"named in KAP filing as CCI shareholder; not resolved in Sayari (not searched, budget)",,holding,"plaintiff L42,L44,L134; wholly owned TCCC subsidiary per secondary"
-KOF,Coca-Cola FEMSA SAB de CV,MEX,ultimate_parent,kZgQjXXv2oV9T6IpngcmeQ,high,name+LEI+SEC CIK,,holding,"parent of Propimex (Sayari, via PSA path) and Yoli de Acapulco (secondary, 2013 merger); FEMSA 47.2%, TCCC 27.8% (secondary)"
-FEMSA,Fomento Economico Mexicano (Mexican Economic Development Inc),MEX,ultimate_parent,k_QDF-h9sxpuj_cP5s4WLQ,high,name+LEI,,holding,controlling shareholder of KOF
-PROPIMEX,"Propimex, S. de R.L. de C.V.",MEX,litigant,_fGGD_M_KSxYL4BtGnSxUQ,medium,name+country+sector; 405 fragmented nodes,,operator,plaintiff L55
-EMBR,"Embotelladora Mexicana de Bebidas Refrescantes, S. de R.L. de C.V.",MEX,litigant,D8fUysSyYgrYK_B4WapSkA,low,name only (seen in Propimex search list),,unknown,plaintiff L55; not verified
-YOLI,"Yoli de Acapulco, S. de R.L. de C.V.",MEX,litigant,i1cUhivOZYroG1JwCMlwgg,high,name+country+RFC,,operator,plaintiff L13; alt node carries SEC CIK at KOF HQ address
-CIA_EMB_FUERTE,"Compania Embotelladora del Fuerte, S. de R.L. de C.V.",MEX,litigant,ekf2iQtBx_0X-7NJy1MqNQ,high,name+country+RFC+LEI,,operator,"plaintiff L9,L11,L75,L210 (L9 records S.R.L.)"
-CORP_FUERTE,"Corporacion del Fuerte, S.A. de C.V.",MEX,litigant,kz2r283ZwEZAZ2-BbW9SnA,medium,name+country+SIGER FME,,holding,plaintiff L75; independent IMCC bottler group (secondary)
-EMB_NAYAR,"Embotelladora del Nayar, S.A. de C.V.",MEX,litigant,bsSSEOsDGT4vEJghO4JU8Q,high,name+country+RFC+LEI,,operator,"plaintiff L43,L128; Grupo Alica (secondary)"
-PROMOTORA_MN,"Promotora de Marcas Nacionales, S. de R.L. de C.V.",MEX,litigant,nd2QSis2num0yRgQ1McXvw,medium,name+country+SIGER FME,,unknown,plaintiff L43; no owner in Sayari
+KOF,Coca-Cola FEMSA SAB de CV,MEX,ultimate_parent,[private],high,name+LEI+SEC CIK,,holding,"parent of Propimex (Sayari, via PSA path) and Yoli de Acapulco (secondary, 2013 merger); FEMSA 47.2%, TCCC 27.8% (secondary)"
+FEMSA,Fomento Economico Mexicano (Mexican Economic Development Inc),MEX,ultimate_parent,[private],high,name+LEI,,holding,controlling shareholder of KOF
+PROPIMEX,"Propimex, S. de R.L. de C.V.",MEX,litigant,[private],medium,name+country+sector; 405 fragmented nodes,,operator,plaintiff L55
+EMBR,"Embotelladora Mexicana de Bebidas Refrescantes, S. de R.L. de C.V.",MEX,litigant,[private],low,name only (seen in Propimex search list),,unknown,plaintiff L55; not verified
+YOLI,"Yoli de Acapulco, S. de R.L. de C.V.",MEX,litigant,[private],high,name+country+RFC,,operator,plaintiff L13; alt node carries SEC CIK at KOF HQ address
+CIA_EMB_FUERTE,"Compania Embotelladora del Fuerte, S. de R.L. de C.V.",MEX,litigant,[private],high,name+country+RFC+LEI,,operator,"plaintiff L9,L11,L75,L210 (L9 records S.R.L.)"
+CORP_FUERTE,"Corporacion del Fuerte, S.A. de C.V.",MEX,litigant,[private],medium,name+country+SIGER FME,,holding,plaintiff L75; independent IMCC bottler group (secondary)
+EMB_NAYAR,"Embotelladora del Nayar, S.A. de C.V.",MEX,litigant,[private],high,name+country+RFC+LEI,,operator,"plaintiff L43,L128; Grupo Alica (secondary)"
+PROMOTORA_MN,"Promotora de Marcas Nacionales, S. de R.L. de C.V.",MEX,litigant,[private],medium,name+country+SIGER FME,,unknown,plaintiff L43; no owner in Sayari
 JDV_MARKO,"JDV Marko, S.A.P.I. de C.V.",MEX,litigant,,low,not searched (budget),,unknown,plaintiff L43
-BEPENSA_BEB,"Bepensa Bebidas, S.A. de C.V.",MEX,litigant,0Xmnl3X_g7Qhp0nNL-6xnw,high,name+country+RFC+LEI,,operator,"plaintiff L188,L213"
-BEPENSA_SA,"Bepensa, S.A. de C.V.",MEX,ultimate_parent,BIVNPLtoSCrLM0wD8SaiHw,high,RFC+LEI,,holding,parent of Bepensa Bebidas (Sayari subsidiary_of)
-CCI,Coca-Cola Icecek A.S.,TUR,borrower,WStpc-wBOLQYmhPxfrY0-w,high,name+TR tax id+LEI+SEC CIK,IFC-47931;EBRD-N0520,operator,Anadolu Efes subsidiary_of (Sayari)
-ANADOLU_EFES,Anadolu Efes Biracilik ve Malt Sanayii A.S.,TUR,intermediate_holding,IoFxAhr3ewV2q-xtvNY7OA,high,TR tax id+LEI,,holding,"40.12% of CCI (KAP, secondary)"
-CCBPL,Coca-Cola Beverages Pakistan Ltd,PAK,borrower,ySSXrMp4NaI8ykOvxwH6ww,high,name+NTN,IFC-37922;IFC-46251;IFC-48308,operator,Sayari: subsidiary_of TCCC; secondary: CCI 99.34% since 2022
-CCHBC,Coca-Cola HBC AG,CHE,borrower,bF8qssQKvuB3ZDTxgcHOvg,high,LEI+CHE UID,EBRD-N0610,holding,thesis borrower is 'Coca-Cola HBC Egypt'; parent-level node used
-TONICORP,Holding Tonicorp S.A.,ECU,borrower,WgC1D-nsQ0ZS5AOxKK8xfA,high,name+RUC,IFC-31439;IFC-36550,holding,Sayari owners: 15 private persons only; secondary: Arca Continental+TCCC 87% from 2013-14
-TONI_OPCO,Industrias Lacteas Toni S.A.,ECU,subsidiary,gKki5F_sWWOz6q5-jVk1dQ,medium,name+RUC; Tonicorp group member per El Telegrafo,,operator,trading entity (sent 2161 / received 3844)
-MCS_CC,MCS Coca-Cola LLC,MNG,borrower,eFukVyUYWqH7fZgl5liJDw,medium,name+country,EBRD-N0249;EBRD-N0250;EBRD-N0415;EBRD-N0633,operator,
-ECCBC,Equatorial Coca Cola Bottling Company SL,ESP,borrower,Sd95J8L2g3iG1TTZwIiWgQ,high,name+BORME reg+LEI,IFC-46396,holding,no owners returned
-EUR_REFRESH,European Refreshments,IRL,supplier,UsiNyuxS0BQFWE_jD-hxQA,high,IRL reg no+LEI,,operator,TCCC concentrate entity (secondary knowledge); supplies CCI and CCBPL 1702
+BEPENSA_BEB,"Bepensa Bebidas, S.A. de C.V.",MEX,litigant,[private],high,name+country+RFC+LEI,,operator,"plaintiff L188,L213"
+BEPENSA_SA,"Bepensa, S.A. de C.V.",MEX,ultimate_parent,[private],high,RFC+LEI,,holding,parent of Bepensa Bebidas (Sayari subsidiary_of)
+CCI,Coca-Cola Icecek A.S.,TUR,borrower,[private],high,name+TR tax id+LEI+SEC CIK,IFC-47931;EBRD-N0520,operator,Anadolu Efes subsidiary_of (Sayari)
+ANADOLU_EFES,Anadolu Efes Biracilik ve Malt Sanayii A.S.,TUR,intermediate_holding,[private],high,TR tax id+LEI,,holding,"40.12% of CCI (KAP, secondary)"
+CCBPL,Coca-Cola Beverages Pakistan Ltd,PAK,borrower,[private],high,name+NTN,IFC-37922;IFC-46251;IFC-48308,operator,Sayari: subsidiary_of TCCC; secondary: CCI 99.34% since 2022
+CCHBC,Coca-Cola HBC AG,CHE,borrower,[private],high,LEI+CHE UID,EBRD-N0610,holding,thesis borrower is 'Coca-Cola HBC Egypt'; parent-level node used
+TONICORP,Holding Tonicorp S.A.,ECU,borrower,[private],high,name+RUC,IFC-31439;IFC-36550,holding,Sayari owners: 15 private persons only; secondary: Arca Continental+TCCC 87% from 2013-14
+TONI_OPCO,Industrias Lacteas Toni S.A.,ECU,subsidiary,[private],medium,name+RUC; Tonicorp group member per El Telegrafo,,operator,trading entity (sent 2161 / received 3844)
+MCS_CC,MCS Coca-Cola LLC,MNG,borrower,[private],medium,name+country,EBRD-N0249;EBRD-N0250;EBRD-N0415;EBRD-N0633,operator,
+ECCBC,Equatorial Coca Cola Bottling Company SL,ESP,borrower,[private],high,name+BORME reg+LEI,IFC-46396,holding,no owners returned
+EUR_REFRESH,European Refreshments,IRL,supplier,[private],high,IRL reg no+LEI,,operator,TCCC concentrate entity (secondary knowledge); supplies CCI and CCBPL 1702

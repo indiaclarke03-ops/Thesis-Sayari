@@ -6,18 +6,20 @@ Conflicts between thesis inputs, Sayari and the build prompt. Nothing is fixed s
 - Build prompt rule 7: "The 42.8% conflict-of-interest share always appears with the 32.2% figure that excludes Yıldız."
 - `inputs/thesis/results.json` → `h4_coi`: `value` 0.428, `without_yildiz` 0.322, **and** `cc_bottlers_own` 0.268.
 - The thesis site (Draft-8 update, 30 Nov 2026) pairs 42.8% with 26.8% (Coca-Cola bottlers graded on own conduct) and keeps 32.2% only in a caveat.
-- **Current handling:** follow the build prompt (42.8% with 32.2%); the check in `pipeline/check.py` will assert both numbers exist in the inputs. Author to confirm whether 26.8% should also appear, or replace 32.2%.
+- **RESOLVED 2026-12-02 (author):** pair 42.8% with **26.8%** (Coca-Cola bottlers graded on own conduct), as on the thesis site. 32.2% (without Yıldız) may appear only as a caveat.
 
 ## Q002 — Evidence grade A without get_record (2026-12-02)
-The build prompt defines grade A as a primary record "retrieved with `get_record`". The connected Sayari MCP never exposes record IDs, so no Sayari link can be grade A (S003). Options: (a) keep the definition, and all Sayari findings stay B; (b) also count as A a primary document fetched directly from its official publisher (KAP filing, KRS extract, lender disclosure, annual report), with URL and retrieval date; (c) ask Sayari support how to surface record IDs through MCP. **Interim:** (b) is applied as a separate "A-web" label so it can be reverted.
+The build prompt defines grade A as a primary record "retrieved with `get_record`". The connected Sayari MCP never exposes record IDs, so no Sayari link can be grade A (S003). Options: (a) keep the definition, and all Sayari findings stay B; (b) also count as A a primary document fetched directly from its official publisher (KAP filing, KRS extract, lender disclosure, annual report), with URL and retrieval date; (c) ask Sayari support how to surface record IDs through MCP. **RESOLVED 2026-12-02 (author):** option (b). A primary document retrieved from its official publisher (or located via Tavily and read in full) raises a finding to grade A; record its URL and retrieval date.
 
 ## Q003 — IFC-43681 (Mymensingh Agro, PRAN) amount may be overstated ~9× (2026-12-02) — HIGH PRIORITY
 - Thesis `deals.json`: amount 269.2, t1 269.24 (US$m 2024), source disclosures.ifc.org SII/43681.
 - IFC disclosure text (via Tavily, pilot agent; the page itself renders client-side and could not be re-read directly): "IFC proposes to provide debt financing comprising of an A Loan of US$25 million to MAL"; ESRS: "senior loan of up to US$25 million"; **total project cost ~US$56.8m**. The same page's product table reads Loan 225.10 / Equity 1.10.
 - A US$225m loan cannot fit inside a US$56.8m project, so the table figure looks like a typo; 269.2 ≈ 226.2 deflated to 2024.
-- If US$25m is right: PRAN-RFL Tier 1 ≈ 143 (not 382.3), PRAN drops out of the top 5, and core Tier 1 falls by ≈ 240 (6,432.6 → ≈ 6,193). **Not changed here.** The check anchors still assert the thesis values.
+- **RESOLVED 2026-12-02 (author): leave as in the thesis.** The thesis is a finished project; this project uses its figures as given and does not recompute them.
+- (For the record) If US$25m is right: PRAN-RFL Tier 1 ≈ 143 (not 382.3), PRAN drops out of the top 5, and core Tier 1 falls by ≈ 240 (6,432.6 → ≈ 6,193). **Not changed here.** The check anchors still assert the thesis values.
 
 ## Q004 — The global top-30 UPF list is not among the sanitised inputs (2026-12-02)
+**RESOLVED 2026-12-02 (author):** no thesis recomputation. M1 reports what re-tracing shows (controlling owners, offshore layers, operator vs holding) and does not recompute the 22% or 6.95 figures.
 Needed to recompute the H1 disclosure gap (M1). Is the list of 30 company **names** (no shares or sales) publishable, and where is it in a public form? If it is Euromonitor-derived, only the names may be used.
 
 ## Q005 — Parent assignment of Coca-Cola system deals (2026-12-02)
