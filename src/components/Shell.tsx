@@ -1,6 +1,6 @@
 import type { ReactNode } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { THESIS_SITE_URL } from '../config'
+import { SITE_TITLE, THESIS_SITE_URL } from '../config'
 import { useData } from '../data/load'
 
 const NAV: { to: string; label: string; ready: boolean }[] = [
@@ -19,7 +19,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <a className="skip" href="#main">Skip to content</a>
       <header className="masthead">
         <div className="masthead__inner">
-          <Link to="/" className="wordmark">Every Public <span>Hand</span></Link>
+          <Link to="/" className="wordmark">{SITE_TITLE.split(' ').slice(0, -1).join(' ')} <span>{SITE_TITLE.split(' ').slice(-1)}</span></Link>
           <nav className="nav" aria-label="Main">
             {NAV.map((n) => n.ready
               ? <NavLink key={n.to} to={n.to} end>{n.label}</NavLink>
@@ -32,7 +32,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <footer className="footer">
         <div className="footer__inner">
           <div>
-            <strong>Every Public Hand</strong> is an independent extension of the MS thesis{' '}
+            <strong>{SITE_TITLE}</strong> is an independent extension of the MS thesis{' '}
             <em>{meta?.thesis.title ?? 'Public Money, Corporate Power, and the Ultra-Processed Food Transition'}</em>.{' '}
             <a href={THESIS_SITE_URL}>Read the thesis findings →</a>
           </div>

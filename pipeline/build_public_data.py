@@ -28,7 +28,10 @@ INP = ROOT / "inputs" / "thesis"
 OUT = ROOT / "public" / "data"
 csv.field_size_limit(sys.maxsize)
 
-PUBLISH_SAYARI_DETAIL = "PUBLISH_SAYARI_DETAIL = true" in (ROOT / "src" / "config.ts").read_text()
+_CFG = (ROOT / "src" / "config.ts").read_text()
+PUBLISH_SAYARI_DETAIL = "PUBLISH_SAYARI_DETAIL = true" in _CFG
+SITE_TITLE = re.search(r"SITE_TITLE = '([^']+)'", _CFG).group(1)
+SITE_SUBTITLE = re.search(r"SITE_SUBTITLE = '([^']+)'", _CFG).group(1)
 DATA_VERSION = f"EPH research {date.today().isoformat()} (thesis data: frozen 18 Nov 2026)"
 
 # ---------------------------------------------------------------- helpers
@@ -478,7 +481,7 @@ adds = re.search(r"## What this adds to the thesis.*", txt, re.S)
 ht = results["headline_t1"]
 fm = {f["parent"]: f["t1"] for f in firms}
 meta = {"data_version": DATA_VERSION, "build_date": date.today().isoformat(), "publish_sayari_detail": PUBLISH_SAYARI_DETAIL,
-        "title": "Every Public Hand", "subtitle": "How public bodies are bound up with the ultra-processed food industry",
+        "title": SITE_TITLE, "subtitle": SITE_SUBTITLE, "site_url": "https://indiaclarke03-ops.github.io/Thesis-Sayari/",
         "thesis": {"title": tmeta["title"], "site": "https://indiaclarke03-ops.github.io/UPFThesis/", "citation": tmeta["citation"],
                    "data_version": tmeta["data_version"]},
         "anchors": {"core_t1_usd_m_2024": ht["value"], "core_t1_label": ht["label"], "t1_deals": results["computed"]["t1_deals"],
@@ -494,7 +497,7 @@ meta = {"data_version": DATA_VERSION, "build_date": date.today().isoformat(), "p
         "rules": ["A link is not wrongdoing.", "Thesis money is a lower bound (at least US$6.43bn).", "Amounts of different types are never added.",
                   "Not found in the sources searched is not the same as none.", "Private individuals are counted, never named."],
         "what_this_adds_draft": clean(adds.group(0)) if adds else None,
-        "citation": f"Clarke, India. 2026. “Every Public Hand.” Data version {DATA_VERSION}. https://github.com/indiaclarke03-ops/Thesis-Sayari."}
+        "citation": f"Clarke, India. 2026. “{SITE_TITLE}: {SITE_SUBTITLE}.” Data version {DATA_VERSION}. https://indiaclarke03-ops.github.io/Thesis-Sayari/."}
 
 OUTPUTS = {"meta": meta, "groups": groups, "deals": out_deals, "ownership": edges, "state": state, "people": peps, "flags": flags, "trade": trade,
            "atlas": atlas, "brands": brands, "channels": {"records": channels, "matrix": matrix}, "litigation": lit, "coverage": coverage,

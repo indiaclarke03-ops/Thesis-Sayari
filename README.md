@@ -1,10 +1,14 @@
-# Every Public Hand (working title)
+# Both Hands
+
+**Live site: https://indiaclarke03-ops.github.io/Thesis-Sayari/**
+
+*How public money, public owners and public courts meet the ultra-processed food industry.* (Working title; earlier working title "Every Public Hand". The title is set in `src/config.ts`.)
 
 An industry-wide Sayari investigation building on the thesis *Public Money, Corporate Power, and the Ultra-Processed Food Transition*.
 - Thesis site: https://indiaclarke03-ops.github.io/UPFThesis/
 - This is a separate project. It does not change or recompute the thesis; it asks what corporate-registry, trade and public-record data add to it.
 
-**Status:** Phases 2 (research) and 3 (data pipeline and checks) complete. Phase 4 (design shell plus the bank-to-courtroom view) is next.
+**Status:** Phases 2–4 complete (research, data pipeline and checks, design shell and the bank-to-courtroom view). Phase 5 (story, explorer, case files) in progress. The site deploys to GitHub Pages on every push to `main` (`.github/workflows/pages.yml`); CI re-runs every section 6 check before building.
 
 ## Where things are
 | Path | What |

@@ -6,6 +6,9 @@ import './styles/app.css'
 import { Shell } from './components/Shell'
 import { Home } from './views/Home'
 import { CourtroomView } from './views/Courtroom'
+import { SITE_TITLE } from './config'
+
+document.title = SITE_TITLE
 
 function NotYet() {
   return (

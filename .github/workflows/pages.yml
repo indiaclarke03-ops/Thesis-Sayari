@@ -1,0 +1,55 @@
+# Build and deploy the site to GitHub Pages on every push to main.
+# research/private/ is never in this repo, so CI does not rebuild public/data.
+# It re-runs every section 6 check (anchors, licence/Sayari IDs, provenance,
+# no cross-type sums, people, language) against the committed public/data/*.json,
+# runs the negative tests and unit tests, then builds and deploys.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Section 6 checks on the committed public data
+        run: python pipeline/check.py
+      - name: Negative tests (each check must catch a planted violation)
+        run: python pipeline/test_check.py
+      - run: npm ci
+      - name: Unit tests
+        run: npx vitest run
+      - name: Build
+        run: npm run build:site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
