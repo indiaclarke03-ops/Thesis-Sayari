@@ -65,7 +65,7 @@ def publishable(r: dict, default_conf: str = "") -> bool:
     return grade(r) in ("A", "B") and conf(r, default_conf) in ("high", "medium")
 
 
-CLEAN_RE = [(re.compile(r"\[sayari-id\]|\[private\]"), ""), (re.compile(r"\s{2,}"), " ")]
+CLEAN_RE = [(re.compile(r"\[sayari-id\]|\[private\]"), ""), (re.compile(r"\s*\n\s*"), " "), (re.compile(r"\s{2,}"), " ")]
 
 
 def clean(s: str) -> str:
@@ -370,6 +370,69 @@ m5_summary = {"lawsuits_total": len(lit), "company_plaintiff_rows": sum(1 for x 
               "c1_timing": dict(Counter(x.get("funding_before_lawsuit", "") for x in c1)),
               "c1_grade": dict(Counter(x.get("grade", "") for x in c1))}
 
+# ---------------------------------------------------------------- courtroom view model (M5 signature view)
+# Curated parent -> funded-deal relations, taken from the M5 research rows (S008) and the M1 upgrades.
+# relation: control (100% or controlling), joint (50/50 joint control), minority (stake without control).
+FUNDED_LINKS = {
+    "PepsiCo": [("IFC-48820", "control", "100% PepsiCo subsidiary; IFC supplier-finance project company")],
+    "Sigma Alimentos (Alfa)": [("IDBI-12886-01", "control", "The borrower itself (Sigma Alimentos, S.A. de C.V.)")],
+    "Nestlé": [("EBRD-N0196", "control", "100% Nestlé S.A."), ("EBRD-N0586", "control", "100% Nestlé S.A. (LLC Volynholding)")],
+    "The Coca-Cola Company": [("IFC-36550", "joint", "Equal partner with Arca Continental since April 2014"),
+                              ("IFC-47931", "minority", "The Coca-Cola Export Corporation holds 20.09% of CCI"),
+                              ("EBRD-N0520", "minority", "The Coca-Cola Export Corporation holds 20.09% of CCI"),
+                              ("EBRD-N0610", "minority", "About 21% of Coca-Cola HBC AG")],
+    "Arca Continental": [("IFC-36550", "joint", "Equal partner with The Coca-Cola Company since April 2014")],
+}
+WEAKER_TARGET = {"Coca-Cola FEMSA": ("The Coca-Cola Company", "TCCC holds about 27.8%; FEMSA controls"),
+                 "Jugos del Valle": ("The Coca-Cola Company", "TCCC holds 50% alongside its bottlers"),
+                 "Grupo GEPP": ("PepsiCo", "PepsiCo holds 20%; Cultiba and Polmex 40% each"),
+                 "Grupo Herdez": ("Barilla", "Joint-venture partner of Barilla in Mexico (50%)")}
+deal_by_id = {d["id"]: d for d in out_deals}
+DISPLAY = {"IFC-48820": "Comercializadora PepsiCo México", "IDBI-12886-01": "Sigma Alimentos", "EBRD-N0196": "Nestlé Egypt",
+           "EBRD-N0586": "LLC Volynholding (Nestlé, Ukraine)", "IFC-36550": "Holding Tonicorp (Ecuador)", "IFC-47931": "Coca-Cola İçecek",
+           "EBRD-N0520": "Coca-Cola İçecek (Eurobond)", "EBRD-N0610": "Coca-Cola HBC Egypt"}
+
+
+def lawsuit_card(x):
+    return {"id": x["id"], "plaintiff": x["plaintiff"], "filed": x["filed"], "law": x["law"], "country": x["country"], "case": x["case"],
+            "court": x["court"], "grade": x.get("grade"), "confidence": x.get("confidence"), "source": x.get("source"), "path": x.get("path")}
+
+
+court_groups = []
+for parent, links in FUNDED_LINKS.items():
+    suits = sorted([x for x in lit if x["m5_class"] == "C1_common_control" and x.get("litigant_parent_display") == parent], key=lambda x: (x["filed"] or 0, x["id"]))
+    funded = []
+    for did, rel, note in links:
+        d = deal_by_id[did]
+        funded.append({"deal_id": did, "company": d["company"], "company_display": DISPLAY.get(did, d["company"]), "lender": d["lender"], "year": d["year"], "country": d["country"], "iso3": d["iso3"],
+                       "usd_m": round(d["t1"] or d["sc_t1"], 1), "measure": "supply-chain Tier 1" if d["sc_t1"] and not d["t1"] else "core Tier 1",
+                       "relation": rel, "relation_note": note, "source_url": d["source_url"], "thesis_parent": d["parent"]})
+    court_groups.append({"parent": parent, "lawsuits": [lawsuit_card(x) for x in suits], "funded": funded,
+                         "first_filed": min((x["filed"] for x in suits if x["filed"]), default=None),
+                         "funding_years": sorted({f["year"] for f in funded if f["relation"] != "minority"})})
+weaker = []
+for cls in ("C2_shared_minority", "C3_jv_partner"):
+    by = defaultdict(list)
+    for x in lit:
+        if x["m5_class"] == cls:
+            low = (x.get("litigant_parent", "") + " " + x.get("plaintiff", "")).lower()
+            own = next((lab for k, lab in (("gepp", "Grupo GEPP"), ("jugos del valle", "Jugos del Valle"), ("santa clara", "Jugos del Valle"),
+                                           ("femsa", "Coca-Cola FEMSA"), ("kof", "Coca-Cola FEMSA"), ("yoli", "Coca-Cola FEMSA"),
+                                           ("propimex", "Coca-Cola FEMSA"), ("herdez", "Grupo Herdez")) if k in low), x.get("litigant_parent_display") or "?")
+            by[own].append(x)
+    for parent, xs in by.items():
+        tgt, why = WEAKER_TARGET.get(parent, (None, ""))
+        weaker.append({"parent": parent, "class": cls, "target": tgt, "why": why, "lawsuits": [lawsuit_card(x) for x in sorted(xs, key=lambda x: x["filed"] or 0)]})
+label_only = [lawsuit_card(x) for x in lit if x["m5_class"] == "label_only"]
+courtroom = {"headline": {"c1": len(c1), "named_company_rows": len(named_company), "unknown": m5_summary["unknown_plaintiff_rows"],
+                          "groups": len(court_groups), "grade_a": sum(1 for x in c1 if x.get("grade") == "A"),
+                          "high": sum(1 for x in c1 if x.get("confidence") == "high"), "lawsuits_total": len(lit)},
+             "groups": court_groups, "weaker": weaker, "label_only": label_only,
+             "classes": {"C1_common_control": "The litigant's parent controls, or jointly controls, a Tier 1 borrower",
+                         "C2_shared_minority": "A shared minority shareholder only (no common control)",
+                         "C3_jv_partner": "Joint-venture partner of a funded group",
+                         "label_only": "Shares only the Coca-Cola franchise label"}}
+
 # ---------------------------------------------------------------- coverage (M0)
 coverage = {"countries": rows("m0_country_scores"),
             "by_source_type": [{("coverage_note" if k == "notes" else k): v for k, v in r.items()} for r in rows("coverage_sources")]}
@@ -435,7 +498,7 @@ meta = {"data_version": DATA_VERSION, "build_date": date.today().isoformat(), "p
 
 OUTPUTS = {"meta": meta, "groups": groups, "deals": out_deals, "ownership": edges, "state": state, "people": peps, "flags": flags, "trade": trade,
            "atlas": atlas, "brands": brands, "channels": {"records": channels, "matrix": matrix}, "litigation": lit, "coverage": coverage,
-           "findings": findings, "cases": case_files, "regulation": [{k: r[k] for k in ("iso3", "country", "domain", "strength", "year", "end")} for r in regulation]}
+           "findings": findings, "cases": case_files, "courtroom": courtroom, "regulation": [{k: r[k] for k in ("iso3", "country", "domain", "strength", "year", "end")} for r in regulation]}
 
 
 def main():

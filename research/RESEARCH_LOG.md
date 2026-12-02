@@ -56,3 +56,13 @@ Only C1 counts in the headline. The denominator is lawsuits with a named company
 `pipeline/check.py` runs the six section-6 checks:
 - The people check uses a deny-list built from `research/private/` and writes a name-shape review file there for manual review. The first review (2026-12-02) found no private individuals.
 - `pipeline/test_check.py` plants one violation per check (15 cases) and confirms each one fails.
+
+## S012 — Phase 4 design decisions (2026-12-02)
+- **Channel palette.** Each channel has one hue, used the same way on every page. The palette was validated with the dataviz validator against paper (#F7F5F1, light) and navy (#0B1426, dark); all hard checks pass in both modes.
+  - Order: copper (thesis DFI money, reserved), blue (litigation), teal (sovereign or public pension fund), violet (state equity), ochre (subsidy or tax incentive), magenta (procurement), green (other DFI or ECA), sky (DFI as shareholder).
+  - Ink is used for ownership and control paths; oxblood for risk flags only.
+  - Light-mode ochre and sky fall below 3:1 on paper, so each view carries direct labels and a table view.
+- **Bank-to-courtroom view.** Built from `public/data/courtroom.json`. The parent → funded-deal relations are curated in `FUNDED_LINKS` in `build_public_data.py`, from S008 and the M1 upgrades: control, joint control or minority.
+  - Only class C1 is counted.
+  - C2, C3 and label-only links appear behind a toggle, are labelled "not counted", and are drawn dashed and muted.
+  - IFC-31439 (Tonicorp 2012) is excluded from the TCCC/Arca link, because it predates their April 2014 purchase.

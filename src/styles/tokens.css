@@ -1,0 +1,71 @@
+/*
+ * Design tokens. Family resemblance with the thesis site: navy hero, ink text, paper surface,
+ * copper reserved for thesis DFI money. Channel hues validated with the dataviz palette validator
+ * (light vs paper #F7F5F1, dark vs navy #0B1426): all hard checks pass in both modes.
+ * Light-mode ochre and sky sit below 3:1 on paper → every view ships direct labels and a table view.
+ */
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/inter';
+
+:root {
+  color-scheme: light;
+  --navy: #0b1426;
+  --navy-2: #13203a;
+  --ink: #14213d;
+  --ink-2: #3b4660;
+  --ink-3: #5a6478;
+  --rule: #d9d4ca;
+  --rule-2: #e9e5dd;
+  --paper: #f7f5f1;
+  --paper-2: #efebe3;
+  --card: #fffdf9;
+  --on-navy: #f7f5f1;
+  --on-navy-2: #9aa4b8;
+
+  /* channels: fixed order, never cycled */
+  --ch-thesis: #b05a2b;   /* thesis DFI money, reserved */
+  --ch-sued: #1f6fb5;     /* litigation */
+  --ch-fund: #12a08a;     /* sovereign / public pension fund */
+  --ch-state: #7b4fd0;    /* state equity */
+  --ch-subsidy: #d8a300;  /* subsidy / tax incentive */
+  --ch-procure: #c23f80;  /* procurement */
+  --ch-dfi: #4c9a2a;      /* other DFI / ECA */
+  --ch-owner: #36a3da;    /* DFI as shareholder */
+  --ownership: var(--ink);
+  --risk: #7a2e2e;        /* risk flags only */
+
+  --copper-soft: #ead3c4;
+  --sued-soft: #d5e3f2;
+
+  --serif: 'Fraunces Variable', 'Source Serif 4', Georgia, serif;
+  --sans: 'Inter Variable', 'IBM Plex Sans', system-ui, sans-serif;
+  --radius: 6px;
+  --shadow: 0 1px 2px rgb(20 33 61 / 0.06), 0 6px 24px rgb(20 33 61 / 0.08);
+  --measure: 68ch;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme='light'])) {
+    color-scheme: dark;
+    --ink: #f2efe8;
+    --ink-2: #c9ccd6;
+    --ink-3: #9aa4b8;
+    --rule: #2a3854;
+    --rule-2: #1c2942;
+    --paper: #0b1426;
+    --paper-2: #101b31;
+    --card: #13203a;
+    --ch-thesis: #d07a45;
+    --ch-sued: #4a90d9;
+    --ch-fund: #1fa88f;
+    --ch-state: #9b7be8;
+    --ch-subsidy: #b98c0a;
+    --ch-procure: #e0609c;
+    --ch-dfi: #5aa436;
+    --ch-owner: #3fa3d3;
+    --risk: #c96a6a;
+    --copper-soft: #3a2a22;
+    --sued-soft: #1b2e48;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 24px rgb(0 0 0 / 0.35);
+  }
+}

@@ -1,16 +1,29 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { THESIS_SITE_URL } from './config'
+import { HashRouter, Route, Routes } from 'react-router-dom'
+import './styles/tokens.css'
+import './styles/app.css'
+import { Shell } from './components/Shell'
+import { Home } from './views/Home'
+import { CourtroomView } from './views/Courtroom'
 
-// Phase 3 placeholder. The design shell and views arrive in Phase 4.
-function App() {
+function NotYet() {
   return (
-    <main style={{ fontFamily: 'system-ui', padding: '2rem', maxWidth: 640 }}>
-      <h1>Every Public Hand</h1>
-      <p>Data pipeline ready. Site in progress.</p>
-      <p><a href={THESIS_SITE_URL}>Read the thesis findings →</a></p>
-    </main>
+    <div className="page"><section className="section"><span className="kicker">Coming next</span>
+      <h1 className="ct-title">This part of the site is built in the next phase.</h1></section></div>
   )
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>)
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <HashRouter>
+      <Shell>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/courtroom" element={<div className="page"><CourtroomView /></div>} />
+          <Route path="*" element={<NotYet />} />
+        </Routes>
+      </Shell>
+    </HashRouter>
+  </StrictMode>,
+)

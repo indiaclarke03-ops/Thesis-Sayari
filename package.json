@@ -13,7 +13,7 @@
     "build": "npm run data && tsc -b && vite build",
     "build:site": "tsc -b && vite build",
     "test": "vitest run",
-    "e2e": "playwright test",
+    "e2e": "npm run build:site && playwright test",
     "preview": "vite preview --port 4174"
   },
   "dependencies": {
